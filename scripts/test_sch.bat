@@ -1,0 +1,1 @@
+"C:\Users\Raju\AppData\Local\Programs\KiCad\10.0\bin\kicad-cli.exe" sch export netlist --output "D:\OpenClaw\.openclaw\workspace\ccv_1p_v2\hardware\audit\test.net" "D:\OpenClaw\.openclaw\workspace\ccv_1p_v2\hardware\test_minimal.kicad_sch"

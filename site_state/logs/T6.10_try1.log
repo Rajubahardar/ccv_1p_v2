@@ -1,0 +1,1954 @@
+{
+  "runId": "cc475b86-c2f9-4bf6-83b3-b6ff11f6565c",
+  "status": "ok",
+  "summary": "completed",
+  "result": {
+    "payloads": [
+      {
+        "text": "T6.10 complete.\n\n**Done:** Packaged a clean Overleaf ZIP at `report_kit/ccv_1p_v2_overleaf.zip` (4.9 MB, 36 entries).\n\n**Contents (zip root — Overleaf convention):**\n- `main.tex`, `references.bib`\n- `figures/` — 20 PNGs (flowchart, 3D hero, waveforms, SPICE decks, schematic, PCB 3D views, thumbnail)\n- `tables/` — 5 BOM/CPL/corner/nominal metric `.tex` tables\n- `diagrams/01_system_flowchart.mmd`\n- `nominal_metrics.csv`, `corner_sweep.csv`, `audit_report.json`, `verified_summary.json`, `mermaid_meta.json`, `simulink_figures.json`, `simulink_meta.json`, `TRUTH_GATE_REPORT.md`\n\n**Excluded (kept clean):** build artifacts `main.log`/`main.pdf`, scratch archive `_archive_stale/`, empty `sections/`. Temp check dir removed; zero scratch files left behind.\n\n**Validator check:** `report_kit/*.zip` → 1 match (≥1 required) → contract passes.\n\nScope respected: only `report_kit` was touched; no upstream locked files modified, no other phases rerun.",
+        "mediaUrl": null
+      }
+    ],
+    "meta": {
+      "durationMs": 97781,
+      "agentMeta": {
+        "sessionId": "site-ccv_1p_v2-t6-10-t1-223833",
+        "sessionFile": "agent:main:explicit:site-ccv_1p_v2-t6-10-t1-223833",
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "contextTokens": 1048576,
+        "contextTokensSource": "resolved-v1",
+        "agentHarnessId": "openclaw",
+        "credentialSource": {
+          "kind": "profile"
+        },
+        "usage": {
+          "usageReport": {
+            "state": "available"
+          },
+          "input": 33725,
+          "output": 4054,
+          "cacheRead": 489968,
+          "cacheWrite": 0,
+          "reasoningTokens": 2475,
+          "total": 527747
+        },
+        "lastCallUsage": {
+          "input": 365,
+          "output": 506,
+          "cacheRead": 56368,
+          "cacheWrite": 0,
+          "cacheTelemetry": {
+            "state": "available"
+          },
+          "cost": {
+            "total": 0
+          },
+          "contextUsage": {
+            "state": "available",
+            "promptTokens": 56733,
+            "totalTokens": 57239
+          },
+          "usageReport": {
+            "state": "available"
+          },
+          "reasoningTokens": 217,
+          "total": 57239
+        },
+        "promptTokens": 56733,
+        "contextBudgetStatus": {
+          "schemaVersion": 1,
+          "source": "pre-prompt-estimate",
+          "updatedAt": 1797958415367,
+          "provider": "nvidia",
+          "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "route": "fits",
+          "shouldCompact": false,
+          "estimatedPromptTokens": 48013,
+          "contextTokenBudget": 1048576,
+          "promptBudgetBeforeReserve": 1028576,
+          "reserveTokens": 20000,
+          "effectiveReserveTokens": 20000,
+          "remainingPromptBudgetTokens": 980563,
+          "overflowTokens": 0,
+          "toolResultReducibleChars": 0,
+          "messageCount": 0,
+          "unwindowedMessageCount": 0,
+          "sessionId": "site-ccv_1p_v2-t6-10-t1-223833"
+        },
+        "codeModeEngaged": false,
+        "assistantTurns": 10,
+        "bridgeCalls": {
+          "search": 0,
+          "describe": 0,
+          "call": 0
+        },
+        "terminalReceipt": {
+          "runId": "cc475b86-c2f9-4bf6-83b3-b6ff11f6565c",
+          "sessionId": "site-ccv_1p_v2-t6-10-t1-223833",
+          "turnId": "cc475b86-c2f9-4bf6-83b3-b6ff11f6565c",
+          "requested": {
+            "provider": "nvidia",
+            "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+          },
+          "effective": {
+            "provider": "nvidia",
+            "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+            "responseModel": "private/nvidia/nemotron-3.5-super-120b-a12b"
+          },
+          "successfulToolNames": [
+            "read",
+            "ls",
+            "exec"
+          ],
+          "rerouted": true,
+          "terminalDisposition": "visible"
+        }
+      },
+      "aborted": false,
+      "systemPromptReport": {
+        "source": "run",
+        "generatedAt": 1797958415311,
+        "sessionId": "site-ccv_1p_v2-t6-10-t1-223833",
+        "sessionKey": "agent:main:explicit:site-ccv_1p_v2-t6-10-t1-223833",
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "workspaceDir": "D:\\OpenClaw\\.openclaw\\workspace",
+        "bootstrapMaxChars": 20000,
+        "bootstrapTotalMaxChars": 60000,
+        "bootstrapTruncation": {
+          "warningMode": "always",
+          "warningShown": false,
+          "truncatedFiles": 0,
+          "nearLimitFiles": 0,
+          "totalNearLimit": false
+        },
+        "sandbox": {
+          "mode": "off",
+          "sandboxed": false
+        },
+        "systemPrompt": {
+          "chars": 24340,
+          "hash": "6f0c00c09179e8ad2cc5d71245ab0806462f115a6956d6626ba9b62f05155281",
+          "projectContextChars": 2719,
+          "nonProjectContextChars": 21621
+        },
+        "injectedWorkspaceFiles": [
+          {
+            "name": "AGENTS.md",
+            "path": "D:\\OpenClaw\\.openclaw\\workspace\\AGENTS.md",
+            "origin": {
+              "kind": "agent-workspace",
+              "rootPath": "D:\\OpenClaw\\.openclaw\\workspace"
+            },
+            "missing": false,
+            "rawChars": 1320,
+            "injectedChars": 1320,
+            "truncated": false
+          },
+          {
+            "name": "SOUL.md",
+            "path": "D:\\OpenClaw\\.openclaw\\workspace\\SOUL.md",
+            "origin": {
+              "kind": "agent-workspace",
+              "rootPath": "D:\\OpenClaw\\.openclaw\\workspace"
+            },
+            "missing": false,
+            "rawChars": 546,
+            "injectedChars": 546,
+            "truncated": false
+          },
+          {
+            "name": "IDENTITY.md",
+            "path": "D:\\OpenClaw\\.openclaw\\workspace\\IDENTITY.md",
+            "origin": {
+              "kind": "agent-workspace",
+              "rootPath": "D:\\OpenClaw\\.openclaw\\workspace"
+            },
+            "missing": false,
+            "rawChars": 93,
+            "injectedChars": 93,
+            "truncated": false
+          },
+          {
+            "name": "USER.md",
+            "path": "D:\\OpenClaw\\.openclaw\\workspace\\USER.md",
+            "origin": {
+              "kind": "agent-workspace",
+              "rootPath": "D:\\OpenClaw\\.openclaw\\workspace"
+            },
+            "missing": false,
+            "rawChars": 305,
+            "injectedChars": 305,
+            "truncated": false
+          }
+        ],
+        "skills": {
+          "promptChars": 2734,
+          "hash": "0622c20e46f4cee0537e5fc5834ae4e4fe76487847ef9c95dc4285ba81406beb",
+          "entries": [
+            {
+              "name": "add-model-provider",
+              "blockChars": 22
+            },
+            {
+              "name": "audio-transcribe",
+              "blockChars": 20
+            },
+            {
+              "name": "author-modeladvisor-checks",
+              "blockChars": 30
+            },
+            {
+              "name": "authoring-simulink-inputs",
+              "blockChars": 29
+            },
+            {
+              "name": "blender-dispatch-guard",
+              "blockChars": 26
+            },
+            {
+              "name": "browser-automation",
+              "blockChars": 22
+            },
+            {
+              "name": "building-architecture-models",
+              "blockChars": 32
+            },
+            {
+              "name": "building-simulink-models",
+              "blockChars": 28
+            },
+            {
+              "name": "canvas",
+              "blockChars": 10
+            },
+            {
+              "name": "checking-model-compliance",
+              "blockChars": 29
+            },
+            {
+              "name": "citation-key-propagation-check",
+              "blockChars": 34
+            },
+            {
+              "name": "clawhub",
+              "blockChars": 11
+            },
+            {
+              "name": "cloud-image-bake",
+              "blockChars": 20
+            },
+            {
+              "name": "cmds",
+              "blockChars": 8
+            },
+            {
+              "name": "configure-channel",
+              "blockChars": 21
+            },
+            {
+              "name": "configuring-block-policy",
+              "blockChars": 28
+            },
+            {
+              "name": "control-ui",
+              "blockChars": 14
+            },
+            {
+              "name": "create-blobster",
+              "blockChars": 19
+            },
+            {
+              "name": "create-sdi-run",
+              "blockChars": 18
+            },
+            {
+              "name": "create-template",
+              "blockChars": 19
+            },
+            {
+              "name": "creative-project",
+              "blockChars": 20
+            },
+            {
+              "name": "developing-with-streamlit",
+              "blockChars": 29
+            },
+            {
+              "name": "diagnose-gateway",
+              "blockChars": 20
+            },
+            {
+              "name": "diagram-maker",
+              "blockChars": 17
+            },
+            {
+              "name": "eda-hygiene-guard",
+              "blockChars": 21
+            },
+            {
+              "name": "filee",
+              "blockChars": 9
+            },
+            {
+              "name": "filing-bug-reports",
+              "blockChars": 22
+            },
+            {
+              "name": "find-skills",
+              "blockChars": 15
+            },
+            {
+              "name": "finding-simulink-examples",
+              "blockChars": 29
+            },
+            {
+              "name": "fix-sldv-incompatibility",
+              "blockChars": 28
+            },
+            {
+              "name": "flisr-tie-thermal-load-check",
+              "blockChars": 32
+            },
+            {
+              "name": "flisr-topology-completeness-check",
+              "blockChars": 37
+            },
+            {
+              "name": "frontend-design",
+              "blockChars": 19
+            },
+            {
+              "name": "gdrive",
+              "blockChars": 10
+            },
+            {
+              "name": "generate-requirement-drafts",
+              "blockChars": 31
+            },
+            {
+              "name": "gh-issues",
+              "blockChars": 13
+            },
+            {
+              "name": "github",
+              "blockChars": 10
+            },
+            {
+              "name": "github-publisher-path-leak-fix",
+              "blockChars": 34
+            },
+            {
+              "name": "go",
+              "blockChars": 6
+            },
+            {
+              "name": "healthcheck",
+              "blockChars": 15
+            },
+            {
+              "name": "inject-faults",
+              "blockChars": 17
+            },
+            {
+              "name": "linkedin-launch-kit",
+              "blockChars": 23
+            },
+            {
+              "name": "manage-safety-analysis",
+              "blockChars": 26
+            },
+            {
+              "name": "managing-simulink-projects",
+              "blockChars": 30
+            },
+            {
+              "name": "matlab-analyze-data",
+              "blockChars": 23
+            },
+            {
+              "name": "matlab-analyze-spectrum",
+              "blockChars": 27
+            },
+            {
+              "name": "matlab-analyze-time-frequency-content",
+              "blockChars": 41
+            },
+            {
+              "name": "matlab-availability-check",
+              "blockChars": 29
+            },
+            {
+              "name": "matlab-choose-big-data-solution",
+              "blockChars": 35
+            },
+            {
+              "name": "matlab-configure-scope-object",
+              "blockChars": 33
+            },
+            {
+              "name": "matlab-create-live-script",
+              "blockChars": 29
+            },
+            {
+              "name": "matlab-debug-code",
+              "blockChars": 21
+            },
+            {
+              "name": "matlab-design-adaptive-filter",
+              "blockChars": 33
+            },
+            {
+              "name": "matlab-design-digital-filter",
+              "blockChars": 32
+            },
+            {
+              "name": "matlab-design-dsphdl-ddc",
+              "blockChars": 28
+            },
+            {
+              "name": "matlab-evaluate-acoustic-metrics",
+              "blockChars": 36
+            },
+            {
+              "name": "matlab-extract-battery-features",
+              "blockChars": 35
+            },
+            {
+              "name": "matlab-extract-rotating-machinery-features",
+              "blockChars": 46
+            },
+            {
+              "name": "matlab-extract-signal-features",
+              "blockChars": 34
+            },
+            {
+              "name": "matlab-hardcoded-path-audit",
+              "blockChars": 31
+            },
+            {
+              "name": "matlab-identify-linear-system",
+              "blockChars": 33
+            },
+            {
+              "name": "matlab-import-export-data",
+              "blockChars": 29
+            },
+            {
+              "name": "matlab-install-products",
+              "blockChars": 27
+            },
+            {
+              "name": "matlab-list-products",
+              "blockChars": 24
+            },
+            {
+              "name": "matlab-play-record-audio",
+              "blockChars": 28
+            },
+            {
+              "name": "matlab-prepare-signal-data",
+              "blockChars": 30
+            },
+            {
+              "name": "matlab-process-streaming-audio",
+              "blockChars": 34
+            },
+            {
+              "name": "matlab-r2024b-simulation-workarounds",
+              "blockChars": 40
+            },
+            {
+              "name": "matlab-read-documentation",
+              "blockChars": 29
+            },
+            {
+              "name": "matlab-review-code",
+              "blockChars": 22
+            },
+            {
+              "name": "matlab-secure-credentials",
+              "blockChars": 29
+            },
+            {
+              "name": "matlab-solve-optimization",
+              "blockChars": 29
+            },
+            {
+              "name": "matlab-solve-pde",
+              "blockChars": 20
+            },
+            {
+              "name": "matlab-use-symbolic-math",
+              "blockChars": 28
+            },
+            {
+              "name": "matlab-validate-function-arguments",
+              "blockChars": 38
+            },
+            {
+              "name": "matlab-write-audio-plugin",
+              "blockChars": 29
+            },
+            {
+              "name": "meme-maker",
+              "blockChars": 14
+            },
+            {
+              "name": "nano-pdf",
+              "blockChars": 12
+            },
+            {
+              "name": "node-connect",
+              "blockChars": 16
+            },
+            {
+              "name": "node-inspect-debugger",
+              "blockChars": 25
+            },
+            {
+              "name": "notion",
+              "blockChars": 10
+            },
+            {
+              "name": "ponytail",
+              "blockChars": 12
+            },
+            {
+              "name": "report-visual-pack",
+              "blockChars": 22
+            },
+            {
+              "name": "report-writer-latex-tectonic",
+              "blockChars": 32
+            },
+            {
+              "name": "resolve-design-errors",
+              "blockChars": 25
+            },
+            {
+              "name": "self-improving-agent",
+              "blockChars": 24
+            },
+            {
+              "name": "setup-custom-libraries",
+              "blockChars": 26
+            },
+            {
+              "name": "simscape-write-ssc",
+              "blockChars": 22
+            },
+            {
+              "name": "simulating-simulink-models",
+              "blockChars": 30
+            },
+            {
+              "name": "simulation-doc-code-sync-check",
+              "blockChars": 34
+            },
+            {
+              "name": "simulink-author-classic-autosar-swc",
+              "blockChars": 39
+            },
+            {
+              "name": "simulink-check-rapid-accelerator-compatibility",
+              "blockChars": 50
+            },
+            {
+              "name": "simulink-collect-metrics",
+              "blockChars": 28
+            },
+            {
+              "name": "simulink-configure-code-interfaces",
+              "blockChars": 38
+            },
+            {
+              "name": "simulink-configure-model-for-code-generation",
+              "blockChars": 48
+            },
+            {
+              "name": "simulink-configure-real-time-model",
+              "blockChars": 38
+            }
+          ]
+        },
+        "tools": {
+          "listChars": 0,
+          "schemaChars": 84617,
+          "entries": [
+            {
+              "name": "ls",
+              "summaryChars": 192,
+              "summaryHash": "90bdd7a772f66ad236d45f18e28ee873b8c795fe219804f2c19074a867423e20",
+              "schemaChars": 254,
+              "schemaHash": "ebe8d6a85b7011ec7e0d43a759b3b53b1ce96e682f54a64312b10e89260e9af9",
+              "propertiesCount": 3,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "read",
+              "summaryChars": 204,
+              "summaryHash": "9af395636d50f5922d62e70b91f9e16bcc5227d2976cb07f64f61a76d51a875a",
+              "schemaChars": 481,
+              "schemaHash": "b1b9b637dfe1dfade40f50c37cf840a298f1992b534cb9425b7470233a6b0cbb",
+              "propertiesCount": 5,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "edit",
+              "summaryChars": 130,
+              "summaryHash": "4149500b1f6501ec6450e4c048bdb6844764dd4a888a10846726cbbc7256152e",
+              "schemaChars": 501,
+              "schemaHash": "adf3140833ca927b84c66c989d6833fdcbd9de011dd2ffc59f9a2c4d3c25f127",
+              "propertiesCount": 2,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "write",
+              "summaryChars": 49,
+              "summaryHash": "f9ce3d8ac929a51498c03331b97c59bfaa2bb4d25580a5ddf0102e6a8e173aec",
+              "schemaChars": 191,
+              "schemaHash": "b61d2da23febf5fbda55e391526f36d283e9e9fb7f1a1dbadcf5c618a0632287",
+              "propertiesCount": 2,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "apply_patch",
+              "summaryChars": 71,
+              "summaryHash": "5c1173efe93d080a386a23216bc3e58db2e0033eb3ddea697eb2439938b7cae4",
+              "schemaChars": 153,
+              "schemaHash": "05521268363ff4f191472c90d69ef08a503ba9acf1d2febc50b3ee68db32ab65",
+              "propertiesCount": 1,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "exec",
+              "summaryChars": 1512,
+              "summaryHash": "82a40f838adc1f1759d8d0d0a473922c73e99d5b5771a5b5e92e1d287ea2aeb3",
+              "schemaChars": 2382,
+              "schemaHash": "344e8cc0397510d08b43a221b5a351d1f2a1206437d2c9d798a21af6856971ef",
+              "propertiesCount": 13,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "process",
+              "summaryChars": 858,
+              "summaryHash": "6e7908736e1134f50f31d87d0700942bb5280a352906d9b62327135c80d63983",
+              "schemaChars": 1164,
+              "schemaHash": "6cf3281369349e15ea532e644c8ec7f94c96fa6a4e3287272c8cfe90b0960516",
+              "propertiesCount": 12,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "message",
+              "summaryChars": 185,
+              "summaryHash": "e0d1c31787c868e395e7bc36d8a84960ff140ca7ee8c44283ea391f85380867e",
+              "schemaChars": 9294,
+              "schemaHash": "22a4588536f256b2852593e107704f2b36fa48cfc8674c9c0f482af03c33725f",
+              "propertiesCount": 67,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "session_project",
+              "summaryChars": 462,
+              "summaryHash": "c038a4e22d5f4a00b401b986bb3034b545b684cfb0a40869ccb11f60ba38c1f8",
+              "schemaChars": 220,
+              "schemaHash": "3f7885a1c18b0328a5010fbb5188259c9f2f56350c854577084fe8f3b4ddd998",
+              "propertiesCount": 3,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "openclaw",
+              "summaryChars": 1439,
+              "summaryHash": "3ac3689c6790cefdad944a065caa600d0ba3cb8645dedfcb1aa6400558edcc45",
+              "schemaChars": 312,
+              "schemaHash": "133bbea117e2dbc56676670bc17097060061fad91e7db752621b638cf850c73f",
+              "propertiesCount": 3,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "progress_card",
+              "summaryChars": 824,
+              "summaryHash": "af87a311099bfbc3cef3ed386c93f589c1af6f6a5aa866294c26cbece7bae3b0",
+              "schemaChars": 401,
+              "schemaHash": "17936a8909b680a54f70957a8468dec2db700c94ee3fd327ddcad13e4e11c32f",
+              "propertiesCount": 2,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "ask_user",
+              "summaryChars": 292,
+              "summaryHash": "b4ccba75830481595f564e8e510c4ec149a0b17393825421611b91d7bafafc7e",
+              "schemaChars": 2736,
+              "schemaHash": "2d6e8445aa8ec0821b42dbbdc477d29afedec00c1f8556352c5205f93a74c294",
+              "propertiesCount": 3,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "sessions_yield",
+              "summaryChars": 670,
+              "summaryHash": "7775d4bb7692b88eb863b0a8266815d4c5b95eb4cc37a031d09aec9f3a589fd0",
+              "schemaChars": 682,
+              "schemaHash": "cae7db7a0eacaa3c871725f74919a90b8422bd09a808d96d1dd2aa20ec7f3f88",
+              "propertiesCount": 3,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "view_image",
+              "summaryChars": 251,
+              "summaryHash": "e2376193be463d237e7adf38be13783d31bd56422917718b2dd6f3fd6ed216f2",
+              "schemaChars": 360,
+              "schemaHash": "d8118d854eb7c2cb3e6ce3b36dc55f653a1a868c02c411f95ace140807ab81a3",
+              "propertiesCount": 5,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "tool_search",
+              "summaryChars": 578,
+              "summaryHash": "12968dbcc400e0a77bd50f256ad6d45b9d83a99db1ec3c7d9b8a24ccbc86eaab",
+              "schemaChars": 1139,
+              "schemaHash": "0a78304973631f66103ff3f0c767433fdc00fb89d629bd5b12d1ada29940d382",
+              "propertiesCount": 3,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "tool_describe",
+              "summaryChars": 195,
+              "summaryHash": "315941ec801884bbab10e2c383a26d4ae3f0777c5afb566a550305f900669ca7",
+              "schemaChars": 466,
+              "schemaHash": "9462d46519dcafaf21e875401fe5fce3fa5fec8bcd201aaf004017fcb8f0343f",
+              "propertiesCount": 2,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "dispatch_action",
+              "summaryChars": 242,
+              "summaryHash": "cf72e84848e712bf0d5ede108ce5c727df5a9e4e36febd4ed9f94122fb4dfbc6",
+              "schemaChars": 210,
+              "schemaHash": "f48bfb0705c11b32ccbdfd456b791ce458604b1f51b1e31f61bc2d7b25ae07b9",
+              "propertiesCount": 2,
+              "source": "openclaw",
+              "sourceName": "core"
+            },
+            {
+              "name": "blender__animate",
+              "summaryChars": 309,
+              "summaryHash": "8bcc92444fa5d4089275f3f14247cb3307b9564618bea5e2bbb9c58d9b4b8e4f",
+              "schemaChars": 2532,
+              "schemaHash": "bcdde21dcc6344b0da60181686d64c9a7ddde1f9e708d51232c3a96ce21c02f7",
+              "propertiesCount": 23,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__assets",
+              "summaryChars": 714,
+              "summaryHash": "c71deb8b7b976f5285871099130eabe96cf9ce6eefa6a993c92efec5e2cfaf77",
+              "schemaChars": 1367,
+              "schemaHash": "47cee6ce7ca59c750c4cda173d33f65f86ee01d346c6fcd4b293c00e87d4f289",
+              "propertiesCount": 9,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__bake",
+              "summaryChars": 275,
+              "summaryHash": "596890ef2d99956fe312d6d72d1a2a2f5a530c9fec1e238fbcdeedb378ed7e38",
+              "schemaChars": 1605,
+              "schemaHash": "820710055ff328e78e6394e4309a6666b204e9bd03f9432f342049b0df6978a0",
+              "propertiesCount": 12,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__batch",
+              "summaryChars": 586,
+              "summaryHash": "2cb4e118dba95e85e82f8af89a400713817274a4bc955409a249fcb863b4c3f4",
+              "schemaChars": 1470,
+              "schemaHash": "540f082a59eb63624edcd28d2c19523dd9c2500d01a712bfab9e56c857bd3977",
+              "propertiesCount": 6,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__exec",
+              "summaryChars": 356,
+              "summaryHash": "a408a7ff32557ba50c576810d231a7f50d854daf150ed04752da6661225bcc37",
+              "schemaChars": 1050,
+              "schemaHash": "8ccff53d88d5fef510a97c94f9c050240a4b38e360e5c097033d6664c4f4446f",
+              "propertiesCount": 6,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__file",
+              "summaryChars": 746,
+              "summaryHash": "ffbbd2cfbafad58ce1b506ab151b60115bf4324a989ec5313d3c942316cee09d",
+              "schemaChars": 5262,
+              "schemaHash": "3dd40b090c56fce8feae9fc57fac936d131badbc47131d38a61689479c2d673e",
+              "propertiesCount": 25,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__inspect",
+              "summaryChars": 643,
+              "summaryHash": "6801c81b28fc7b344d6b8a0f904f587b7ef005349daeb14234c5bcc372b9feff",
+              "schemaChars": 2126,
+              "schemaHash": "7f12f767dde978330f3bebbc4ddc1076be314a4b29cc48e63e847d06219025e4",
+              "propertiesCount": 13,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__look",
+              "summaryChars": 584,
+              "summaryHash": "01f5b77f33033970f205e14bd794d8e5546468a015b98a3f2e4ff14becc95f91",
+              "schemaChars": 3904,
+              "schemaHash": "a8e70c03ebf1b9d431fbd09beb7715b6bef11102cccd42a66532b4b3238d7b15",
+              "propertiesCount": 17,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__material",
+              "summaryChars": 615,
+              "summaryHash": "9182d4d7c8b3da57bc6b62a1a8c4688897ca815df6abd6becda0c1a0e837303e",
+              "schemaChars": 4079,
+              "schemaHash": "bd66d25c397f783464aed4020ddcb9deb9aaeabc21376bf091584e66a1e3ea8e",
+              "propertiesCount": 30,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__measure",
+              "summaryChars": 911,
+              "summaryHash": "09d3636e9d31db8049c0aed7b86fd3090ce63b6fe955d20ccfa4540a4e87cf56",
+              "schemaChars": 5161,
+              "schemaHash": "71b9e9fc38c99fd5d8873626a3e2428fc44691453b73664c4e03b4155ba9422e",
+              "propertiesCount": 23,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__mesh_edit",
+              "summaryChars": 906,
+              "summaryHash": "6c47826e1ef574125a4937b7c44032422084a505be892100758180455bde4ed4",
+              "schemaChars": 6225,
+              "schemaHash": "2ea66df92042cfca0b03885d494cd7a1e40d1982e7839d5d351d935897918cfd",
+              "propertiesCount": 29,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__modifier",
+              "summaryChars": 253,
+              "summaryHash": "86276020a77ed3f7245e86c6bd858e731aa34ab22fa12b56683d2025d584ce15",
+              "schemaChars": 1540,
+              "schemaHash": "310c4e6873333da61922b2d606daac0afdc39b42df41d4e21e0523588ce4f7e8",
+              "propertiesCount": 9,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__nodes",
+              "summaryChars": 361,
+              "summaryHash": "06492d93c86439af70bc67e0e7caca77a899ce74c6063426ea1e1c1286e73f3e",
+              "schemaChars": 2561,
+              "schemaHash": "3ee45d638f20db073f5aa277739083aa8b3c48184c813ed379e0de6612b0846c",
+              "propertiesCount": 6,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__object",
+              "summaryChars": 828,
+              "summaryHash": "29133c87d92bb4dac82ab7d2f44d11f8cd6fc9780ca643f8807d1f874cfd6fd6",
+              "schemaChars": 7138,
+              "schemaHash": "b94c00fae1bff3ded9912fd3a22b10792d8fa4ce9dbc9999da8d5a7efdc44865",
+              "propertiesCount": 34,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__prompts_get",
+              "summaryChars": 86,
+              "summaryHash": "26260fac0fc68162463a0a3e8874bfa9eb32bc8fe53a8a7555cd32492a8b4399",
+              "schemaChars": 177,
+              "schemaHash": "6dab2e3539ad21ebb5401c191837d8bd6cd4d60e8380a59b364c1fbe3ca2e306",
+              "propertiesCount": 2,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__prompts_list",
+              "summaryChars": 92,
+              "summaryHash": "b172fb2fba1d5efabb420be25b98107630bd74bf14496871aa2fba6b34b1f8df",
+              "schemaChars": 33,
+              "schemaHash": "8243f0af367f188a376f2c17b5eabe872a2f7a979813e0d4e2be6d594c2aa259",
+              "propertiesCount": 0,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__render",
+              "summaryChars": 848,
+              "summaryHash": "f8af53ba36577bbf64b82b1a6a6ac3f88498e700c8a0ab2fbe7511d7078f6c9a",
+              "schemaChars": 7190,
+              "schemaHash": "cb95c50f9b10592eda70bd0f0c659ff124e2b9a994c2238cd7f582d347b8a381",
+              "propertiesCount": 47,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__resources_list",
+              "summaryChars": 97,
+              "summaryHash": "743f27e352aea2630484cfa91c6a87bb54f4cb8ef68cba3ba6cc23abd5ab37cc",
+              "schemaChars": 33,
+              "schemaHash": "8243f0af367f188a376f2c17b5eabe872a2f7a979813e0d4e2be6d594c2aa259",
+              "propertiesCount": 0,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__resources_read",
+              "summaryChars": 91,
+              "summaryHash": "f7e4344570a47b858631eb06fe50c087fc269dcb14b106b1543f7fb21a3333cb",
+              "schemaChars": 104,
+              "schemaHash": "af27eb045b8ea1e79801b467c4b872a299c3e659028bb7c78bc45e6bc65ef198",
+              "propertiesCount": 1,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__scene",
+              "summaryChars": 449,
+              "summaryHash": "a1011c3cb4226fc2664e7b45a69a7a91af61cca55d7517c4639a58a3acffc96f",
+              "schemaChars": 2118,
+              "schemaHash": "76428565517dff6d52f481136a374c23371b6dcc047a578d88c183716740e862",
+              "propertiesCount": 14,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__session",
+              "summaryChars": 123,
+              "summaryHash": "923deac74b2c3e93c8f1722858a74e86dfa2f4b461f2d6b726db14f85521eb71",
+              "schemaChars": 900,
+              "schemaHash": "1e7834b09f393a4e6eab27c2383de3472b9537da2284119e62795d24c112d6f5",
+              "propertiesCount": 6,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__set",
+              "summaryChars": 234,
+              "summaryHash": "aaff7eb1bcdad195537dc8e7395f0b8ce7efff7106b29f6e2d20e688222913d3",
+              "schemaChars": 602,
+              "schemaHash": "fd6b3370a742b8c1db67ebed9e8a6734157cde102eb8660784465c4323f7c746",
+              "propertiesCount": 3,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__stage",
+              "summaryChars": 633,
+              "summaryHash": "39013d8f2eeb8098bd7376d979b628591877d1bbe534c2d65e05a733fca9d0d3",
+              "schemaChars": 3208,
+              "schemaHash": "9b74ba62e1bf8ed039fa8b80da58b70359addb6d86151e9d22bec4350a5e1a38",
+              "propertiesCount": 23,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__undo",
+              "summaryChars": 102,
+              "summaryHash": "22c72e7e2828360effb308a29160b79741c6bbe035986a584cb23e31c19d8263",
+              "schemaChars": 285,
+              "schemaHash": "fe4f94fb26cfffaac7ccd4a9aae00151c56f1d7f063c7686d1cab5a67050bc9e",
+              "propertiesCount": 3,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            },
+            {
+              "name": "blender__uv",
+              "summaryChars": 466,
+              "summaryHash": "b810b8c675dcde0a7daa70cc68671a6c5bc4b9670c184655549fb2e9a7693bca",
+              "schemaChars": 3001,
+              "schemaHash": "daa4986c9f560eea1a7a2589a961ca0b9c1d0cd60d9c3ae3cf9675023a0ad05e",
+              "propertiesCount": 15,
+              "source": "mcp",
+              "sourceName": "blender",
+              "serverName": "blender"
+            }
+          ],
+          "deferred": {
+            "entries": [
+              {
+                "name": "arxiv__check_alerts",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 244
+              },
+              {
+                "name": "arxiv__citation_graph",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 300
+              },
+              {
+                "name": "arxiv__download_paper",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 924
+              },
+              {
+                "name": "arxiv__export_citations",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 287
+              },
+              {
+                "name": "arxiv__get_abstract",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 185
+              },
+              {
+                "name": "arxiv__get_paper_latex",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 597
+              },
+              {
+                "name": "arxiv__get_paper_latex_section",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 732
+              },
+              {
+                "name": "arxiv__get_paper_outline",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 396
+              },
+              {
+                "name": "arxiv__list_paper_latex_sections",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 396
+              },
+              {
+                "name": "arxiv__list_papers",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 245
+              },
+              {
+                "name": "arxiv__list_watches",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 62
+              },
+              {
+                "name": "arxiv__prompts_get",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 177
+              },
+              {
+                "name": "arxiv__prompts_list",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 33
+              },
+              {
+                "name": "arxiv__read_paper",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 655
+              },
+              {
+                "name": "arxiv__read_paper_section",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 640
+              },
+              {
+                "name": "arxiv__reindex",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 181
+              },
+              {
+                "name": "arxiv__search_paper_text",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 522
+              },
+              {
+                "name": "arxiv__search_papers",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 1103
+              },
+              {
+                "name": "arxiv__semantic_search",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 344
+              },
+              {
+                "name": "arxiv__unwatch_topic",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 209
+              },
+              {
+                "name": "arxiv__watch_topic",
+                "source": "mcp",
+                "sourceName": "arxiv",
+                "serverName": "arxiv",
+                "schemaChars": 724
+              },
+              {
+                "name": "context7__prompts_get",
+                "source": "mcp",
+                "sourceName": "context7",
+                "serverName": "context7",
+                "schemaChars": 177
+              },
+              {
+                "name": "context7__prompts_list",
+                "source": "mcp",
+                "sourceName": "context7",
+                "serverName": "context7",
+                "schemaChars": 33
+              },
+              {
+                "name": "context7__query-docs",
+                "source": "mcp",
+                "sourceName": "context7",
+                "serverName": "context7",
+                "schemaChars": 1668
+              },
+              {
+                "name": "context7__resolve-library-id",
+                "source": "mcp",
+                "sourceName": "context7",
+                "serverName": "context7",
+                "schemaChars": 796
+              },
+              {
+                "name": "context7__resources_list",
+                "source": "mcp",
+                "sourceName": "context7",
+                "serverName": "context7",
+                "schemaChars": 33
+              },
+              {
+                "name": "context7__resources_read",
+                "source": "mcp",
+                "sourceName": "context7",
+                "serverName": "context7",
+                "schemaChars": 104
+              },
+              {
+                "name": "deskdive__desktop_act",
+                "source": "mcp",
+                "sourceName": "deskdive",
+                "serverName": "deskdive",
+                "schemaChars": 9315
+              },
+              {
+                "name": "deskdive__desktop_observe",
+                "source": "mcp",
+                "sourceName": "deskdive",
+                "serverName": "deskdive",
+                "schemaChars": 549
+              },
+              {
+                "name": "deskdive__overlay_annotate",
+                "source": "mcp",
+                "sourceName": "deskdive",
+                "serverName": "deskdive",
+                "schemaChars": 1783
+              },
+              {
+                "name": "deskdive__session_resume",
+                "source": "mcp",
+                "sourceName": "deskdive",
+                "serverName": "deskdive",
+                "schemaChars": 62
+              },
+              {
+                "name": "deskdive__session_status",
+                "source": "mcp",
+                "sourceName": "deskdive",
+                "serverName": "deskdive",
+                "schemaChars": 62
+              },
+              {
+                "name": "deskdive__session_stop",
+                "source": "mcp",
+                "sourceName": "deskdive",
+                "serverName": "deskdive",
+                "schemaChars": 62
+              },
+              {
+                "name": "fetch__fetch",
+                "source": "mcp",
+                "sourceName": "fetch",
+                "serverName": "fetch",
+                "schemaChars": 962
+              },
+              {
+                "name": "fetch__prompts_get",
+                "source": "mcp",
+                "sourceName": "fetch",
+                "serverName": "fetch",
+                "schemaChars": 177
+              },
+              {
+                "name": "fetch__prompts_list",
+                "source": "mcp",
+                "sourceName": "fetch",
+                "serverName": "fetch",
+                "schemaChars": 33
+              },
+              {
+                "name": "fetch__resources_list",
+                "source": "mcp",
+                "sourceName": "fetch",
+                "serverName": "fetch",
+                "schemaChars": 33
+              },
+              {
+                "name": "fetch__resources_read",
+                "source": "mcp",
+                "sourceName": "fetch",
+                "serverName": "fetch",
+                "schemaChars": 104
+              },
+              {
+                "name": "matlab__check_matlab_code",
+                "source": "mcp",
+                "sourceName": "matlab",
+                "serverName": "matlab",
+                "schemaChars": 351
+              },
+              {
+                "name": "matlab__detect_matlab_toolboxes",
+                "source": "mcp",
+                "sourceName": "matlab",
+                "serverName": "matlab",
+                "schemaChars": 62
+              },
+              {
+                "name": "matlab__evaluate_matlab_code",
+                "source": "mcp",
+                "sourceName": "matlab",
+                "serverName": "matlab",
+                "schemaChars": 438
+              },
+              {
+                "name": "matlab__resources_list",
+                "source": "mcp",
+                "sourceName": "matlab",
+                "serverName": "matlab",
+                "schemaChars": 33
+              },
+              {
+                "name": "matlab__resources_read",
+                "source": "mcp",
+                "sourceName": "matlab",
+                "serverName": "matlab",
+                "schemaChars": 104
+              },
+              {
+                "name": "matlab__run_matlab_file",
+                "source": "mcp",
+                "sourceName": "matlab",
+                "serverName": "matlab",
+                "schemaChars": 348
+              },
+              {
+                "name": "matlab__run_matlab_test_file",
+                "source": "mcp",
+                "sourceName": "matlab",
+                "serverName": "matlab",
+                "schemaChars": 373
+              },
+              {
+                "name": "playwright__browser_click",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 770
+              },
+              {
+                "name": "playwright__browser_close",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 119
+              },
+              {
+                "name": "playwright__browser_console_messages",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 716
+              },
+              {
+                "name": "playwright__browser_drag",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 717
+              },
+              {
+                "name": "playwright__browser_drop",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 766
+              },
+              {
+                "name": "playwright__browser_emulate_media",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 855
+              },
+              {
+                "name": "playwright__browser_evaluate",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 1035
+              },
+              {
+                "name": "playwright__browser_file_upload",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 305
+              },
+              {
+                "name": "playwright__browser_fill_form",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 968
+              },
+              {
+                "name": "playwright__browser_find",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 837
+              },
+              {
+                "name": "playwright__browser_handle_dialog",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 312
+              },
+              {
+                "name": "playwright__browser_hover",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 401
+              },
+              {
+                "name": "playwright__browser_navigate",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 200
+              },
+              {
+                "name": "playwright__browser_navigate_back",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 119
+              },
+              {
+                "name": "playwright__browser_network_request",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 660
+              },
+              {
+                "name": "playwright__browser_network_requests",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 771
+              },
+              {
+                "name": "playwright__browser_press_key",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 257
+              },
+              {
+                "name": "playwright__browser_resize",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 290
+              },
+              {
+                "name": "playwright__browser_run_code_unsafe",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 638
+              },
+              {
+                "name": "playwright__browser_select_option",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 568
+              },
+              {
+                "name": "playwright__browser_snapshot",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 698
+              },
+              {
+                "name": "playwright__browser_tabs",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 759
+              },
+              {
+                "name": "playwright__browser_take_screenshot",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 1566
+              },
+              {
+                "name": "playwright__browser_type",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 752
+              },
+              {
+                "name": "playwright__browser_wait_for",
+                "source": "mcp",
+                "sourceName": "playwright",
+                "serverName": "playwright",
+                "schemaChars": 445
+              },
+              {
+                "name": "browser",
+                "source": "openclaw",
+                "sourceName": "browser",
+                "schemaChars": 4941
+              },
+              {
+                "name": "canvas",
+                "source": "openclaw",
+                "sourceName": "canvas",
+                "schemaChars": 334
+              },
+              {
+                "name": "agents_list",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 33
+              },
+              {
+                "name": "agents_wait",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 500
+              },
+              {
+                "name": "automations",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 13477
+              },
+              {
+                "name": "computer",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 5085
+              },
+              {
+                "name": "conversations_list",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 182
+              },
+              {
+                "name": "conversations_send",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 212
+              },
+              {
+                "name": "conversations_turn",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 274
+              },
+              {
+                "name": "create_goal",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 306
+              },
+              {
+                "name": "dashboard",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 2581
+              },
+              {
+                "name": "dismiss_task",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 295
+              },
+              {
+                "name": "gateway",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 915
+              },
+              {
+                "name": "get_goal",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 33
+              },
+              {
+                "name": "github_identity_status",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 62
+              },
+              {
+                "name": "github_publish",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 1197
+              },
+              {
+                "name": "image_generate",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 2924
+              },
+              {
+                "name": "mobile_ui",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 1978
+              },
+              {
+                "name": "music_generate",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 1015
+              },
+              {
+                "name": "nodes",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 2913
+              },
+              {
+                "name": "pdf",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 472
+              },
+              {
+                "name": "plugins",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 947
+              },
+              {
+                "name": "portal",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 543
+              },
+              {
+                "name": "presence",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 990
+              },
+              {
+                "name": "screen",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 1060
+              },
+              {
+                "name": "secrets",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 1211
+              },
+              {
+                "name": "session_status",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 356
+              },
+              {
+                "name": "sessions",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 5399
+              },
+              {
+                "name": "sessions_create",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 819
+              },
+              {
+                "name": "sessions_history",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 1348
+              },
+              {
+                "name": "sessions_list",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 1327
+              },
+              {
+                "name": "sessions_search",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 526
+              },
+              {
+                "name": "sessions_send",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 889
+              },
+              {
+                "name": "sessions_spawn",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 7547
+              },
+              {
+                "name": "show_widget",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 4885
+              },
+              {
+                "name": "skill_library",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 1414
+              },
+              {
+                "name": "skills_read",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 138
+              },
+              {
+                "name": "skills_search",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 162
+              },
+              {
+                "name": "subagents",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 320
+              },
+              {
+                "name": "suggest_task",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 795
+              },
+              {
+                "name": "terminal",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 419
+              },
+              {
+                "name": "theme",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 4957
+              },
+              {
+                "name": "transcripts",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 1099
+              },
+              {
+                "name": "tts",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 264
+              },
+              {
+                "name": "update_goal",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 280
+              },
+              {
+                "name": "video_generate",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 2014
+              },
+              {
+                "name": "web_fetch",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 317
+              },
+              {
+                "name": "web_search",
+                "source": "openclaw",
+                "sourceName": "core",
+                "schemaChars": 991
+              },
+              {
+                "name": "deep_research",
+                "source": "openclaw",
+                "sourceName": "deep-research",
+                "schemaChars": 1771
+              },
+              {
+                "name": "dir_fetch",
+                "source": "openclaw",
+                "sourceName": "file-transfer",
+                "schemaChars": 575
+              },
+              {
+                "name": "dir_list",
+                "source": "openclaw",
+                "sourceName": "file-transfer",
+                "schemaChars": 660
+              },
+              {
+                "name": "file_fetch",
+                "source": "openclaw",
+                "sourceName": "file-transfer",
+                "schemaChars": 545
+              },
+              {
+                "name": "file_write",
+                "source": "openclaw",
+                "sourceName": "file-transfer",
+                "schemaChars": 1028
+              },
+              {
+                "name": "firecrawl_scrape",
+                "source": "openclaw",
+                "sourceName": "firecrawl",
+                "schemaChars": 957
+              },
+              {
+                "name": "firecrawl_search",
+                "source": "openclaw",
+                "sourceName": "firecrawl",
+                "schemaChars": 1533
+              },
+              {
+                "name": "github_read",
+                "source": "openclaw",
+                "sourceName": "github",
+                "schemaChars": 321
+              },
+              {
+                "name": "github_search",
+                "source": "openclaw",
+                "sourceName": "github",
+                "schemaChars": 587
+              },
+              {
+                "name": "lobster",
+                "source": "openclaw",
+                "sourceName": "lobster",
+                "schemaChars": 628
+              },
+              {
+                "name": "intent",
+                "source": "openclaw",
+                "sourceName": "memory-core",
+                "schemaChars": 641
+              },
+              {
+                "name": "memory_get",
+                "source": "openclaw",
+                "sourceName": "memory-core",
+                "schemaChars": 241
+              },
+              {
+                "name": "memory_search",
+                "source": "openclaw",
+                "sourceName": "memory-core",
+                "schemaChars": 250
+              },
+              {
+                "name": "skill_workshop",
+                "source": "openclaw",
+                "sourceName": "skill-workshop",
+                "schemaChars": 1062
+              },
+              {
+                "name": "talk_voice",
+                "source": "openclaw",
+                "sourceName": "talk-voice",
+                "schemaChars": 212
+              }
+            ],
+            "schemaChars": 133899
+          }
+        },
+        "currentTurn": {
+          "promptChars": 305,
+          "runtimeContextChars": 831,
+          "modelOnlyPromptChars": 0
+        }
+      },
+      "finalPromptText": "MICRO-TASK T6.10 in project D:\\OpenClaw\\.openclaw\\workspace\\ccv_1p_v2. Read Card T6.10 in site_state/blueprints/T6_blueprint.md. Objective: Package clean Overleaf ZIP. Allowed edit scope: report_kit. Produce expected outputs ['report_kit']. Do NOT rerun other phases or touch locked files. Stop when done.",
+      "finalAssistantVisibleText": "T6.10 complete.\n\n**Done:** Packaged a clean Overleaf ZIP at `report_kit/ccv_1p_v2_overleaf.zip` (4.9 MB, 36 entries).\n\n**Contents (zip root — Overleaf convention):**\n- `main.tex`, `references.bib`\n- `figures/` — 20 PNGs (flowchart, 3D hero, waveforms, SPICE decks, schematic, PCB 3D views, thumbnail)\n- `tables/` — 5 BOM/CPL/corner/nominal metric `.tex` tables\n- `diagrams/01_system_flowchart.mmd`\n- `nominal_metrics.csv`, `corner_sweep.csv`, `audit_report.json`, `verified_summary.json`, `mermaid_meta.json`, `simulink_figures.json`, `simulink_meta.json`, `TRUTH_GATE_REPORT.md`\n\n**Excluded (kept clean):** build artifacts `main.log`/`main.pdf`, scratch archive `_archive_stale/`, empty `sections/`. Temp check dir removed; zero scratch files left behind.\n\n**Validator check:** `report_kit/*.zip` → 1 match (≥1 required) → contract passes.\n\nScope respected: only `report_kit` was touched; no upstream locked files modified, no other phases rerun.",
+      "finalAssistantRawText": "T6.10 complete.\n\n**Done:** Packaged a clean Overleaf ZIP at `report_kit/ccv_1p_v2_overleaf.zip` (4.9 MB, 36 entries).\n\n**Contents (zip root — Overleaf convention):**\n- `main.tex`, `references.bib`\n- `figures/` — 20 PNGs (flowchart, 3D hero, waveforms, SPICE decks, schematic, PCB 3D views, thumbnail)\n- `tables/` — 5 BOM/CPL/corner/nominal metric `.tex` tables\n- `diagrams/01_system_flowchart.mmd`\n- `nominal_metrics.csv`, `corner_sweep.csv`, `audit_report.json`, `verified_summary.json`, `mermaid_meta.json`, `simulink_figures.json`, `simulink_meta.json`, `TRUTH_GATE_REPORT.md`\n\n**Excluded (kept clean):** build artifacts `main.log`/`main.pdf`, scratch archive `_archive_stale/`, empty `sections/`. Temp check dir removed; zero scratch files left behind.\n\n**Validator check:** `report_kit/*.zip` → 1 match (≥1 required) → contract passes.\n\nScope respected: only `report_kit` was touched; no upstream locked files modified, no other phases rerun.",
+      "replayInvalid": true,
+      "livenessState": "working",
+      "stopReason": "stop",
+      "completion": {
+        "stopReason": "stop",
+        "finishReason": "stop"
+      },
+      "terminalReply": {
+        "disposition": "visible",
+        "text": "T6.10 complete.\n\n**Done:** Packaged a clean Overleaf ZIP at `report_kit/ccv_1p_v2_overleaf.zip` (4.9 MB, 36 entries).\n\n**Contents (zip root — Overleaf convention):**\n- `main.tex`, `references.bib`\n- `figures/` — 20 PNGs (flowchart, 3D hero, waveforms, SPICE decks, schematic, PCB 3D views, thumbnail)\n- `tables/` — 5 BOM/CPL/corner/nominal metric `.tex` tables\n- `diagrams/01_system_flowchart.mmd`\n- `nominal_metrics.csv`, `corner_sweep.csv`, `audit_report.json`, `verified_summary.json`, `mermaid_meta.json`, `simulink_figures.json`, `simulink_meta.json`, `TRUTH_GATE_REPORT.md`\n\n**Excluded (kept clean):** build artifacts `main.log`/`main.pdf`, scratch archive `_archive_stale/`, empty `sections/`. Temp check dir removed; zero scratch files left behind.\n\n**Validator check:** `report_kit/*.zip` → 1 match (≥1 required) → contract passes.\n\nScope respected: only `report_kit` was touched; no upstream locked files modified, no other phases rerun.",
+        "modelRouteChange": "Model route changed: nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b → nvidia/private/nvidia/nemotron-3.5-super-120b-a12b."
+      },
+      "terminalReplyExpectation": "result-required",
+      "executionTrace": {
+        "winnerProvider": "nvidia",
+        "winnerModel": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "attempts": [
+          {
+            "provider": "nvidia",
+            "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+            "result": "success",
+            "stage": "assistant"
+          }
+        ],
+        "fallbackUsed": false,
+        "runner": "embedded"
+      },
+      "requestShaping": {
+        "authMode": "auth-profile",
+        "thinking": "medium"
+      },
+      "toolSummary": {
+        "calls": 15,
+        "tools": [
+          "read",
+          "ls",
+          "exec"
+        ],
+        "failures": 0
+      },
+      "finalAssistantMessageRawText": "T6.10 complete.\n\n**Done:** Packaged a clean Overleaf ZIP at `report_kit/ccv_1p_v2_overleaf.zip` (4.9 MB, 36 entries).\n\n**Contents (zip root — Overleaf convention):**\n- `main.tex`, `references.bib`\n- `figures/` — 20 PNGs (flowchart, 3D hero, waveforms, SPICE decks, schematic, PCB 3D views, thumbnail)\n- `tables/` — 5 BOM/CPL/corner/nominal metric `.tex` tables\n- `diagrams/01_system_flowchart.mmd`\n- `nominal_metrics.csv`, `corner_sweep.csv`, `audit_report.json`, `verified_summary.json`, `mermaid_meta.json`, `simulink_figures.json`, `simulink_meta.json`, `TRUTH_GATE_REPORT.md`\n\n**Excluded (kept clean):** build artifacts `main.log`/`main.pdf`, scratch archive `_archive_stale/`, empty `sections/`. Temp check dir removed; zero scratch files left behind.\n\n**Validator check:** `report_kit/*.zip` → 1 match (≥1 required) → contract passes.\n\nScope respected: only `report_kit` was touched; no upstream locked files modified, no other phases rerun."
+    },
+    "sourceReplyDeliveryState": "missing"
+  }
+}
+

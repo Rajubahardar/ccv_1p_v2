@@ -1,0 +1,49 @@
+* ccv_1p_v2 - RC Snubber dV/dt & Power Dissipation Verification (100 ohm / 0.1 uF)
+* Worst-case +10% Vin (253 Vrms / 357.8 Vpk) commutation step with typical L_line = 200 uH:
+*   Snubber damping: Z0 = sqrt(200u / 0.1u) = 44.7 ohm, zeta = (R/2)/Z0 = 1.12 (overdamped).
+* Also measures steady-state 50 Hz mains snubber current and resistor dissipation.
+.options reltol=1e-3 abstol=1e-6 vntol=1e-3
+
+* Branch 1: Unsnubbed SCR off-state node (50 pF junction cap + 100k leakage + 200 uH line inductance)
+V_step1 n_s1 0 PULSE(0 357.8 2u 100n 100n 200u 400u)
+L_p1    n_s1 n_lp1 200u
+R_lp1   n_lp1 n_un 1.0
+C_j1    n_un 0 50p
+R_lk1   n_un 0 100k
+
+* Branch 2: Snubbed SCR off-state node (SPEC Sec 6: 100 ohm / 0.1 uF MKP)
+V_step2 n_s2 0 PULSE(0 357.8 2u 100n 100n 200u 400u)
+L_p2    n_s2 n_lp2 200u
+R_lp2   n_lp2 n_sn 1.0
+C_j2    n_sn 0 50p
+R_lk2   n_sn 0 100k
+V_isn   n_sn n_rs 0
+R_sn    n_rs n_cs 100
+C_sn    n_cs 0 0.1u
+
+* Branch 3: Steady-state 50 Hz snubber loss check at +10% Vin (253 Vrms = 357.8 Vpk)
+V_ac    n_ac 0 SIN(0 357.8 50)
+V_iac   n_ac n_acr 0
+R_sn_ac n_acr n_acc 100
+C_sn_ac n_acc 0 0.1u
+
+.control
+tran 50n 100u 0 50n
+meas tran v_un_max  MAX v(n_un)
+meas tran v_sn_max  MAX v(n_sn)
+meas tran i_sn_pk   MAX i(V_isn)
+meas tran t_un_10   WHEN v(n_un)=35.8  RISE=1
+meas tran t_un_90   WHEN v(n_un)=322.0 RISE=1
+meas tran t_sn_10   WHEN v(n_sn)=35.8  RISE=1
+meas tran t_sn_90   WHEN v(n_sn)=322.0 RISE=1
+let dvdt_un_vus = 286.2 / ((t_un_90 - t_un_10) * 1e6)
+let dvdt_sn_vus = 286.2 / ((t_sn_90 - t_sn_10) * 1e6)
+print v_un_max v_sn_max i_sn_pk t_un_10 t_un_90 t_sn_10 t_sn_90 dvdt_un_vus dvdt_sn_vus
+
+tran 50u 40m 20m 50u
+meas tran i_sn_50hz_rms RMS i(V_iac) FROM=20m TO=40m
+let p_rsn_50hz = i_sn_50hz_rms * i_sn_50hz_rms * 100
+print i_sn_50hz_rms p_rsn_50hz
+quit 0
+.endc
+.end

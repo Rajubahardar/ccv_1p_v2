@@ -1,0 +1,802 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+\fi
+\usepackage[a4paper,margin=19mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{float}
+\usepackage{pdflscape}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=blue!45!black,urlcolor=blue!50!black]{hyperref}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textbf{ccv\_1p\_v2} --- Engineering Dossier}
+\fancyhead[R]{\small 2026-12-22}
+\fancyfoot[C]{\small Page \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\titleformat{\section}{\Large\bfseries\color{blue!25!black}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries\color{black!85}}{\thesubsection}{0.5em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+
+
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{1.8cm}
+\begin{center}
+{\Huge\bfseries CCV 1P V2}\\[10pt]
+{\LARGE Complete Multi-Tool Engineering Dossier}\\[18pt]
+\rule{0.78\textwidth}{1.2pt}\\[14pt]
+{\large Automated Evidence Compilation: System Architecture, MATLAB/Simulink,\
+ngspice Schematics \& Waveforms, KiCad Schematic/PCB/3D CAD,\
+Digital Controller HDL \& Synthesis, Fabrication BOM/CPL \& Safety Audit}\\[28pt]
+
+\fcolorbox{blue!40!black}{blue!4}{%
+\parbox{0.82\textwidth}{\centering\vspace{8pt}
+\textbf{Project Slug:} \texttt{ccv\_1p\_v2} \quad | \quad
+\textbf{Date:} 2026-12-22\\[6pt]
+\textbf{Embedded Visuals:} 24 unique figures (0 duplicates, 0 AI concept renders)\\[4pt]
+\textbf{Engineering Gate Status:} \textbf{HOLD FOR HV REVIEW (2 critical finding(s))}
+\vspace{8pt}
+}}\\[36pt]
+
+\includegraphics[width=0.80\textwidth,height=0.34\textheight,keepaspectratio]{figures/blender_3d_top.png}\\[6pt]
+{\small\textit{Real Blender 3D assembly preview (3d/3d\_top.png)}}
+
+
+\vfill
+{\small Generated deterministically by \texttt{dossier\_builder.py} \quad | \quad
+References verified: 12 \quad | \quad
+Videos linked externally: 1}
+\end{center}
+\end{titlepage}
+
+\section*{Abstract}
+\addcontentsline{toc}{section}{Abstract}
+
+This engineering dossier consolidates every verified artifact for \textbf{ccv\_1p\_v2} across 6 engineering toolchains, embedding 24 deduplicated figures (SHA-256 verified) with zero omitted simulation, schematic, PCB, or HDL deliverables. Simulink verification covers 11 nominal operating-point metrics and 6 corner-sweep conditions. Circuit-level ngspice verification spans 3 netlist deck(s), each paired with an auto-generated component topology schematic and measured transient waveform. Hardware fabrication evidence includes full KiCad schematic pages with HV/LV zoom crops, PCB layers, real 3D CAD renders, BOM (16 line items), and CPL (61 placements). Digital controller HDL verification includes the auto-parsed RTL top-level block diagram, timing simulation waveform, and Yosys synthesis cell breakdown. \textbf{Audit transparency:} 7 cross-tool engineering warning(s) or notice(s) (2 critical) are flagged explicitly in Sections~3 and~7 rather than suppressed.
+
+\clearpage
+\tableofcontents
+\clearpage
+\listoffigures
+\listoftables
+\clearpage
+
+\section{Toolchain Environment \& Visual Evidence Summary}
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{Engineering toolchains represented in this dossier.}
+\label{tab:toolchains}
+\begin{tabular}{p{4.0cm}p{7.4cm}p{4.4cm}}
+\toprule
+\textbf{Toolchain} & \textbf{Role} & \textbf{Verified Artifacts} \\
+\midrule
+Mermaid CLI & System architecture flowchart & 1 diagram(s) \\
+MATLAB / Simulink & Power-stage modeling, waveforms \& corner sweep & 1 .slx, 3 plots \\
+ngspice & Circuit-level interlock, gate drive \& snubber audits & 3 deck(s), 3 schematic(s), 3 plots \\
+KiCad EDA & Electrical schematic, PCB layout, 3D CAD, ERC/DRC, Gerbers & 4 sch, 4 pcb \\
+Verilator / iverilog / Yosys & RTL digital controller lint, sim \& synthesis & 1 RTL diag, 2 figs \\
+Blender 3D & 3D mechanical assembly render \& demo animation & 1 render(s), 1 video(s) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+To guarantee zero duplicate images and zero garbled concept art, 8 candidate file(s) were automatically excluded during asset staging:
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{Excluded duplicate, thumbnail, or non-CAD candidate files.}
+\label{tab:excluded_assets}
+\begin{tabular}{p{6.2cm}p{9.2cm}}
+\toprule
+\textbf{File} & \textbf{Exclusion Reason} \\
+\midrule
+3d\_hero.png & AI concept hero excluded (use real 3D CAD) \\
+spice\_blocking\_interlock.png & duplicate SHA-256 of spice\_spice\_blocking\_interlock.png \\
+spice\_gate\_drive.png & duplicate SHA-256 of spice\_spice\_gate\_drive.png \\
+spice\_snubber\_dvdt.png & duplicate SHA-256 of spice\_spice\_snubber\_dvdt.png \\
+pcb\_3d\_bottom.png & superseded by higher-quality KiCad 3D render \\
+pcb\_3d\_bottom\_hq.png & duplicate SHA-256 of kicad\_pcb\_3d\_bottom\_hq.png \\
+pcb\_3d\_top.png & superseded by higher-quality KiCad 3D render \\
+pcb\_3d\_top\_hq.png & duplicate SHA-256 of kicad\_pcb\_3d\_top\_hq.png \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{System Architecture \& Specification}
+
+Project: ccv\_1p\_v2 | Track: hardware | Topic: cycloconverter | Stage: T1 Research / SPEC
+Source of truth: This file + references.bib (12 verified entries, 100\% cycloconverter-topic, all with 4-digit years).
+
+---
+
+Function: Single-phase AC-AC cycloconverter (frequency changer), no DC link, no transformer isolation on the power path.
+Mains input: 230 Vrms, 50 Hz, single-phase (L, N).
+Output: Single-phase variable frequency, 5 Hz -- 20 Hz, into nominal RL load.
+Frequency ratio: fo/fi <= 0.40 everywhere (20/50 = 0.40 < 0.50 enforced hard limit).
+Power rating: 1.5 kW nominal at RL = 35 \ensuremath{\Omega} + 47 mH.
+
+Topology (hard requirement --- transformerless, 8 SCRs, anti-parallel dual full bridge):
+Two full bridges share the same output terminals OUT\_A and OUT\_B:
+
+- Positive bridge (current flows OUT\_A -> Load -> OUT\_B):
+- vin > 0: P1 (L -> A) + P4 (B -> N) conduct
+- vin < 0: P2 (N -> A) + P3 (B -> L) conduct
+- Negative bridge (current flows OUT\_B -> Load -> OUT\_A):
+- vin > 0: N1 (L -> B) + N4 (A -> N) conduct
+- vin < 0: N2 (N -> B) + N3 (A -> L) conduct
+
+Devices Q1..Q8 map 1:1 to P1,P2,P3,P4,N1,N2,N3,N4. Only one bridge conducts at a time, selected by instantaneous input polarity and output current direction (circulating-current-free / blocking mode).
+
+Blocking-mode interlock (per gate event):
+1. Zero-current check: output current must be near zero (|i\_out| < I\_zc threshold) before any bridge changeover.
+2. Dead time: t\_dt = 500 \ensuremath{\mu}s nominal between gate turn-off of outgoing devices and gate turn-on of incoming devices; hard clamp minimum 200 \ensuremath{\mu}s enforced in RTL and gate hardware.
+
+Output filter: LC filter (Lf, Cf) at bridge output; Cf = 4.7 \ensuremath{\mu}F >= 630 VDC / 450 VAC MKP film; max(|v\_sw|) < 0.8 * V\_cap\_rating enforced (peak switch stress \textasciitilde{} 1.1 * sqrt(2) * 230 = 357 Vpk < 0.8 * 630 = 504 V).
+
+Nominal load: R = 35 \ensuremath{\Omega}, L = 47 mH (|Z| at 10 Hz \ensuremath{\approx} 64.6 \ensuremath{\Omega}, I \ensuremath{\approx} 3.6 A, P \ensuremath{\approx} 450 W continuous; 1.5 kW rating refers to device thermal capability at 35 \ensuremath{\Omega} with heatsink).
+
+Input: v\_in(t) = sqrt(2)*230*sin(2*pi*50*t).
+
+\clearpage
+\subsection*{Dedicated System Flowchart Page}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\textwidth,height=0.84\textheight,keepaspectratio]{figures/flow_system_flowchart.png}
+\caption{System-level block and control architecture flowchart (Mermaid).}
+\label{fig:flow_system_flowchart}
+\end{figure}
+
+\clearpage
+
+\section{MATLAB / Simulink Model \& Simulation Results}
+
+\subsection{Simulink Block Diagram(s) (\texttt{.slx})}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.72\textheight,keepaspectratio]{figures/sim01_ccv_model_top.png}
+\caption{MATLAB/Simulink model block diagram (ccv model top).}
+\label{fig:sim01_ccv_model_top}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{MATLAB / Simulink solver and model metadata (simulink\textbackslash\{\}\_meta.json).}
+\label{tab:sim_env}
+\begin{tabular}{p{5.5cm}p{10.0cm}}
+\toprule
+\textbf{Parameter} & \textbf{Value} \\
+\midrule
+schema & openclaw\_simulink\_meta\_v1 \\
+project & ccv\_1p\_v2 \\
+model file & models/ccv\_model.slx \\
+matlab release & R2024b (24.2) \\
+toolbox & Simscape Electrical 24.2 (sps\_lib) \\
+library & sps\_lib (Specialized Power Systems) \\
+engine & discrete \\
+solver & Fixed-step (discrete) \\
+Ts & 5e-06 \\
+stop time & 0.1 \\
+block count & 12 \\
+topology & 8-SCR anti-parallel dual full bridge, transformerless \\
+switching & blocking-mode, zero-current + zero-cross interlock, dead-time 500us \\
+snubber & 100 ohm / 0.1 uF RC per SCR \\
+mains & 230 Vrms, 50 Hz, single-phase \\
+output range & 5-20 Hz (fo/fi <= 0.40) \\
+load & R=35 ohm, L=47 mH nominal \\
+corners & 6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Nominal Operating Point}
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{Nominal operating point metrics (placeholder limits relabeled honestly as Info).}
+\label{tab:nominal_metrics}
+\begin{tabular}{p{4.6cm}r l p{3.6cm} l}
+\toprule
+\textbf{Metric} & \textbf{Value} & \textbf{Unit} & \textbf{Limit} & \textbf{Status} \\
+\midrule
+Vout\_rms\_V & 208.99 & V & Info (no threshold) & INFO \\
+Iout\_rms\_A & 5.228 & A & Info (no threshold) & INFO \\
+Pout\_W & 956.6 & W & Info (no threshold) & INFO \\
+THD\_pct & 103.09 & \% & Info (no threshold) & INFO \\
+max\_vsw\_V & 323.42 & V & <504 & PASS \\
+max\_vout\_V & 350.28 & V & <504 & PASS \\
+ShootThru\_Events & 0 & count & =0 & PASS \\
+MinDeadTime\_us & 2310 & us & >=200 & PASS \\
+fo\_fi\_ratio & 0.2 & - & <=0.40 & PASS \\
+P\_scr\_W & 1.03 & W & Info (no threshold) & INFO \\
+Tj\_C & 54.72 & degC & <125 & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Simulation Waveforms \& Sweep Plots}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.72\textheight,keepaspectratio]{figures/plot_ccv_corner_comparison.png}
+\caption{Simulation result plot: Ccv Corner Comparison.}
+\label{fig:plot_ccv_corner_comparison}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.72\textheight,keepaspectratio]{figures/plot_ccv_interlock_zoom.png}
+\caption{Simulation result plot: Ccv Interlock Zoom.}
+\label{fig:plot_ccv_interlock_zoom}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.72\textheight,keepaspectratio]{figures/plot_ccv_nominal_waveforms.png}
+\caption{Simulation result plot: Ccv Nominal Waveforms.}
+\label{fig:plot_ccv_nominal_waveforms}
+\end{figure}
+
+\subsection{Corner-Sweep Robustness Results}
+
+\begin{landscape}
+
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{lrrrrrrrrrrrrrrrrrr}
+\caption{Full corner-sweep robustness table (results/corner\textbackslash\{\}\_sweep.csv).} \label{tab:corner_sweep} \\
+\toprule
+\textbf{Corner} & \textbf{Vin rms V} & \textbf{R load ohm} & \textbf{L load mH} & \textbf{Ta C} & \textbf{fout Hz} & \textbf{fo fi ratio} & \textbf{Vout rms V} & \textbf{Iout rms A} & \textbf{Pout W} & \textbf{THD pct} & \textbf{max vsw V} & \textbf{max vout V} & \textbf{ShootThru} & \textbf{MinDead us} & \textbf{P scr W} & \textbf{Tj C} & \textbf{CapDerateOK} & \textbf{Pass} \\
+\midrule
+\endfirsthead
+\multicolumn{19}{l}{\textit{Continued from previous page}} \\
+\toprule
+\textbf{Corner} & \textbf{Vin rms V} & \textbf{R load ohm} & \textbf{L load mH} & \textbf{Ta C} & \textbf{fout Hz} & \textbf{fo fi ratio} & \textbf{Vout rms V} & \textbf{Iout rms A} & \textbf{Pout W} & \textbf{THD pct} & \textbf{max vsw V} & \textbf{max vout V} & \textbf{ShootThru} & \textbf{MinDead us} & \textbf{P scr W} & \textbf{Tj C} & \textbf{CapDerateOK} & \textbf{Pass} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{19}{r}{\textit{Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+C1\_Nominal & 230 & 35 & 47 & 40 & 10 & 0.2 & 208.99 & 5.23 & 956.6 & 103.09 & 323.42 & 350.28 & 0 & 2310 & 1.03 & 54.72 & 1 & 1 \\
+C2\_Vin\_Plus10 & 253 & 35 & 47 & 40 & 10 & 0.2 & 230.01 & 5.75 & 1158.86 & 103.06 & 355.93 & 385.49 & 0 & 2310 & 1.15 & 56.42 & 1 & 1 \\
+C3\_Vin\_Minus10 & 207 & 35 & 47 & 40 & 10 & 0.2 & 187.96 & 4.7 & 773.72 & 103.12 & 290.91 & 315.06 & 0 & 2310 & 0.91 & 53.07 & 1 & 1 \\
+C4\_Hot\_Ta70 & 230 & 35 & 47 & 70 & 10 & 0.2 & 208.99 & 5.23 & 956.6 & 103.09 & 323.42 & 350.28 & 0 & 2310 & 1.03 & 84.72 & 1 & 1 \\
+C5\_Light\_R100 & 230 & 100 & 47 & 40 & 10 & 0.2 & 206.71 & 2.01 & 403.15 & 88.73 & 323.47 & 350.36 & 0 & 2310 & 0.36 & 45.12 & 1 & 1 \\
+C6\_Heavy\_R23 & 230 & 23 & 47 & 40 & 10 & 0.2 & 212.61 & 7.3 & 1224.68 & 116.01 & 323.42 & 350.26 & 0 & 2310 & 1.54 & 62.09 & 1 & 1 \\
+\end{longtable}
+}
+
+\end{landscape}
+
+\section{ngspice Circuit Schematics \& Verification}
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{ngspice deck execution summary (full untruncated measurements).}
+\label{tab:spice_summary}
+\begin{tabular}{p{4.6cm}c p{10.2cm}}
+\toprule
+\textbf{Deck} & \textbf{Exit} & \textbf{Key Measurements} \\
+\midrule
+ccv\_blocking\_interlock.cir & 0 & ov\_max=0; v\_cf\_max=373.6; v\_cf\_min=-545.5; v\_sw\_max=641.6; v\_sw\_min=-413.9; v\_out\_rms=259.5 \\
+ccv\_gate\_drive.cir & 0 & i\_max\_358v=0.753; i\_min\_358v=0; v\_gk\_358v=2.4; i\_max\_20v=0.039; i\_min\_20v=0 \\
+ccv\_snubber\_dvdt.cir & 0 & v\_un\_max=684.8; v\_sn\_max=396.8; i\_sn\_pk=2.71; t\_un\_10=0; t\_un\_90=0; t\_sn\_10=0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\vspace{6pt}
+\noindent\fcolorbox{red!70!black}{red!6}{%
+\parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}{%
+\textbf{\color{red!70!black}HV Stress \& Cross-Tool Discrepancy Alert (ngspice)}\\[3pt]
+\small
+\textbullet\ Measured v\_cf\_min = -545.5 V exceeds the 504 V derated ceiling reported in nominal metrics (check snubber/clamp/component rating before HV build).\\
+\textbullet\ Measured v\_sw\_max = 641.6 V exceeds the 504 V derated ceiling reported in nominal metrics (check snubber/clamp/component rating before HV build).\\
+\textbullet\ Peak gate pulse current i\_max\_358v = 0.753 A at 358 Vpk --- verify optotriac/SCR repetitive peak pulse \& resistor surge-energy rating against datasheets.
+}}
+\vspace{8pt}
+
+\subsection{Deck: \texttt{ccv\_blocking\_interlock.cir}}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.46\textheight,keepaspectratio]{figures/spice_sch_ccv_blocking_interlock.png}
+\caption{Generated ngspice circuit topology schematic for ccv\_blocking\_interlock.cir.}
+\label{fig:spice_sch_ccv_blocking_interlock}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.50\textheight,keepaspectratio]{figures/spice_spice_blocking_interlock.png}
+\caption{ngspice simulation waveform: Blocking Interlock.}
+\label{fig:spice_spice_blocking_interlock}
+\end{figure}
+
+\subsection{Deck: \texttt{ccv\_gate\_drive.cir}}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.46\textheight,keepaspectratio]{figures/spice_sch_ccv_gate_drive.png}
+\caption{Generated ngspice circuit topology schematic for ccv\_gate\_drive.cir.}
+\label{fig:spice_sch_ccv_gate_drive}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.50\textheight,keepaspectratio]{figures/spice_spice_gate_drive.png}
+\caption{ngspice simulation waveform: Gate Drive.}
+\label{fig:spice_spice_gate_drive}
+\end{figure}
+
+\subsection{Deck: \texttt{ccv\_snubber\_dvdt.cir}}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.46\textheight,keepaspectratio]{figures/spice_sch_ccv_snubber_dvdt.png}
+\caption{Generated ngspice circuit topology schematic for ccv\_snubber\_dvdt.cir.}
+\label{fig:spice_sch_ccv_snubber_dvdt}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.50\textheight,keepaspectratio]{figures/spice_spice_snubber_dvdt.png}
+\caption{ngspice simulation waveform: Snubber Dvdt.}
+\label{fig:spice_spice_snubber_dvdt}
+\end{figure}
+
+\section{KiCad Schematic, PCB Layout, 3D CAD \& Fabrication Package}
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{Hardware verification and fabrication gate status.}
+\label{tab:t3_gate}
+\begin{tabular}{p{6.8cm}p{8.8cm}}
+\toprule
+\textbf{Check / Field} & \textbf{Measured Result} \\
+\midrule
+gerber zips & 1 \\
+gerbers count & 22 \\
+project & ccv\_1p\_v2 \\
+spice decks & 3 \\
+spice plots & 3 \\
+steps count & 1 \\
+t3 gate pass & True \\
+ERC errors / warnings & 0 errors, 59 warnings \\
+DRC errors / warnings / unconnected & 0 errors, 61 warnings, 0 unconnected \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{landscape}
+
+\subsection{Full-Sheet Electrical Schematic (Landscape)}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.99\linewidth,height=0.80\textheight,keepaspectratio]{figures/kicad_schematic_full.png}
+\caption{Full KiCad electrical schematic (landscape view; net-label connectivity verified by ERC and netlist).}
+\label{fig:kicad_schematic_full}
+\end{figure}
+
+\end{landscape}
+
+\subsection{Zoomed Schematic Detail Regions}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\textwidth,height=0.45\textheight,keepaspectratio]{figures/kicad_sch_zoom_hv_upper_left.png}
+\caption{KiCad Schematic Zoom --- Upper-Left Region (Power Stage)}
+\label{fig:kicad_sch_zoom_hv_upper_left}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\textwidth,height=0.45\textheight,keepaspectratio]{figures/kicad_sch_zoom_hv_upper_right.png}
+\caption{KiCad Schematic Zoom --- Upper-Right Region (Drivers / Snubbers)}
+\label{fig:kicad_sch_zoom_hv_upper_right}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\textwidth,height=0.45\textheight,keepaspectratio]{figures/kicad_sch_zoom_lv_lower_right.png}
+\caption{KiCad Schematic Zoom --- Lower-Right Region (Control Header / Title Block)}
+\label{fig:kicad_sch_zoom_lv_lower_right}
+\end{figure}
+
+\subsection{PCB Copper \& Fabrication Layers}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.72\textheight,keepaspectratio]{figures/kicad_pcb_layers.png}
+\caption{KiCad PCB fabrication copper/silkscreen layers preview.}
+\label{fig:kicad_pcb_layers}
+\end{figure}
+
+\subsection{Real KiCad PCB 3D CAD Views}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\textwidth,height=0.46\textheight,keepaspectratio]{figures/kicad_pcb_3d_bottom_hq.png}
+\caption{KiCad Pcb 3D Bottom (High Quality) CAD render.}
+\label{fig:kicad_pcb_3d_bottom_hq}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\textwidth,height=0.46\textheight,keepaspectratio]{figures/kicad_pcb_3d_iso.png}
+\caption{KiCad Pcb 3D Iso CAD render.}
+\label{fig:kicad_pcb_3d_iso}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\textwidth,height=0.46\textheight,keepaspectratio]{figures/kicad_pcb_3d_top_hq.png}
+\caption{KiCad Pcb 3D Top (High Quality) CAD render.}
+\label{fig:kicad_pcb_3d_top_hq}
+\end{figure}
+
+\subsection{Bill of Materials (BOM)}
+
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{l l p{2.1cm} p{2.1cm} p{2.1cm} l l}
+\caption{Complete Bill of Materials (hardware/bom.csv).} \label{tab:bom} \\
+\toprule
+\textbf{References} & \textbf{Qty} & \textbf{Value} & \textbf{MPN} & \textbf{Manufacturer} & \textbf{Description} & \textbf{Footprint} \\
+\midrule
+\endfirsthead
+\multicolumn{7}{l}{\textit{Continued from previous page}} \\
+\toprule
+\textbf{References} & \textbf{Qty} & \textbf{Value} & \textbf{MPN} & \textbf{Manufacturer} & \textbf{Description} & \textbf{Footprint} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r}{\textit{Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+Cf1 & 1 & 4.7uF\_630VAC & R75PI44704030K & KEMET & Output Filter MKP Film Capacitor 4.7uF 630VDC/300VAC & Capacitor\_THT:C\_Rect\_L32.0mm\_W13.0mm\_P27.50mm\_MKS4 \\
+Cs1, Cs2, Cs3, Cs4 & 4 & 47nF\_1000V & B32652A0473J000 & TDK EPCOS & Snubber MKP Film Capacitor 47nF 1000VDC & Capacitor\_THT:C\_Rect\_L18.0mm\_W6.0mm\_P15.00mm\_FKS3\_FKP3 \\
+Dg1, Dg2, Dg3, Dg4, Dg5, Dg6, Dg7, Dg8 & 8 & 1N4007 & 1N4007-T & Diodes Inc & Gate-Cathode Reverse-Clamp Diode 1000V 1A DO-41 & Diode\_THT:D\_DO-41\_SOD81\_P10.16mm\_Horizontal \\
+F1 & 1 & 15A\_500VAC & 0215015.MXP & Littelfuse & HRC Ceramic Cartridge Fuse 15A 500VAC 6.3x32mm & Fuse:Fuseholder\_Cylinder-6.3x32mm\_Schurter\_0031-8201\_Horizontal\_Open \\
+J1 & 1 & AC\_IN\_230V & 1711026 & Phoenix Contact & HV 2-Pin AC Mains Screw Terminal 5.08mm Pitch 400V 24A & TerminalBlock\_Phoenix:TerminalBlock\_Phoenix\_MKDS-3-2-5.08\_1x02\_P5.08mm\_Horizontal \\
+J2 & 1 & LOAD\_OUT & 1711026 & Phoenix Contact & HV 2-Pin Load Output Screw Terminal 5.08mm Pitch 400V 24A & TerminalBlock\_Phoenix:TerminalBlock\_Phoenix\_MKDS-3-2-5.08\_1x02\_P5.08mm\_Horizontal \\
+J3 & 1 & CTRL\_2x6 & TSSH-106-01-F-D & Samtec & LV Gate Control \& Interlock Header 2x6 2.54mm (Isolated Side) & Connector\_PinHeader\_2.54mm:PinHeader\_2x06\_P2.54mm\_Vertical \\
+Lf1 & 1 & 2.2mH\_10A & CUSTOM-TOROID-2M2-10A & Custom/Wurth & Toroidal Output Filter Inductor 2.2mH 10A RMS & Inductor\_THT:L\_Toroid\_Vertical\_L33.0mm\_W17.8mm\_P12.70mm\_Pulse\_KM-5 \\
+MOV1 & 1 & S20K300 & B72220S0301K101 & TDK EPCOS & Metal Oxide Varistor 300VAC RMS 385VDC 8kA & Varistor:RV\_Disc\_D21.5mm\_W5.6mm\_P10mm \\
+Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8 & 8 & CLA16E1200PN & CLA16E1200PN & IXYS / Littelfuse & SCR Thyristor 1200V 16A TO-220AB & Package\_TO\_SOT\_THT:TO-220-3\_Vertical \\
+Rg1, Rg2, Rg3, Rg4, Rg5, Rg6, Rg7, Rg8 & 8 & 470R\_2W & PR02000204700JR500 & Vishay & Gate Current-Limit Resistor 470 ohm 2W 5\% Pulse-Rated & Resistor\_THT:R\_Axial\_DIN0414\_L11.9mm\_D4.5mm\_P15.24mm\_Horizontal \\
+Rl1, Rl2, Rl3, Rl4, Rl5, Rl6, Rl7, Rl8 & 8 & 220R & CFR-25JB-52-220R & Yageo & Optocoupler LED Current-Limit Resistor 220 ohm 0.25W & Resistor\_THT:R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal \\
+Rpd1 & 1 & 10k & CFR-25JB-52-10K & Yageo & ZC\_OK Reference Pull-Down Resistor 10k 0.25W & Resistor\_THT:R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal \\
+Rpd2 & 1 & 10k & CFR-25JB-52-10K & Yageo & FAULT\_N Reference Pull-Down Resistor 10k 0.25W & Resistor\_THT:R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal \\
+Rs1, Rs2, Rs3, Rs4 & 4 & 47R\_5W & AC05000004709JAC00 & Vishay & Snubber Damping Resistor 47 ohm 5W Wirewound & Resistor\_THT:R\_Axial\_Power\_L25.0mm\_W9.0mm\_P30.48mm \\
+U1, U2, U3, U4, U5, U6, U7, U8 & 8 & MOC3052M & MOC3052M & onsemi & Random-Phase Triac Driver Optocoupler 600V DIP-6 & Package\_DIP:DIP-6\_W7.62mm \\
+\end{longtable}
+}
+
+\subsection{Pick-and-Place Centroid List (CPL)}
+
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{l l l l l r}
+\caption{Component placement file (hardware/cpl.csv).} \label{tab:cpl} \\
+\toprule
+\textbf{Ref} & \textbf{Val} & \textbf{Package} & \textbf{PosX} & \textbf{PosY} & \textbf{Rot} \\
+\midrule
+\endfirsthead
+\multicolumn{6}{l}{\textit{Continued from previous page}} \\
+\toprule
+\textbf{Ref} & \textbf{Val} & \textbf{Package} & \textbf{PosX} & \textbf{PosY} & \textbf{Rot} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\textit{Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+Cf1 & 4.7uF\_630VAC & C\_Rect\_L32.0mm\_W13.0mm\_P27.50mm\_MKS4 & 102 & -150 & 0 \\
+Cs1 & 47nF\_1000V & C\_Rect\_L18.0mm\_W6.0mm\_P15.00mm\_FKS3\_FKP3 & 28 & -132 & 0 \\
+Cs2 & 47nF\_1000V & C\_Rect\_L18.0mm\_W6.0mm\_P15.00mm\_FKS3\_FKP3 & 62 & -132 & 0 \\
+Cs3 & 47nF\_1000V & C\_Rect\_L18.0mm\_W6.0mm\_P15.00mm\_FKS3\_FKP3 & 96 & -132 & 0 \\
+Cs4 & 47nF\_1000V & C\_Rect\_L18.0mm\_W6.0mm\_P15.00mm\_FKS3\_FKP3 & 130 & -132 & 0 \\
+Dg1 & 1N4007 & D\_DO-41\_SOD81\_P10.16mm\_Horizontal & 26 & -80 & 0 \\
+Dg2 & 1N4007 & D\_DO-41\_SOD81\_P10.16mm\_Horizontal & 52 & -80 & 0 \\
+Dg3 & 1N4007 & D\_DO-41\_SOD81\_P10.16mm\_Horizontal & 78 & -80 & 0 \\
+Dg4 & 1N4007 & D\_DO-41\_SOD81\_P10.16mm\_Horizontal & 104 & -80 & 0 \\
+Dg5 & 1N4007 & D\_DO-41\_SOD81\_P10.16mm\_Horizontal & 130 & -80 & 0 \\
+Dg6 & 1N4007 & D\_DO-41\_SOD81\_P10.16mm\_Horizontal & 156 & -80 & 0 \\
+Dg7 & 1N4007 & D\_DO-41\_SOD81\_P10.16mm\_Horizontal & 182 & -80 & 0 \\
+Dg8 & 1N4007 & D\_DO-41\_SOD81\_P10.16mm\_Horizontal & 208 & -80 & 0 \\
+F1 & 15A\_500VAC & Fuseholder\_Cylinder-6.3x32mm\_Schurter\_0031-8201\_Horizontal\_Open & 168 & -132 & 0 \\
+H1 & M3.5 & MountingHole\_3.7mm\_M3.5 & 8 & -8 & 0 \\
+H2 & M3.5 & MountingHole\_3.7mm\_M3.5 & 272 & -8 & 0 \\
+H3 & M3.5 & MountingHole\_3.7mm\_M3.5 & 8 & -162 & 0 \\
+H4 & M3.5 & MountingHole\_3.7mm\_M3.5 & 272 & -162 & 0 \\
+J1 & AC\_IN\_230V & TerminalBlock\_Phoenix\_MKDS-3-2-5.08\_1x02\_P5.08mm\_Horizontal & 195 & -114 & 0 \\
+J2 & LOAD\_OUT & TerminalBlock\_Phoenix\_MKDS-3-2-5.08\_1x02\_P5.08mm\_Horizontal & 222 & -114 & 0 \\
+J3 & CTRL\_2x6 & PinHeader\_2x06\_P2.54mm\_Vertical & 258 & -62 & 0 \\
+Lf1 & 2.2mH\_10A & L\_Toroid\_Vertical\_L33.0mm\_W17.8mm\_P12.70mm\_Pulse\_KM-5 & 48 & -150 & 0 \\
+MOV1 & S20K300 & RV\_Disc\_D21.5mm\_W5.6mm\_P10mm & 200 & -132 & 0 \\
+Q1 & CLA16E1200PN & TO-220-3\_Vertical & 26 & -22 & 0 \\
+Q2 & CLA16E1200PN & TO-220-3\_Vertical & 52 & -22 & 0 \\
+Q3 & CLA16E1200PN & TO-220-3\_Vertical & 78 & -22 & 0 \\
+Q4 & CLA16E1200PN & TO-220-3\_Vertical & 104 & -22 & 0 \\
+Q5 & CLA16E1200PN & TO-220-3\_Vertical & 130 & -22 & 0 \\
+Q6 & CLA16E1200PN & TO-220-3\_Vertical & 156 & -22 & 0 \\
+Q7 & CLA16E1200PN & TO-220-3\_Vertical & 182 & -22 & 0 \\
+Q8 & CLA16E1200PN & TO-220-3\_Vertical & 208 & -22 & 0 \\
+Rg1 & 470R\_2W & R\_Axial\_DIN0414\_L11.9mm\_D4.5mm\_P15.24mm\_Horizontal & 26 & -66 & 0 \\
+Rg2 & 470R\_2W & R\_Axial\_DIN0414\_L11.9mm\_D4.5mm\_P15.24mm\_Horizontal & 52 & -66 & 0 \\
+Rg3 & 470R\_2W & R\_Axial\_DIN0414\_L11.9mm\_D4.5mm\_P15.24mm\_Horizontal & 78 & -66 & 0 \\
+Rg4 & 470R\_2W & R\_Axial\_DIN0414\_L11.9mm\_D4.5mm\_P15.24mm\_Horizontal & 104 & -66 & 0 \\
+Rg5 & 470R\_2W & R\_Axial\_DIN0414\_L11.9mm\_D4.5mm\_P15.24mm\_Horizontal & 130 & -66 & 0 \\
+Rg6 & 470R\_2W & R\_Axial\_DIN0414\_L11.9mm\_D4.5mm\_P15.24mm\_Horizontal & 156 & -66 & 0 \\
+Rg7 & 470R\_2W & R\_Axial\_DIN0414\_L11.9mm\_D4.5mm\_P15.24mm\_Horizontal & 182 & -66 & 0 \\
+Rg8 & 470R\_2W & R\_Axial\_DIN0414\_L11.9mm\_D4.5mm\_P15.24mm\_Horizontal & 208 & -66 & 0 \\
+Rl1 & 220R & R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal & 26 & -94 & 0 \\
+Rl2 & 220R & R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal & 52 & -94 & 0 \\
+Rl3 & 220R & R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal & 78 & -94 & 0 \\
+Rl4 & 220R & R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal & 104 & -94 & 0 \\
+Rl5 & 220R & R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal & 130 & -94 & 0 \\
+Rl6 & 220R & R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal & 156 & -94 & 0 \\
+Rl7 & 220R & R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal & 182 & -94 & 0 \\
+Rl8 & 220R & R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal & 208 & -94 & 0 \\
+Rpd1 & 10k & R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal & 258 & -128 & 0 \\
+Rpd2 & 10k & R\_Axial\_DIN0207\_L6.3mm\_D2.5mm\_P10.16mm\_Horizontal & 258 & -144 & 0 \\
+Rs1 & 47R\_5W & R\_Axial\_Power\_L25.0mm\_W9.0mm\_P30.48mm & 32 & -114 & 0 \\
+Rs2 & 47R\_5W & R\_Axial\_Power\_L25.0mm\_W9.0mm\_P30.48mm & 72 & -114 & 0 \\
+Rs3 & 47R\_5W & R\_Axial\_Power\_L25.0mm\_W9.0mm\_P30.48mm & 112 & -114 & 0 \\
+Rs4 & 47R\_5W & R\_Axial\_Power\_L25.0mm\_W9.0mm\_P30.48mm & 152 & -114 & 0 \\
+U1 & MOC3052M & DIP-6\_W7.62mm & 26 & -48 & 0 \\
+U2 & MOC3052M & DIP-6\_W7.62mm & 52 & -48 & 0 \\
+U3 & MOC3052M & DIP-6\_W7.62mm & 78 & -48 & 0 \\
+U4 & MOC3052M & DIP-6\_W7.62mm & 104 & -48 & 0 \\
+U5 & MOC3052M & DIP-6\_W7.62mm & 130 & -48 & 0 \\
+U6 & MOC3052M & DIP-6\_W7.62mm & 156 & -48 & 0 \\
+U7 & MOC3052M & DIP-6\_W7.62mm & 182 & -48 & 0 \\
+U8 & MOC3052M & DIP-6\_W7.62mm & 208 & -48 & 0 \\
+\end{longtable}
+}
+
+\section{Digital Controller RTL, Simulation \& Synthesis (HDL)}
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{HDL verification summary (chip/audit/T4\textbackslash\{\}\_HDL\textbackslash\{\}\_AUDIT.md).}
+\label{tab:hdl_summary}
+\begin{tabular}{p{6.5cm}p{8.5cm}}
+\toprule
+\textbf{Check / Metric} & \textbf{Result} \\
+\midrule
+Verilator lint exit code & 0 \\
+iverilog compile exit code & 0 \\
+vvp simulation exit code & 0 \\
+Yosys synthesis exit code & 0 \\
+Nominal dead-time & 501us \\
+Clamped minimum dead-time & 201us \\
+Shoot-through overlap count & 0 \\
+RTL testbench errors & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{RTL Top-Level Module Block Diagram}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\textwidth,height=0.60\textheight,keepaspectratio]{figures/rtl_block_ccv_gate_ctrl.png}
+\caption{Digital controller RTL top-level block diagram (ccv\_gate\_ctrl, auto-parsed from ccv\_gate\_ctrl.v).}
+\label{fig:rtl_block_ccv_gate_ctrl}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{Yosys synthesized cell breakdown for ccv\_gate\_ctrl.}
+\label{tab:yosys_ccv_gate_ctrl}
+\begin{tabular}{l r}
+\toprule
+\textbf{Cell Type} & \textbf{Count} \\
+\midrule
+\$\_AND\_ & 37 \\
+\$\_OR\_ & 20 \\
+\$\_NAND\_ & 17 \\
+\$\_SDFFE\_PP0P\_ & 14 \\
+\$\_NOT\_ & 8 \\
+\$\_SDFF\_PP0\_ & 8 \\
+\$\_ORNOT\_ & 7 \\
+\$\_ANDNOT\_ & 7 \\
+\$\_NOR\_ & 6 \\
+\$\_XOR\_ & 4 \\
+\$\_XNOR\_ & 2 \\
+\$\_SDFF\_PP1\_ & 2 \\
+TOTAL CELLS & 132 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.58\textheight,keepaspectratio]{figures/hdl_chip_cell_breakdown.png}
+\caption{Digital controller HDL verification figure: Cell Breakdown.}
+\label{fig:hdl_chip_cell_breakdown}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth,height=0.58\textheight,keepaspectratio]{figures/hdl_chip_waveform.png}
+\caption{Digital controller HDL verification figure: Waveform.}
+\label{fig:hdl_chip_waveform}
+\end{figure}
+
+\section{3D Mechanical Assembly \& Demo Media}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\textwidth,height=0.62\textheight,keepaspectratio]{figures/blender_3d_top.png}
+\caption{Blender 3D mechanical/PCB assembly render (3d\_top.png).}
+\label{fig:blender_3d_top}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\textwidth,height=0.55\textheight,keepaspectratio]{figures/video_storyboard_ccv_1p_v2_demo.png}
+\caption{Demo video keyframe storyboard (ccv\_1p\_v2\_demo.mp4; full MP4 published with GitHub media).}
+\label{fig:video_storyboard_ccv_1p_v2_demo}
+\end{figure}
+
+Interactive animation file(s) staged for GitHub showcase (not playable inside static PDF viewers): \texttt{3d/ccv\_1p\_v2\_demo.mp4}.
+
+\section{High-Voltage Safety, Discrepancies \& Review Checklist}
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{Consolidated automated engineering findings requiring review prior to fabrication or ship.}
+\label{tab:hv_findings}
+\begin{tabular}{p{2.0cm}p{3.6cm}p{10.0cm}}
+\toprule
+\textbf{Severity} & \textbf{Area} & \textbf{Finding} \\
+\midrule
+CRITICAL & SPICE (ccv\_blocking\_interlock.cir) & Measured v\_cf\_min = -545.5 V exceeds the 504 V derated ceiling reported in nominal metrics (check snubber/clamp/component rating before HV build). \\
+CRITICAL & SPICE (ccv\_blocking\_interlock.cir) & Measured v\_sw\_max = 641.6 V exceeds the 504 V derated ceiling reported in nominal metrics (check snubber/clamp/component rating before HV build). \\
+CHECK & SPICE Gate Drive (ccv\_gate\_drive.cir) & Peak gate pulse current i\_max\_358v = 0.753 A at 358 Vpk --- verify optotriac/SCR repetitive peak pulse \& resistor surge-energy rating against datasheets. \\
+NOTICE & Power Quality (Simulink) & Nominal output THD is 103.09\% (heavy-load corners can be higher). Add/tune output filtering or harmonic mitigation if driving sensitive AC loads. \\
+CHECK & KiCad ERC & 59 ERC warning(s) reported alongside 0 errors; review each warning (unconnected pins, power flags, net-label connectivity) before fabrication. \\
+CHECK & KiCad DRC & 61 DRC warning(s) reported alongside 0 errors; inspect copper clearance, creepage slots, and silkscreen overlap in KiCad PCB Editor. \\
+AUDIT & Nominal Metrics CSV & Metrics (Vout\_rms\_V, Iout\_rms\_A, Pout\_W, THD\_pct, P\_scr\_W) used non-numeric limits ('responsive'/'finite') in CSV; relabeled as Info (measured) instead of PASS. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Standard HV review requirements before physical mains energization: (1) Verify IEC~61010 / IEC~62368 primary-to-secondary creepage and clearance slots physically against the routed board; (2) Verify fuse interruption rating, MOV surge rating, optotriac peak repetitive current, and SCR $dv/dt$ + thermal heatsinking from vendor datasheets; (3) Bring up hardware behind an isolation transformer and variac / current-limited bench supply with differential HV probes; (4) Complete human sign-off on \texttt{hardware/audit/T9\_SAFETY\_CHECKLIST.md} rather than relying solely on automated file-existence checks.
+
+\section{Limitations \& Conclusion}
+
+This dossier unifies every available simulation, SPICE, schematic, PCB, 3D CAD, BOM/CPL, and HDL verification artifact for \textbf{ccv\_1p\_v2} into one reproducible report (24 unique figures). Simulation models, SPICE decks, and DRC/ERC checks do not replace datasheet peak-energy audits, thermal soak tests, or isolated bench commissioning under real fault conditions. Resolve all CRITICAL and CHECK items in Table~\ref{tab:hv_findings} before approving fabrication or releasing the hardware as tested.
+
+\appendix
+\section{Visual Evidence Traceability Manifest}
+
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{r l p{3.8cm} p{4.6cm} c l}
+\caption{Complete traceability manifest of every embedded figure (0 duplicates).} \label{tab:fig_manifest} \\
+\toprule
+\textbf{\#} & \textbf{Tool} & \textbf{Staged Figure} & \textbf{Source Path} & \textbf{Size (px)} & \textbf{SHA-256} \\
+\midrule
+\endfirsthead
+\multicolumn{6}{l}{\textit{Continued from previous page}} \\
+\toprule
+\textbf{\#} & \textbf{Tool} & \textbf{Staged Figure} & \textbf{Source Path} & \textbf{Size (px)} & \textbf{SHA-256} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\textit{Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+1 & Mermaid & flow\_system\_flowchart.png & report\_kit/figures/flow01\_system\_flowchart.png & 1917x2778 & d3aa13b5ba3d \\
+2 & MATLAB/Simulink & sim01\_ccv\_model\_top.png & report\_kit/figures/sim01\_ccv\_model\_top.png & 500x500 & 0d6b509ea078 \\
+3 & MATLAB/Simulink & plot\_ccv\_corner\_comparison.png & plots/ccv\_corner\_comparison.png & 3138x2186 & 098afa729842 \\
+4 & MATLAB/Simulink & plot\_ccv\_interlock\_zoom.png & plots/ccv\_interlock\_zoom.png & 3031x1886 & 67f49587ed9b \\
+5 & MATLAB/Simulink & plot\_ccv\_nominal\_waveforms.png & plots/ccv\_nominal\_waveforms.png & 3090x2325 & 19718638981e \\
+6 & ngspice & spice\_sch\_ccv\_blocking\_interlock.png & report\_kit/\_generated\_assets/spice\_sch\_ccv\_blocking\_interlock.png & 2332x1617 & 90f69a53cd7f \\
+7 & ngspice & spice\_sch\_ccv\_gate\_drive.png & report\_kit/\_generated\_assets/spice\_sch\_ccv\_gate\_drive.png & 2332x1617 & d264b0c9b070 \\
+8 & ngspice & spice\_sch\_ccv\_snubber\_dvdt.png & report\_kit/\_generated\_assets/spice\_sch\_ccv\_snubber\_dvdt.png & 2332x2024 & e9fb8ef81193 \\
+9 & ngspice & spice\_spice\_blocking\_interlock.png & plots/spice\_blocking\_interlock.png & 2760x2040 & 5a92086fcf72 \\
+10 & ngspice & spice\_spice\_gate\_drive.png & plots/spice\_gate\_drive.png & 2760x1620 & 3a15f6892ce9 \\
+11 & ngspice & spice\_spice\_snubber\_dvdt.png & plots/spice\_snubber\_dvdt.png & 2760x2040 & 8f8803e614cf \\
+12 & KiCad & kicad\_schematic\_full.png & audit\_visuals/pdf\_png\_exports/ccv\_1p\_v2\_schematic.png & 4678x3307 & 7348cf4e7ac7 \\
+13 & KiCad & kicad\_sch\_zoom\_hv\_upper\_left.png & report\_kit/\_generated\_assets/kicad\_sch\_zoom\_hv\_upper\_left.png & 2386x1686 & 58de623c7388 \\
+14 & KiCad & kicad\_sch\_zoom\_hv\_upper\_right.png & report\_kit/\_generated\_assets/kicad\_sch\_zoom\_hv\_upper\_right.png & 2386x1686 & f1239199841a \\
+15 & KiCad & kicad\_sch\_zoom\_lv\_lower\_right.png & report\_kit/\_generated\_assets/kicad\_sch\_zoom\_lv\_lower\_right.png & 2386x1687 & f10284e3eaa4 \\
+16 & KiCad & kicad\_pcb\_layers.png & audit\_visuals/pdf\_png\_exports/pcb\_layers.png & 3307x2339 & ddc7e35ee261 \\
+17 & KiCad & kicad\_pcb\_3d\_bottom\_hq.png & hardware/audit/pcb\_3d\_bottom\_hq.png & 1568x984 & 29a334918537 \\
+18 & KiCad & kicad\_pcb\_3d\_iso.png & hardware/audit/pcb\_3d\_iso.png & 1568x984 & 7080eb5673a7 \\
+19 & KiCad & kicad\_pcb\_3d\_top\_hq.png & hardware/audit/pcb\_3d\_top\_hq.png & 1568x984 & f8dbc8b277b7 \\
+20 & Verilog / Yosys & rtl\_block\_ccv\_gate\_ctrl.png & report\_kit/\_generated\_assets/rtl\_block\_ccv\_gate\_ctrl.png & 2156x932 & 34abc51f86c2 \\
+21 & iverilog / Yosys & hdl\_chip\_cell\_breakdown.png & chip/audit/chip\_cell\_breakdown.png & 792x426 & 4f7807be750a \\
+22 & iverilog / Yosys & hdl\_chip\_waveform.png & chip/audit/chip\_waveform.png & 1290x622 & 245a8036b194 \\
+23 & Blender 3D & blender\_3d\_top.png & 3d/3d\_top.png & 1280x720 & b877c5da916a \\
+24 & Blender Video & video\_storyboard\_ccv\_1p\_v2\_demo.png & report\_kit/\_generated\_assets/video\_storyboard\_ccv\_1p\_v2\_demo.png & 1280x720 & 5f9da315a820 \\
+\end{longtable}
+}
+
+\section{Reproducibility Commands}
+
+\begin{verbatim}
+# Rebuild full dossier & GitHub showcase for ccv_1p_v2 (Windows PowerShell)
+powershell -NoProfile -ExecutionPolicy Bypass `
+  -File rebuild_assets.ps1 -Project "ccv_1p_v2"
+
+# Compile LaTeX locally with Tectonic
+tectonic --keep-logs --outdir report_kit report_kit/main.tex
+\end{verbatim}
+
+\begin{thebibliography}{99}
+
+\bibitem{melkebeek2018} Jan A. Melkebeek, ``Cycloconverter,'' \textit{Power Systems: Electrical Machines and Drives}, pp.~287--305, 2018. \href{[https://doi.org/](https://doi.org/)10.1007/978-3-319-72730-1\_10}{doi:10.1007/978-3-319-72730-1\_10}.
+
+\bibitem{kumar2020} Vinod Kumar and Ranjan Kumar Behera and Dheeraj Joshi and Ramesh Bansal, ``Cycloconverter,'' \textit{Power Electronics, Drives, and Advanced Applications}, pp.~375--389, 2020. \href{[https://doi.org/](https://doi.org/)10.1201/9781315161662-11}{doi:10.1201/9781315161662-11}.
+
+\bibitem{lawson1968} Louis J. Lawson, ``The Practical Cycloconverter,'' \textit{IEEE Transactions on Industry and General Applications}, vol.~IGA-4, no.~2, pp.~141--144, 1968. \href{[https://doi.org/](https://doi.org/)10.1109/tiga.1968.4180868}{doi:10.1109/tiga.1968.4180868}.
+
+\bibitem{schwarz1981a} Francisc C. Schwarz, ``A Doublesided Cycloconverter,'' \textit{IEEE Transactions on Industrial Electronics and Control Instrumentation}, vol.~IECI-28, no.~4, pp.~282--291, 1981. \href{[https://doi.org/](https://doi.org/)10.1109/tieci.1981.351053}{doi:10.1109/tieci.1981.351053}.
+
+\bibitem{chu1989} R. F. Chu and J. J. Burns, ``Impact of cycloconverter harmonics,'' \textit{IEEE Transactions on Industry Applications}, vol.~25, no.~3, pp.~427--435, 1989. \href{[https://doi.org/](https://doi.org/)10.1109/28.31212}{doi:10.1109/28.31212}.
+
+\bibitem{hofmeester1994} N. H. M. Hofmeester and P. P. J. van den Bosch, ``High frequency cycloconverter control,'' \textit{Proceedings of 1994 Power Electronics Specialist Conference - PESC'94}, pp.~1071--1076, 1994. \href{[https://doi.org/](https://doi.org/)10.1109/pesc.1994.373814}{doi:10.1109/pesc.1994.373814}.
+
+\bibitem{hamblin1972} T. M. Hamblin and Thomas H. Barton, ``Cycloconverter Control Circuits,'' \textit{IEEE Transactions on Industry Applications}, vol.~IA-8, no.~4, pp.~443--453, 1972. \href{[https://doi.org/](https://doi.org/)10.1109/tia.1972.349835}{doi:10.1109/tia.1972.349835}.
+
+\bibitem{emanuel1981} Alexander Eigeles Emanuel and Richard A. Dziura, ``A Simplified Dual Cycloconverter,'' \textit{IEEE Transactions on Industrial Electronics and Control Instrumentation}, vol.~IECI-28, no.~4, pp.~249--252, 1981. \href{[https://doi.org/](https://doi.org/)10.1109/tieci.1981.351047}{doi:10.1109/tieci.1981.351047}.
+
+\bibitem{singh1978} Daljit Singh and Richard G. Hoft, ``Microcomputer-Controlled Single-Phase Cycloconverter,'' \textit{IEEE Transactions on Industrial Electronics and Control Instrumentation}, vol.~IECI-25, no.~3, pp.~233--238, 1978. \href{[https://doi.org/](https://doi.org/)10.1109/tieci.1978.351558}{doi:10.1109/tieci.1978.351558}.
+
+\bibitem{okada1986} Shin Okada and Teruo Tanaka and Hiroshi Kasahara, ``A New High Frequency Cycloconverter,'' \textit{IEEE Transactions on Power Electronics}, vol.~PE-1, no.~4, pp.~215--222, 1986. \href{[https://doi.org/](https://doi.org/)10.1109/tpel.1986.4766313}{doi:10.1109/tpel.1986.4766313}.
+
+\bibitem{zygmunt1990} H. Zygmunt and A. Zur and Z. Mikoś, ``Control System of Cycloconverter Drive,'' \textit{IFAC Proceedings Volumes}, vol.~23, no.~8, pp.~533--537, 1990. \href{[https://doi.org/](https://doi.org/)10.1016/s1474-6670(17)51878-9}{doi:10.1016/s1474-6670(17)51878-9}.
+
+\bibitem{babaei2012} E. Babaei, ``A new PWM based control method for forced commutated cycloconverters,'' \textit{Energy Conversion and Management}, 2012. \url{https://www.sciencedirect.com/science/article/abs/pii/S0196890411002512}
+
+\end{thebibliography}
+
+\end{document}

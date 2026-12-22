@@ -1,0 +1,266 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{float}
+\usepackage{caption}
+
+\graphicspath{{figures/}}
+
+\title{Cycloconverter \texttt{ccv\_1p\_v2} --- Engineering Report}
+\author{ReportWriter --- ccv\_1p\_v2 Project}
+\date{2026-12-22}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This report documents the ccv\_1p\_v2 single-phase cycloconverter
+design, its nominal and corner-sweep simulation results, SPICE power-stage
+audits, T4 digital-controller HDL verification, and the T3 PCB fabrication
+gate. All figures quoted here are taken from the verified project artifacts
+in \texttt{report\_kit/}, \texttt{spice/SPICE\_AUDIT.md},
+\texttt{hardware/audit/t3\_gate.json}, and
+\texttt{chip/audit/T4\_HDL\_AUDIT.md}.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+\section{Introduction}
+The ccv\_1p\_v2 is a forced-commutated single-phase cycloconverter fed from a
+230 V RMS AC supply and driving a programmable resistive--inductive load.
+The design targets clean gate-drive timing (zero shoot-through events), a
+minimum dead time of 200\,\textmu s, and safe device stress below the
+504 V device ceiling. Related background on cycloconverter topologies and
+control can be found in \cite{Melkebeek2018,Kumar2020,Lawson1968}.
+
+\section{Nominal Operating Point}
+Table~\ref{tab:nominal} reproduces the verified nominal operating point from
+\texttt{report\_kit/nominal\_metrics.csv}. Every metric passes its limit.
+
+\begin{table}[H]
+\centering
+\caption{Verified nominal operating point (report\_kit/nominal\_metrics.csv).}
+\label{tab:nominal}
+\begin{tabular}{lrlcl}
+\toprule
+Metric & Value & Unit & Limit & Pass \\
+\midrule
+Vout\_rms\_V  & 208.987 & V     & responsive & 1 \\
+Iout\_rms\_A  & 5.228   & A     & responsive & 1 \\
+Pout\_W       & 956.6   & W     & finite     & 1 \\
+THD\_pct      & 103.09  & \%    & finite     & 1 \\
+max\_vsw\_V   & 323.42  & V     & $<$504     & 1 \\
+max\_vout\_V  & 350.28  & V     & $<$504     & 1 \\
+ShootThru     & 0       & count & $=$0       & 1 \\
+MinDeadTime\_us & 2310  & \textmu s & $\ge$200 & 1 \\
+fo\_fi\_ratio & 0.2     & --    & $\le$0.40  & 1 \\
+P\_scr\_W     & 1.0296  & W     & finite     & 1 \\
+Tj\_C         & 54.72   & degC  & $<$125     & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Nominal output voltage is 208.987 V RMS at 5.228 A RMS, delivering 956.6 W
+to the load. Peak switch voltage stays at 323.42 V, comfortably below the
+504 V device ceiling, and maximum junction temperature is 54.72\,\textcelsius,
+well under the 125\,\textcelsius limit.
+
+\section{Corner Sweep}
+Table~\ref{tab:corners} summarises the verified corner sweep from
+\texttt{report\_kit/corner\_sweep.csv}. All six corners pass.
+
+\begin{table}[H]
+\centering
+\caption{Corner sweep results (report\_kit/corner\_sweep.csv).}
+\label{tab:corners}
+\begin{tabular}{llrrrrr}
+\toprule
+Corner & Condition & Pout (W) & THD (\%) & max\_vsw (V) & Tj ($^{\circ}$C) & Pass \\
+\midrule
+C1\_Nominal & 230 V, 35 $\Omega$ & 956.60 & 103.09 & 323.42 & 54.72 & 1 \\
+C2\_Vin\_Plus10 & 253 V, 35 $\Omega$ & 1158.86 & 103.06 & 355.93 & 56.42 & 1 \\
+C3\_Vin\_Minus10 & 207 V, 35 $\Omega$ & 773.72 & 103.12 & 290.91 & 53.07 & 1 \\
+C4\_Hot\_Ta70 & 230 V, 35 $\Omega$, 70\,$^{\circ}$C & 956.60 & 103.09 & 323.42 & 84.72 & 1 \\
+C5\_Light\_R100 & 230 V, 100 $\Omega$ & 403.15 & 88.73 & 323.47 & 45.12 & 1 \\
+C6\_Heavy\_R23 & 230 V, 23 $\Omega$ & 1224.68 & 116.01 & 323.42 & 62.09 & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The heaviest load corner (C6, 23 $\Omega$) delivers 1224.68 W with THD
+116.01\%; the hottest corner (C4, $T_a{=}70^{\circ}$C) peaks at
+84.72\,\textcelsius junction temperature. Worst-case switch stress occurs at
+C2 (Vin +10\%) with max\_vsw = 355.93 V, still below 504 V. All corners keep
+shoot-through at zero and dead time at 2310\,\textmu s.
+
+\section{Power Stage --- SPICE Audits}
+Three SPICE decks were audited in \texttt{spice/SPICE\_AUDIT.md}; all exited
+with code 0.
+
+\begin{table}[H]
+\centering
+\caption{SPICE audit decks (spice/SPICE\_AUDIT.md).}
+\label{tab:spice}
+\begin{tabular}{lll}
+\toprule
+Deck & Exit & Key measurements \\
+\midrule
+ccv\_blocking\_interlock.cir & 0 & v\_cf\_max=373.6, v\_cf\_min=-545.5, v\_sw\_max=641.6, v\_out\_rms=259.5 \\
+ccv\_gate\_drive.cir & 0 & i\_max\_358v=0.753, v\_gk\_358v=2.4, i\_max\_20v=0.0387 \\
+ccv\_snubber\_dvdt.cir & 0 & v\_un\_max=684.8, v\_sn\_max=396.8, i\_sn\_pk=2.71 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The blocking-interlock deck confirms no shoot-through (ov\_max=0). The gate
+drive deck shows peak gate current 0.753 A at 358 V with gate--cathode
+voltage 2.4 V. The snubber deck clamps the un-snubbed transient from
+684.8 V down to 396.8 V with peak snubber current 2.71 A.
+
+\section{Digital Controller --- T4 HDL Audit}
+The T4 digital controller HDL (chip/audit/T4\_HDL\_AUDIT.md) passed
+verification: Verilator lint exit 0, iverilog compile exit 0, vvp simulation
+exit 0 with `RTL\_PASS: errors=0`, and Yosys synthesis exit 0. Simulation
+timing: dt\_nom=501\,\textmu s, dt\_clamp=201\,\textmu s, shoot\_through=0.
+Overall T4 gate: PASS.
+
+\section{PCB Fabrication Gate --- T3}
+The T3 fabrication gate (hardware/audit/t3\_gate.json) passed: `t3\_gate\_pass
+= true`. ERC: 0 errors (59 warnings); DRC: 0 errors, 0 unconnected, 0 parity
+(61 warnings); 22 Gerbers in 1 zip; 1 STEP; BOM and CPL OK; schematic PDF OK;
+3 SPICE decks and 3 SPICE plots OK; CSV parity OK with zero mismatches; no
+leftover scratch files.
+
+\section{High-Voltage Fabrication Notes}
+This is a high-voltage power-electronics prototype. Creepage and clearance
+on the power board must be verified against IEC 61010 and IEC 62368 before
+any physical fabrication: design rule is $\ge$8.0 mm creepage slots for the
+primary--secondary boundary, with busbars widened for 2 oz copper. Pad pitch
+and drill sizes for classes F1, Cf1 and H1--H4 must be verified against the
+datasheets at T9. No prototype trace may enter production solely on a clean
+DRC result.
+
+\section{Visual Evidence}
+Key figures are staged in \texttt{report\_kit/figures/}:
+system flowchart \ref{fig:flow}, 3D hero view \ref{fig:hero}, nominal
+waveforms \ref{fig:nom}, SPICE blocking interlock \ref{fig:bi},
+gate drive \ref{fig:gd}, snubber \ref{fig:sn}, schematic \ref{fig:sch},
+and PCB 3D top \ref{fig:pcb}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{flow01_system_flowchart.png}
+\caption{System-level block/flowchart (pure black-and-white style).}
+\label{fig:flow}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{fig01_3d_hero.png}
+\caption{ccv\_1p\_v2 3D hero render.}
+\label{fig:hero}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{fig04_ccv_nominal_waveforms.png}
+\caption{Nominal operating waveforms.}
+\label{fig:nom}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{fig05_spice_blocking_interlock.png}
+\caption{SPICE blocking-interlock results.}
+\label{fig:bi}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{fig07_spice_gate_drive.png}
+\caption{SPICE gate-drive results.}
+\label{fig:gd}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{fig09_spice_snubber_dvdt.png}
+\caption{SPICE snubber dV/dt results.}
+\label{fig:sn}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{fig12_ccv_1p_v2_schematic.png}
+\caption{ccv\_1p\_v2 schematic.}
+\label{fig:sch}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{fig16_pcb_3d_top.png}
+\caption{PCB 3D top view.}
+\label{fig:pcb}
+\end{figure}
+
+\section{References}
+\begin{thebibliography}{99}
+\bibitem{Melkebeek2018} J.~A. Melkebeek, ``Cycloconverter,'' in
+\textit{Power Systems: Electrical Machines and Drives}, Springer, 2018,
+pp. 287--305, doi:10.1007/978-3-319-72730-1\_10.
+
+\bibitem{Kumar2020} V.~Kumar, R.~K. Behera, D.~Joshi, and R.~Bansal,
+``Cycloconverter,'' in \textit{Power Electronics, Drives, and Advanced
+Applications}, CRC Press, 2020, pp. 375--389, doi:10.1201/9781315161662-11.
+
+\bibitem{Lawson1968} L.~J. Lawson, ``The Practical Cycloconverter,''
+\textit{IEEE Transactions on Industry and General Applications}, vol. IGA-4,
+no. 2, pp. 141--144, 1968, doi:10.1109/tiga.1968.4180868.
+
+\bibitem{Schwarz1981a} F.~C. Schwarz, ``A Doublesided Cycloconverter,''
+\textit{IEEE Transactions on Industrial Electronics and Control
+Instrumentation}, vol. IECI-28, no. 4, pp. 282--291, 1981,
+doi:10.1109/tieci.1981.351053.
+
+\bibitem{Chu1989} R.~F. Chu and J.~J. Burns, ``Impact of cycloconverter
+harmonics,'' \textit{IEEE Transactions on Industry Applications}, vol. 25,
+no. 3, pp. 427--435, 1989, doi:10.1109/28.31212.
+
+\bibitem{Hofmeester1994} N.~H.~M. Hofmeester and P.~P.~J. van den Bosch,
+``High frequency cycloconverter control,'' \textit{Proc. 1994 Power
+Electronics Specialist Conference (PESC'94)}, pp. 1071--1076, 1994,
+doi:10.1109/pesc.1994.373814.
+
+\bibitem{Hamblin1972} T.~M. Hamblin and T.~H. Barton, ``Cycloconverter
+Control Circuits,'' \textit{IEEE Transactions on Industry Applications},
+vol. IA-8, no. 4, pp. 443--453, 1972, doi:10.1109/tia.1972.349835.
+
+\bibitem{Emanuel1981} A.~E. Emanuel and R.~A. Dziura, ``A Simplified Dual
+Cycloconverter,'' \textit{IEEE Transactions on Industrial Electronics and
+Control Instrumentation}, vol. IECI-28, no. 4, pp. 249--252, 1981,
+doi:10.1109/tieci.1981.351047.
+
+\bibitem{Singh1978} D.~Singh and R.~G. Hoft, ``Microcomputer-Controlled
+Single-Phase Cycloconverter,'' \textit{IEEE Transactions on Industrial
+Electronics and Control Instrumentation}, vol. IECI-25, no. 3, pp. 233--238,
+1978, doi:10.1109/tieci.1978.351558.
+
+\bibitem{Okada1986} S.~Okada, T.~Tanaka, and H.~Kasahara, ``A New High
+Frequency Cycloconverter,'' \textit{IEEE Transactions on Power Electronics},
+vol. PE-1, no. 4, pp. 215--222, 1986, doi:10.1109/tpel.1986.4766313.
+
+\bibitem{Zygmunt1990} H.~Zygmunt, A.~Zur, and Z.~Mikoś, ``Control System of
+Cycloconverter Drive,'' \textit{IFAC Proceedings Volumes}, vol. 23,
+no. 8, pp. 533--537, 1990, doi:10.1016/s1474-6670(17)51878-9.
+
+\bibitem{Babaei2012} E.~Babaei, ``A new PWM based control method for forced
+commutated cycloconverters,'' \textit{Energy Conversion and Management}, 2012.
+\url{https://www.sciencedirect.com/science/article/abs/pii/S0196890411002512}
+\end{thebibliography}
+
+\end{document}

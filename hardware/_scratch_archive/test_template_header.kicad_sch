@@ -1,0 +1,21 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55")
+	(paper "A4")
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
+power:PWR_FLAGpower:PWR_FLAGDevice:Fuse_Polarized_SmallDevice:VaristorDevice:Q_SCR_AGK	(wire (pt 80 300) (pt 180 300))
+	(wire (pt 220 300) (pt 300 300))
+	(wire (pt 300 300) (pt 300 150))
+	(wire (pt 300 150) (pt 350 150))
+	(wire (pt 300 300) (pt 300 250))
+
+)

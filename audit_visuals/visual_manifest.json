@@ -1,0 +1,285 @@
+{
+  "project": "",
+  "generated_at": "2026-12-22T21:33:40",
+  "domains_detected": [
+    "blender_3d",
+    "chip_rtl",
+    "hardware_kicad",
+    "sim_matlab",
+    "spice_circuit"
+  ],
+  "domains_missing_visuals": [],
+  "total_visuals": 30,
+  "assets": [
+    {
+      "path": ".commander/_archive_t2a_probes/slx_tmp/metadata/thumbnail.png",
+      "domain": "other",
+      "ext": ".png",
+      "bytes": 13845,
+      "width": 500,
+      "height": 500,
+      "status": "OK"
+    },
+    {
+      "path": "3d/3d_top.png",
+      "domain": "blender_3d",
+      "ext": ".png",
+      "bytes": 1099560,
+      "width": 1280,
+      "height": 720,
+      "status": "OK"
+    },
+    {
+      "path": "audit_visuals/pdf_png_exports/ccv_1p_v2_schematic.png",
+      "domain": "hardware_kicad",
+      "ext": ".png",
+      "bytes": 249595,
+      "width": 4678,
+      "height": 3307,
+      "status": "OK"
+    },
+    {
+      "path": "audit_visuals/pdf_png_exports/pcb_layers.png",
+      "domain": "hardware_kicad",
+      "ext": ".png",
+      "bytes": 100065,
+      "width": 3307,
+      "height": 2339,
+      "status": "OK"
+    },
+    {
+      "path": "chip/audit/chip_cell_breakdown.png",
+      "domain": "chip_rtl",
+      "ext": ".png",
+      "bytes": 13189,
+      "width": 792,
+      "height": 426,
+      "status": "OK"
+    },
+    {
+      "path": "chip/audit/chip_cell_breakdown.svg",
+      "domain": "chip_rtl",
+      "ext": ".svg",
+      "bytes": 3034,
+      "width": null,
+      "height": null,
+      "status": "OK"
+    },
+    {
+      "path": "chip/audit/chip_waveform.png",
+      "domain": "chip_rtl",
+      "ext": ".png",
+      "bytes": 25867,
+      "width": 1290,
+      "height": 622,
+      "status": "OK"
+    },
+    {
+      "path": "chip/audit/chip_waveform.svg",
+      "domain": "chip_rtl",
+      "ext": ".svg",
+      "bytes": 11622,
+      "width": null,
+      "height": null,
+      "status": "OK"
+    },
+    {
+      "path": "hardware/audit/ccv_1p_v2_pcb_layers.pdf",
+      "domain": "hardware_kicad",
+      "ext": ".pdf",
+      "bytes": 93710,
+      "width": null,
+      "height": null,
+      "status": "OK"
+    },
+    {
+      "path": "hardware/audit/ccv_1p_v2_schematic.pdf",
+      "domain": "hardware_kicad",
+      "ext": ".pdf",
+      "bytes": 185296,
+      "width": null,
+      "height": null,
+      "status": "OK"
+    },
+    {
+      "path": "hardware/audit/pcb_3d_bottom.png",
+      "domain": "hardware_kicad",
+      "ext": ".png",
+      "bytes": 37803,
+      "width": 1568,
+      "height": 984,
+      "status": "OK"
+    },
+    {
+      "path": "hardware/audit/pcb_3d_top.png",
+      "domain": "hardware_kicad",
+      "ext": ".png",
+      "bytes": 50229,
+      "width": 1568,
+      "height": 984,
+      "status": "OK"
+    },
+    {
+      "path": "hardware/audit/pcb_layers.pdf",
+      "domain": "hardware_kicad",
+      "ext": ".pdf",
+      "bytes": 91696,
+      "width": null,
+      "height": null,
+      "status": "OK"
+    },
+    {
+      "path": "plots/3d_hero.png",
+      "domain": "blender_3d",
+      "ext": ".png",
+      "bytes": 1199993,
+      "width": 1280,
+      "height": 720,
+      "status": "OK"
+    },
+    {
+      "path": "plots/ccv_corner_comparison.png",
+      "domain": "sim_matlab",
+      "ext": ".png",
+      "bytes": 202449,
+      "width": 3138,
+      "height": 2186,
+      "status": "OK"
+    },
+    {
+      "path": "plots/ccv_interlock_zoom.png",
+      "domain": "sim_matlab",
+      "ext": ".png",
+      "bytes": 99865,
+      "width": 3031,
+      "height": 1886,
+      "status": "OK"
+    },
+    {
+      "path": "plots/ccv_nominal_waveforms.png",
+      "domain": "chip_rtl",
+      "ext": ".png",
+      "bytes": 212592,
+      "width": 3090,
+      "height": 2325,
+      "status": "OK"
+    },
+    {
+      "path": "plots/spice_blocking_interlock.png",
+      "domain": "spice_circuit",
+      "ext": ".png",
+      "bytes": 377984,
+      "width": 2760,
+      "height": 2040,
+      "status": "OK"
+    },
+    {
+      "path": "plots/spice_gate_drive.png",
+      "domain": "spice_circuit",
+      "ext": ".png",
+      "bytes": 156857,
+      "width": 2760,
+      "height": 1620,
+      "status": "OK"
+    },
+    {
+      "path": "plots/spice_snubber_dvdt.png",
+      "domain": "spice_circuit",
+      "ext": ".png",
+      "bytes": 320712,
+      "width": 2760,
+      "height": 2040,
+      "status": "OK"
+    },
+    {
+      "path": "report_kit/figures/sim01_ccv_model_top.png",
+      "domain": "sim_matlab",
+      "ext": ".png",
+      "bytes": 404536,
+      "width": 4222,
+      "height": 3471,
+      "status": "OK"
+    },
+    {
+      "path": "report_kit/figures/spice_blocking_interlock.png",
+      "domain": "spice_circuit",
+      "ext": ".png",
+      "bytes": 377984,
+      "width": 2760,
+      "height": 2040,
+      "status": "OK"
+    },
+    {
+      "path": "report_kit/figures/spice_gate_drive.png",
+      "domain": "spice_circuit",
+      "ext": ".png",
+      "bytes": 156857,
+      "width": 2760,
+      "height": 1620,
+      "status": "OK"
+    },
+    {
+      "path": "report_kit/figures/spice_snubber_dvdt.png",
+      "domain": "spice_circuit",
+      "ext": ".png",
+      "bytes": 320712,
+      "width": 2760,
+      "height": 2040,
+      "status": "OK"
+    },
+    {
+      "path": "spice/plots/spice_blocking_interlock.png",
+      "domain": "spice_circuit",
+      "ext": ".png",
+      "bytes": 377984,
+      "width": 2760,
+      "height": 2040,
+      "status": "OK"
+    },
+    {
+      "path": "spice/plots/spice_blocking_interlock.svg",
+      "domain": "spice_circuit",
+      "ext": ".svg",
+      "bytes": 163613,
+      "width": null,
+      "height": null,
+      "status": "OK"
+    },
+    {
+      "path": "spice/plots/spice_gate_drive.png",
+      "domain": "spice_circuit",
+      "ext": ".png",
+      "bytes": 156857,
+      "width": 2760,
+      "height": 1620,
+      "status": "OK"
+    },
+    {
+      "path": "spice/plots/spice_gate_drive.svg",
+      "domain": "spice_circuit",
+      "ext": ".svg",
+      "bytes": 80618,
+      "width": null,
+      "height": null,
+      "status": "OK"
+    },
+    {
+      "path": "spice/plots/spice_snubber_dvdt.png",
+      "domain": "spice_circuit",
+      "ext": ".png",
+      "bytes": 320712,
+      "width": 2760,
+      "height": 2040,
+      "status": "OK"
+    },
+    {
+      "path": "spice/plots/spice_snubber_dvdt.svg",
+      "domain": "spice_circuit",
+      "ext": ".svg",
+      "bytes": 125908,
+      "width": null,
+      "height": null,
+      "status": "OK"
+    }
+  ]
+}

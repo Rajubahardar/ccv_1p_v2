@@ -1,0 +1,28 @@
+[2026-12-22 22:35:39] WATCHDOG STARTED (pid=15224, effort=ultra, max_heals=3)
+[2026-12-22 22:35:40] VERIFIED PASS (no LLM needed): T6.07 — PDF OK: report_kit/main.pdf (9 pages, 2601557B, pypdf)
+[2026-12-22 22:35:41] Archived stale STOP file -> STOP.cleared_20261222_223541
+[2026-12-22 22:35:42] Supervisor resume launched=True (max_llm=1, max_cpu=4)
+[2026-12-22 22:36:08] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:36:33] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:36:59] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:37:24] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:37:49] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:38:15] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:38:40] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:39:06] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:39:31] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:39:56] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:40:22] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:40:47] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:41:12] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:41:38] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:42:03] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:42:28] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:42:54] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:43:19] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:43:45] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:44:10] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:44:35] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:45:01] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:45:26] Note: supervisor PID [23968] alive; daemon.log idle > 600s (long task in flight).
+[2026-12-22 22:45:51] Reached human approval gate (T9.03). Watchdog finished cleanly.

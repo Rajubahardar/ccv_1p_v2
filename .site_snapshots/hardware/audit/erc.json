@@ -1,0 +1,922 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T21:33:13",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/ba1a2f79-3fad-5ddd-b249-98638c2c72b2",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Q1 [SCR]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 50.8
+                            },
+                            "uuid": "211aca6a-2b42-5466-a857-fcb6a380a55e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Q3 [SCR]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 76.2
+                            },
+                            "uuid": "55bcebac-b895-5ad3-a451-7b75979c9a7b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Q5 [SCR]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 101.6
+                            },
+                            "uuid": "349b27bb-efed-5c5a-94ad-c50c2a28a101"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Q7 [SCR]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 127.0
+                            },
+                            "uuid": "4fb89414-aa12-51e3-9b62-c4f776cbd0f0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rs1 [R]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 203.2
+                            },
+                            "uuid": "a7cdb699-791e-50f1-a44a-bddd43eaab8c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rs3 [R]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 226.06
+                            },
+                            "uuid": "d0bb2a75-5f5e-5f1a-b69a-2727f77479d4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rs2 [R]",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 203.2
+                            },
+                            "uuid": "bf689076-80ba-57b7-8cd4-bb4cffa6e37f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rs4 [R]",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 226.06
+                            },
+                            "uuid": "268e9fcb-fa42-5224-b37f-70279712541d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 [SCR]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 50.8
+                            },
+                            "uuid": "1be52b01-821c-5e68-9796-9e7e54ffa2bc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Q4 [SCR]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 76.2
+                            },
+                            "uuid": "63d8e2bd-09cd-5552-bf76-b88717985d76"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Q6 [SCR]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 101.6
+                            },
+                            "uuid": "726dc8eb-c836-5612-98aa-6d98765937ec"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Q8 [SCR]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 127.0
+                            },
+                            "uuid": "63676b1e-afd2-5361-8670-469f62ba486b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Cs1 [C]",
+                            "pos": {
+                                "x": 147.32,
+                                "y": 203.2
+                            },
+                            "uuid": "70b81a9f-4484-571f-8d6b-3c7c872522a0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Cs3 [C]",
+                            "pos": {
+                                "x": 147.32,
+                                "y": 226.06
+                            },
+                            "uuid": "b16adfde-2ed0-5721-97c1-347284a67af9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [MOC3052M]",
+                            "pos": {
+                                "x": 157.48,
+                                "y": 50.8
+                            },
+                            "uuid": "678988b6-46fe-55ff-bc4d-a24182227c27"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [MOC3052M]",
+                            "pos": {
+                                "x": 157.48,
+                                "y": 81.28
+                            },
+                            "uuid": "6611cfd0-9128-5555-870d-d2f3528d7a89"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol U5 [MOC3052M]",
+                            "pos": {
+                                "x": 157.48,
+                                "y": 111.76
+                            },
+                            "uuid": "3af73275-e5e7-551b-93a1-665ce430c7cb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol U7 [MOC3052M]",
+                            "pos": {
+                                "x": 157.48,
+                                "y": 142.24
+                            },
+                            "uuid": "4547606e-d565-5a99-ae0a-35f0dabfd683"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Cs2 [C]",
+                            "pos": {
+                                "x": 193.04,
+                                "y": 203.2
+                            },
+                            "uuid": "78b1449f-ec7c-52fc-bb2e-127a8aaab280"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Cs4 [C]",
+                            "pos": {
+                                "x": 193.04,
+                                "y": 226.06
+                            },
+                            "uuid": "c85a990e-f6cf-5ff9-af6c-13251b7a88ee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [MOC3052M]",
+                            "pos": {
+                                "x": 213.36,
+                                "y": 50.8
+                            },
+                            "uuid": "835f6900-b980-5a78-9938-e60be5f05c49"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol U4 [MOC3052M]",
+                            "pos": {
+                                "x": 213.36,
+                                "y": 81.28
+                            },
+                            "uuid": "9e3f9d47-02e0-5592-bf9d-3fd34ddcf6fa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol U6 [MOC3052M]",
+                            "pos": {
+                                "x": 213.36,
+                                "y": 111.76
+                            },
+                            "uuid": "da8f6b3f-1afd-5aea-8f50-46af8973c789"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol U8 [MOC3052M]",
+                            "pos": {
+                                "x": 213.36,
+                                "y": 142.24
+                            },
+                            "uuid": "2adef0e6-2fcc-5158-bc36-a7e2be5457e2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Footprint 'Fuseholder_Cylinder-6.3x32mm_Schurter_0031-8201_Horizontal_Open' not found in library 'Fuse'",
+                    "items": [
+                        {
+                            "description": "Symbol F1 [FUSE]",
+                            "pos": {
+                                "x": 254.0,
+                                "y": 203.2
+                            },
+                            "uuid": "735ee752-34c1-53d0-875d-08812351c455"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol F1 [FUSE]",
+                            "pos": {
+                                "x": 254.0,
+                                "y": 203.2
+                            },
+                            "uuid": "735ee752-34c1-53d0-875d-08812351c455"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Lf1 [L]",
+                            "pos": {
+                                "x": 254.0,
+                                "y": 228.6
+                            },
+                            "uuid": "72f59d17-1c82-5ad3-aa2e-bd9f4f286af1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rg1 [R]",
+                            "pos": {
+                                "x": 269.24,
+                                "y": 50.8
+                            },
+                            "uuid": "64327fe0-a4f7-5e1c-b7a3-49080698403d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rg3 [R]",
+                            "pos": {
+                                "x": 269.24,
+                                "y": 71.12
+                            },
+                            "uuid": "40867f8c-a517-5440-af77-6524270d5ae8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rg5 [R]",
+                            "pos": {
+                                "x": 269.24,
+                                "y": 91.44
+                            },
+                            "uuid": "32d657fa-32ed-5eb3-bbbb-22c76c034503"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rg7 [R]",
+                            "pos": {
+                                "x": 269.24,
+                                "y": 111.76
+                            },
+                            "uuid": "3bd96cef-09e1-50ec-8511-0626364813bf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol MOV1 [MOV]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 203.2
+                            },
+                            "uuid": "2242537d-5014-5d7c-9235-4278b9f3a07d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Footprint 'C_Rect_L32.0mm_W13.0mm_P27.50mm_MKS4' not found in library 'Capacitor_THT'",
+                    "items": [
+                        {
+                            "description": "Symbol Cf1 [C]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 228.6
+                            },
+                            "uuid": "66d5c4ba-4952-57fb-8cf5-6c6898290680"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Cf1 [C]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 228.6
+                            },
+                            "uuid": "66d5c4ba-4952-57fb-8cf5-6c6898290680"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rg2 [R]",
+                            "pos": {
+                                "x": 314.96,
+                                "y": 50.8
+                            },
+                            "uuid": "ff8bfee6-44a8-5bbe-a1e5-13868022a597"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rg4 [R]",
+                            "pos": {
+                                "x": 314.96,
+                                "y": 71.12
+                            },
+                            "uuid": "20f3b27b-0d5e-5a43-8a17-53bd87f7ba3e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rg6 [R]",
+                            "pos": {
+                                "x": 314.96,
+                                "y": 91.44
+                            },
+                            "uuid": "72926fdc-a78f-5852-a08e-fc0fd3db3b12"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rg8 [R]",
+                            "pos": {
+                                "x": 314.96,
+                                "y": 111.76
+                            },
+                            "uuid": "8c4c18d4-5f56-5ebe-af80-afe31e0e36ac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Dg1 [D]",
+                            "pos": {
+                                "x": 365.76,
+                                "y": 50.8
+                            },
+                            "uuid": "fd558d91-6aef-50c5-83ec-0b8e8c07773c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Dg3 [D]",
+                            "pos": {
+                                "x": 365.76,
+                                "y": 71.12
+                            },
+                            "uuid": "11ede882-cb9d-5740-bfee-2c3314728383"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Dg5 [D]",
+                            "pos": {
+                                "x": 365.76,
+                                "y": 91.44
+                            },
+                            "uuid": "d0a518f6-6715-5ad2-a014-8b885b9cae31"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Dg7 [D]",
+                            "pos": {
+                                "x": 365.76,
+                                "y": 111.76
+                            },
+                            "uuid": "f27b30a1-3d69-5a9c-8838-f7dd6515dc73"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [CONN_2]",
+                            "pos": {
+                                "x": 375.92,
+                                "y": 203.2
+                            },
+                            "uuid": "e9880711-b2a0-50cd-923a-8e11fd3d3a89"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [CONN_2x6]",
+                            "pos": {
+                                "x": 375.92,
+                                "y": 236.22
+                            },
+                            "uuid": "77889d85-cbd0-5746-86ca-a5637be90e07"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rpd2 [R]",
+                            "pos": {
+                                "x": 375.92,
+                                "y": 269.24
+                            },
+                            "uuid": "f9cb9cc6-e260-55c5-9093-b40875accae5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Dg2 [D]",
+                            "pos": {
+                                "x": 411.48,
+                                "y": 50.8
+                            },
+                            "uuid": "cb27de68-0eb0-54bf-a2e6-58c95d14225f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Dg4 [D]",
+                            "pos": {
+                                "x": 411.48,
+                                "y": 71.12
+                            },
+                            "uuid": "fa355adf-bdd5-5cf9-9a37-9c908de4df35"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Dg6 [D]",
+                            "pos": {
+                                "x": 411.48,
+                                "y": 91.44
+                            },
+                            "uuid": "5cf4237e-eb45-5a05-aae2-c3d8046161d0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Dg8 [D]",
+                            "pos": {
+                                "x": 411.48,
+                                "y": 111.76
+                            },
+                            "uuid": "203923f5-ce68-50e7-b9f2-872ffbb21e18"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [CONN_2]",
+                            "pos": {
+                                "x": 436.88,
+                                "y": 203.2
+                            },
+                            "uuid": "0a32eb51-e7d2-5adf-90d6-d803bc385f53"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rpd1 [R]",
+                            "pos": {
+                                "x": 436.88,
+                                "y": 236.22
+                            },
+                            "uuid": "9a210cbc-8955-53fd-9820-3d7424bab08e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rl1 [R]",
+                            "pos": {
+                                "x": 457.2,
+                                "y": 50.8
+                            },
+                            "uuid": "2a809f18-1d2d-55b7-92e5-ad1739b5b896"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rl3 [R]",
+                            "pos": {
+                                "x": 457.2,
+                                "y": 71.12
+                            },
+                            "uuid": "28fe16cb-9eeb-5e83-b8d3-0ec3c193a4b1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rl5 [R]",
+                            "pos": {
+                                "x": 457.2,
+                                "y": 91.44
+                            },
+                            "uuid": "82b1ae30-a2a9-58c8-ab53-3dfef6085e0a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rl7 [R]",
+                            "pos": {
+                                "x": 457.2,
+                                "y": 111.76
+                            },
+                            "uuid": "fabfb332-b4f7-577e-b2bc-0cf8ac3d47ff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rl2 [R]",
+                            "pos": {
+                                "x": 502.92,
+                                "y": 50.8
+                            },
+                            "uuid": "23dffb54-e26e-5399-a860-97003563438b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rl4 [R]",
+                            "pos": {
+                                "x": 502.92,
+                                "y": 71.12
+                            },
+                            "uuid": "7472d7ba-7ed8-5ad6-bd7a-cdc72176e9bc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rl6 [R]",
+                            "pos": {
+                                "x": 502.92,
+                                "y": 91.44
+                            },
+                            "uuid": "aa41d094-6026-5c32-8079-adb3da21060c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CCV'",
+                    "items": [
+                        {
+                            "description": "Symbol Rl8 [R]",
+                            "pos": {
+                                "x": 502.92,
+                                "y": 111.76
+                            },
+                            "uuid": "6b1b2a39-21b2-5150-b00a-5f1080bd5c5a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "ccv_1p_v2.kicad_sch"
+}

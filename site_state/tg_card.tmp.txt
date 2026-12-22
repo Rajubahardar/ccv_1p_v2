@@ -1,0 +1,19 @@
+🏗️ SITE SUPERVISOR: ccv_1p_v2 (hardware)
+🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 96.7% (117/121 micro-tasks)
+✅ T1: 12/12
+✅ T2a: 11/11
+✅ T2b: 9/9
+✅ T2c: 8/8
+✅ T3: 25/25
+✅ T4: 11/11
+✅ T5: 10/10
+✅ T6: 12/12
+✅ T7: 9/9
+✅ T8: 8/8
+⏸️ T9: 2/3
+⏳ T10: 0/3
+
+🔴 STOPPED
+🩺 Doctor: waiting_human (heals=0)
+Gate: T9.03 (approval needed)
+Updated: 00:11:39

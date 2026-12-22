@@ -1,0 +1,9 @@
+# Local OpenClaw Commander state & launch kits
+.commander/
+report_kit/
+linkedin_kit/
+LAUNCH_KIT.md
+audit_latest.json
+slprj/
+*.slxc
+*.autosave

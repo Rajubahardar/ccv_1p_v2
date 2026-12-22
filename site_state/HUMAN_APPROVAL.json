@@ -1,0 +1,8 @@
+{
+    "project":  "ccv_1p_v2",
+    "approved_at":  "2026-12-23 00:11:45",
+    "mode":  "all",
+    "variant":  "A",
+    "live":  true,
+    "source":  "ship_site.ps1"
+}

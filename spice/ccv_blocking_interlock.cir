@@ -1,0 +1,44 @@
+* ccv_1p_v2 - Blocking-Mode Interlock & Cap Stress (+10% Vin = 253 Vrms / 357.8 Vpk)
+* NOTE: Switches are ideal bidirectional SW_SCR opened near 50 ms mains zero crossing
+* with 500 us dead time (49.99 ms -> 50.50 ms). Any inductive overshoot above 504 V
+* reflects forced turn-off of lagging RL current (proves why RTL zc_ok hold-off
+* and natural SCR commutation are mandatory in hardware).
+.options reltol=1e-3 abstol=1e-6 vntol=1e-3
+.model SW_SCR SW(VT=0.5 VH=0.1 RON=0.05 ROFF=1e5)
+
+V_in n_in 0 SIN(0 357.8 50)
+B_pos n_vp 0 V=sqrt(v(n_in)*v(n_in)+1e-4)
+B_neg n_vn 0 V=-sqrt(v(n_in)*v(n_in)+1e-4)
+
+* 10 Hz output cycle = 100 ms; 500 us dead time at 49.99m..50.50m (10 us edges)
+V_enp n_enp 0 PWL(0 1 49.98m 1 49.99m 0 100m 0)
+V_enn n_enn 0 PWL(0 0 50.49m 0 50.50m 1 99.98m 1 99.99m 0 100m 0)
+B_ov  n_ov  0 V=v(n_enp)*v(n_enn)
+
+S_p n_vp n_sw n_enp 0 SW_SCR
+S_n n_vn n_sw n_enn 0 SW_SCR
+
+* Snubber (100 ohm / 0.1 uF per SPEC Sec 6) + LC filter (Lf=2 mH provisional, Cf=4.7 uF MKP)
+R_sn n_sw n_sn 100
+C_sn n_sn 0 0.1u
+L_f  n_sw n_out 2m
+C_f  n_out 0 4.7u
+
+* Nominal RL load (35 ohm + 47 mH) with 0V current sense
+V_io   n_out n_l0 0
+R_load n_l0  n_l1 35
+L_load n_l1  0 47m
+
+.control
+tran 10u 100m 0 10u
+meas tran ov_max    MAX v(n_ov)
+meas tran v_cf_max  MAX v(n_out)
+meas tran v_cf_min  MIN v(n_out)
+meas tran v_sw_max  MAX v(n_sw)
+meas tran v_sw_min  MIN v(n_sw)
+meas tran v_out_rms RMS v(n_out) FROM=10u TO=100m
+meas tran i_out_rms RMS i(V_io)  FROM=10u TO=100m
+print ov_max v_cf_max v_cf_min v_sw_max v_sw_min v_out_rms i_out_rms
+quit 0
+.endc
+.end

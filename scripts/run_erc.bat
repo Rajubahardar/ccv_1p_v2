@@ -1,0 +1,1 @@
+"C:\Users\Raju\AppData\Local\Programs\KiCad\10.0\bin\kicad-cli.exe" sch erc --format json --output "D:\OpenClaw\.openclaw\workspace\ccv_1p_v2\hardware\audit\erc.json" "D:\OpenClaw\.openclaw\workspace\ccv_1p_v2\hardware\ccv_1p_v2.kicad_sch"

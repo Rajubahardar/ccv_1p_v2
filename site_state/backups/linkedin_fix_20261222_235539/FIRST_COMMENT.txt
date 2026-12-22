@@ -1,0 +1,7 @@
+ccv_1p_v2 — full kit (link in comments):
+
+Full report: REPORT.md
+Model: models/ccv_model.slx
+Reproduction: scripts/init_params.m → scripts/build_model.m → scripts/run_corners.m
+
+Repo: github.com/<owner>/ccv_1p_v2

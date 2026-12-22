@@ -1,0 +1,37 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55")
+	(paper "A4")
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
+
+	(symbol "Device:R"
+		(property "Reference" "R1")
+		(property "Value" "10k")
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric")
+		(property "uuid" "11111111-2222-3333-4444-555555555555")
+		(at 100 100 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+	)
+	(symbol "Device:C"
+		(property "Reference" "C1")
+		(property "Value" "0.1uF")
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric")
+		(property "uuid" "22222222-3333-4444-5555-666666666666")
+		(at 200 100 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+	)
+	(wire (pt 100 100) (pt 200 100))
+)

@@ -1,0 +1,12 @@
+# Local OpenClaw Commander state & launch kits
+.commander/
+report_kit/*
+!report_kit/main.pdf
+!report_kit/ccv_1p_v2_overleaf.zip
+!report_kit/dossier_manifest.json
+linkedin_kit/
+LAUNCH_KIT.md
+audit_latest.json
+slprj/
+*.slxc
+*.autosave

@@ -1,0 +1,12 @@
+Refdes,Qty,Part,Key_Ratings,Notes
+Q1..Q8,8,IXYS/Littelfuse CLA16E1200PN,"1200 V, 16 A RMS, I_GT <= 30 mA, V_GT <= 1.3 V, TO-220ABFP isolated",Heatsink R_thHA required
+U1..U8,8,MOC3052M,"600 Vpk optotriac, I_TSM = 1 A, I_FT <= 10 mA","Random-phase, anode-to-gate, DIP-6 wide; verify surge margin vs MOV1"
+Rg1..Rg8,8,470 ohm,"Pulse-rated gate resistor","Verify low-angle trigger blind zone (~16-17 V)"
+Dg1..Dg8,8,1N4007,"1000 V, 1 A",Series reverse-blocking diode in gate
+Rgk1..Rgk8,8,1 kohm,G-K bleed resistor,Holds SCR off
+MOV1,1,275-300 VAC varistor,Surge clamp,Confirm clamp V_c vs MOC3052M 600 Vpk rating
+F1,1,10 A HBC ceramic,"250-300 VAC, >= 1500 A sand-filled ceramic",Assign exact MPN before PCB order
+Cf,1,4.7 uF MKP film,">= 630 VDC / 450 VAC",max(|v_sw|) < 504 V (0.8 * 630 V)
+Lf,1,TBD_FILTER_INDUCTOR,"Provisional 2 mH used in SPICE interlock deck",ACTION_REQUIRED: Missing from SPEC.md Section 3 BOM
+J_CTRL,1,2x06 keyed header,12-pin,"P1,P4,P2,P3,N1,N4,N2,N3,ZC_POL,3V3,GND,KEY/EN"
+HS1,1,Extruded Al heatsink,R_thHA per thermal calc,8 isolated TO-220ABFP SCRs

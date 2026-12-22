@@ -1,0 +1,266 @@
+{
+  "project": "ccv_1p_v2",
+  "adopted_pass_count": 76,
+  "needs_work_count": 43,
+  "needs_work": [
+    {
+      "id": "T1.01",
+      "phase": "T1",
+      "title": "Create project directory scaffold",
+      "reason": "Missing directory(ies): ['01_research']"
+    },
+    {
+      "id": "T1.02",
+      "phase": "T1",
+      "title": "Write topic query & keyword plan",
+      "reason": "File check failed: missing=['01_research/search_plan.md']"
+    },
+    {
+      "id": "T1.03",
+      "phase": "T1",
+      "title": "Fetch or collect candidate papers metadata",
+      "reason": "Missing CSV: 01_research/topic_digest.csv"
+    },
+    {
+      "id": "T1.04",
+      "phase": "T1",
+      "title": "Compile references.bib entries",
+      "reason": "Missing references.bib"
+    },
+    {
+      "id": "T1.05",
+      "phase": "T1",
+      "title": "Audit BibTeX uniqueness & 4-digit years",
+      "reason": "Missing references.bib"
+    },
+    {
+      "id": "T1.06",
+      "phase": "T1",
+      "title": "Extract governing physics & equations",
+      "reason": "File check failed: missing=['00_spec/equations.md']"
+    },
+    {
+      "id": "T1.07",
+      "phase": "T1",
+      "title": "Build component stress & derating table",
+      "reason": "Missing CSV: 00_spec/derating.csv"
+    },
+    {
+      "id": "T1.08",
+      "phase": "T1",
+      "title": "Compile IEC 61010/62368 safety & creepage budget",
+      "reason": "File check failed: missing=['00_spec/safety_budget.md']"
+    },
+    {
+      "id": "T1.09",
+      "phase": "T1",
+      "title": "Draft acceptance thresholds JSON (spec_targets.json)",
+      "reason": "Missing JSON: 00_spec/spec_targets.json"
+    },
+    {
+      "id": "T1.12",
+      "phase": "T1",
+      "title": "T1 Sign-off & freeze spec snapshot",
+      "reason": "File check failed: missing=['01_research/references.bib']"
+    },
+    {
+      "id": "T2a.02",
+      "phase": "T2a",
+      "title": "Create plant parameter initializer (init_params.m)",
+      "reason": "File check failed: missing=['scripts/init_params.m']"
+    },
+    {
+      "id": "T2a.03",
+      "phase": "T2a",
+      "title": "Create control/firing logic script",
+      "reason": "File check failed: missing=['scripts/design_controller.m']"
+    },
+    {
+      "id": "T2a.09",
+      "phase": "T2a",
+      "title": "Run MATLAB checkcode static lint (notes=0)",
+      "reason": "File check failed: missing=['.commander/checkcode.log']"
+    },
+    {
+      "id": "T2b.06",
+      "phase": "T2b",
+      "title": "Run MATLAB unit test suite",
+      "reason": "Required pattern not found in .commander/matlab_pipeline.log: failed\\s*=\\s*0"
+    },
+    {
+      "id": "T2c.01",
+      "phase": "T2c",
+      "title": "Verify verified_summary.json exists & parses",
+      "reason": "Missing JSON: results/verified_summary.json"
+    },
+    {
+      "id": "T2c.04",
+      "phase": "T2c",
+      "title": "Generate SPEC target compliance matrix",
+      "reason": "File check failed: missing=['results/spec_compliance.md']"
+    },
+    {
+      "id": "T2c.06",
+      "phase": "T2c",
+      "title": "Verify TRUTH_GATE_REPORT.md exists",
+      "reason": "File check failed: missing=['TRUTH_GATE_REPORT.md']"
+    },
+    {
+      "id": "T6.06",
+      "phase": "T6",
+      "title": "Generate/update report_kit/main.tex",
+      "reason": "File check failed: missing=['report_kit/main.tex']"
+    },
+    {
+      "id": "T6.07",
+      "phase": "T6",
+      "title": "Compile LaTeX pass 1 with Tectonic",
+      "reason": "Missing PDF: report_kit/main.pdf"
+    },
+    {
+      "id": "T6.08",
+      "phase": "T6",
+      "title": "Check LaTeX warnings/undefined citations in main.log",
+      "reason": "Missing file for regex check: report_kit/main.log"
+    },
+    {
+      "id": "T6.09",
+      "phase": "T6",
+      "title": "Verify PDF page count & non-empty rendering",
+      "reason": "Missing PDF: report_kit/main.pdf"
+    },
+    {
+      "id": "T6.10",
+      "phase": "T6",
+      "title": "Package clean Overleaf ZIP",
+      "reason": "Glob 'report_kit/*.zip' matched 0 file(s), need >= 1"
+    },
+    {
+      "id": "T6.11",
+      "phase": "T6",
+      "title": "Audit HV fabrication notes included in report",
+      "reason": "Missing file for regex check: report_kit/main.tex"
+    },
+    {
+      "id": "T6.12",
+      "phase": "T6",
+      "title": "T6 Sign-off (PDF report + Overleaf ZIP ready)",
+      "reason": "Missing PDF: report_kit/main.pdf"
+    },
+    {
+      "id": "T7.02",
+      "phase": "T7",
+      "title": "Draft README.md with verified metrics table",
+      "reason": "File check failed: missing=['README.md']"
+    },
+    {
+      "id": "T7.03",
+      "phase": "T7",
+      "title": "Draft RELEASE_NOTES.md for v1.0.0",
+      "reason": "File check failed: missing=['RELEASE_NOTES.md']"
+    },
+    {
+      "id": "T7.04",
+      "phase": "T7",
+      "title": "Draft LAUNCH_KIT.md (topics, license, metadata)",
+      "reason": "File check failed: missing=['LAUNCH_KIT.md']"
+    },
+    {
+      "id": "T7.06",
+      "phase": "T7",
+      "title": "Check no raw local user paths leaked in README",
+      "reason": "Missing file for regex check: README.md"
+    },
+    {
+      "id": "T7.07",
+      "phase": "T7",
+      "title": "Verify LICENSE file exists",
+      "reason": "File check failed: missing=['LICENSE']"
+    },
+    {
+      "id": "T7.08",
+      "phase": "T7",
+      "title": "Stage CAN_APPROVE marker (NO git push)",
+      "reason": "File check failed: missing=['LAUNCH_KIT.md']"
+    },
+    {
+      "id": "T7.09",
+      "phase": "T7",
+      "title": "T7 Sign-off (GitHub kit audited)",
+      "reason": "File check failed: missing=['README.md']"
+    },
+    {
+      "id": "T8.01",
+      "phase": "T8",
+      "title": "Extract verified metrics block for social posts",
+      "reason": "Missing directory(ies): ['linkedin_kit']"
+    },
+    {
+      "id": "T8.02",
+      "phase": "T8",
+      "title": "Draft Post A (technical engineering breakdown)",
+      "reason": "File check failed: missing=['linkedin_kit/post_a.md']"
+    },
+    {
+      "id": "T8.03",
+      "phase": "T8",
+      "title": "Draft Post B (bug/fix engineering story)",
+      "reason": "File check failed: missing=['linkedin_kit/post_b.md']"
+    },
+    {
+      "id": "T8.04",
+      "phase": "T8",
+      "title": "Build 4:5 carousel PDF",
+      "reason": "Glob 'linkedin_kit/*.pdf' matched 0 file(s), need >= 1"
+    },
+    {
+      "id": "T8.05",
+      "phase": "T8",
+      "title": "Generate alt text for visual attachments",
+      "reason": "File check failed: missing=['linkedin_kit/alt_text.md']"
+    },
+    {
+      "id": "T8.06",
+      "phase": "T8",
+      "title": "Draft first-comment link block",
+      "reason": "File check failed: missing=['linkedin_kit/first_comment.txt']"
+    },
+    {
+      "id": "T8.07",
+      "phase": "T8",
+      "title": "Validate linkedin_kit/content.json schema",
+      "reason": "Missing JSON: linkedin_kit/content.json"
+    },
+    {
+      "id": "T8.08",
+      "phase": "T8",
+      "title": "T8 Sign-off (Social kit ready)",
+      "reason": "File check failed: missing=['linkedin_kit/content.json']"
+    },
+    {
+      "id": "T9.01",
+      "phase": "T9",
+      "title": "Compile HV PCB fabrication safety checklist",
+      "reason": "File check failed: missing=['hardware/audit/T9_SAFETY_CHECKLIST.md']"
+    },
+    {
+      "id": "T9.02",
+      "phase": "T9",
+      "title": "Assemble Mission Control Card summary",
+      "reason": "File check failed: missing=['site_state/MISSION_CARD.md']"
+    },
+    {
+      "id": "T10.02",
+      "phase": "T10",
+      "title": "Execute approved approve_commander.ps1 mode",
+      "reason": "File check failed: missing=['site_state/SHIP_RECEIPT.md']"
+    },
+    {
+      "id": "T10.03",
+      "phase": "T10",
+      "title": "Write final delivery manifest & close site",
+      "reason": "Missing JSON: site_state/FINAL_MANIFEST.json"
+    }
+  ],
+  "card": "🏗️ SITE SUPERVISOR: ccv_1p_v2 (hardware)\n🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜ 62.8% (76/121 micro-tasks)\n⏳ T1: 2/12\n⏳ T2a: 8/11\n⏳ T2b: 8/9\n⏳ T2c: 5/8\n✅ T3: 25/25\n✅ T4: 11/11\n✅ T5: 10/10\n⏳ T6: 5/12\n⏳ T7: 2/9\n⏳ T8: 0/8\n⏳ T9: 0/3\n⏳ T10: 0/3"
+}

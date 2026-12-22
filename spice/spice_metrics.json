@@ -1,0 +1,59 @@
+{
+  "ngspice": "D:\\Apps\\Spice64\\bin\\ngspice_con.exe",
+  "decks": [
+    {
+      "deck": "ccv_blocking_interlock.cir",
+      "exit_code": 0,
+      "wrdata_exit": 0,
+      "plotted": true,
+      "png": "spice/plots/spice_blocking_interlock.png",
+      "svg": "spice/plots/spice_blocking_interlock.svg",
+      "measurements": {
+        "ov_max": 0.0,
+        "v_cf_max": 373.6036,
+        "v_cf_min": -545.549,
+        "v_sw_max": 641.5965,
+        "v_sw_min": -413.913,
+        "v_out_rms": 259.4855,
+        "i_out_rms": 6.859554
+      }
+    },
+    {
+      "deck": "ccv_gate_drive.cir",
+      "exit_code": 0,
+      "wrdata_exit": 0,
+      "plotted": true,
+      "png": "spice/plots/spice_gate_drive.png",
+      "svg": "spice/plots/spice_gate_drive.svg",
+      "measurements": {
+        "i_max_358v": 0.7530401,
+        "i_min_358v": 3.575604e-06,
+        "v_gk_358v": 2.399795,
+        "i_max_20v": 0.03869789,
+        "i_min_20v": 1.987266e-07
+      }
+    },
+    {
+      "deck": "ccv_snubber_dvdt.cir",
+      "exit_code": 0,
+      "wrdata_exit": 0,
+      "plotted": true,
+      "png": "spice/plots/spice_snubber_dvdt.png",
+      "svg": "spice/plots/spice_snubber_dvdt.svg",
+      "measurements": {
+        "v_un_max": 684.7799,
+        "v_sn_max": 396.8026,
+        "i_sn_pk": 2.709885,
+        "t_un_10": 2.083417e-06,
+        "t_un_90": 2.198658e-06,
+        "t_sn_10": 2.263769e-06,
+        "t_sn_90": 5.381433e-06,
+        "dvdt_un_vus": 2483.491,
+        "dvdt_sn_vus": 91.7995,
+        "i_sn_50hz_rms": 0.007947884,
+        "p_rsn_50hz": 0.006316886
+      }
+    }
+  ],
+  "all_passed": true
+}

@@ -1,0 +1,5 @@
+* ngspice smoke test
+V1 1 0 SIN(0 325 50 0 0)
+R1 1 0 1k
+.tran 10u 20m
+.end

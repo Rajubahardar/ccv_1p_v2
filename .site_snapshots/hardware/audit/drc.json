@@ -1,0 +1,952 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T21:33:29",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "ccv_1p_v2.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'TO-220-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 22.0
+                    },
+                    "uuid": "72c291ae-cf54-58af-a9f1-63727067988c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-220-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q2",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 22.0
+                    },
+                    "uuid": "5c47962f-8b1d-500f-9546-4af6cf897651"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-220-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q3",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 22.0
+                    },
+                    "uuid": "216f07b0-d407-58ce-b531-15e857063193"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-220-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q4",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 22.0
+                    },
+                    "uuid": "b94bcb35-e889-515c-8200-e11d42bbd029"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-220-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q5",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 22.0
+                    },
+                    "uuid": "8f1feb93-b5a1-5d97-b426-bacf26509e50"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-220-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q6",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 22.0
+                    },
+                    "uuid": "e1aa044d-33ff-5b21-9667-26950a9fcf01"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-220-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q7",
+                    "pos": {
+                        "x": 182.0,
+                        "y": 22.0
+                    },
+                    "uuid": "085bb4b8-ba20-5cad-92bf-20d32997be4f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-220-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q8",
+                    "pos": {
+                        "x": 208.0,
+                        "y": 22.0
+                    },
+                    "uuid": "f411d907-bce3-53e9-a523-e45569910e6a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-6_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 48.0
+                    },
+                    "uuid": "0bc91bc8-d0a5-56e1-8f86-5270603feec9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-6_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 48.0
+                    },
+                    "uuid": "b6d7174a-c38a-52af-bebf-d58f02abe5b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-6_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 48.0
+                    },
+                    "uuid": "bf2b9387-9543-54a2-b564-1e237dabcf5c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-6_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 48.0
+                    },
+                    "uuid": "c4639a38-cfb3-51c8-a2e4-3d736ca6a356"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-6_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 48.0
+                    },
+                    "uuid": "2e2f86b6-7165-50b1-b3d1-3e9392045522"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-6_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 48.0
+                    },
+                    "uuid": "e2c8ce34-bb03-5392-9800-b3210de67791"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-6_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 182.0,
+                        "y": 48.0
+                    },
+                    "uuid": "59afef06-5b68-5126-a5cf-7e45e6f8d218"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'DIP-6_W7.62mm' does not match copy in library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U8",
+                    "pos": {
+                        "x": 208.0,
+                        "y": 48.0
+                    },
+                    "uuid": "0f5b56a9-2b0b-5612-b9f3-d9a4e8853244"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rg1",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 66.0
+                    },
+                    "uuid": "adb89328-a774-57a4-8f26-29c07862975b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rg2",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 66.0
+                    },
+                    "uuid": "2010a63d-0528-50c4-9f89-0d15be5e9525"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rg3",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 66.0
+                    },
+                    "uuid": "071b2f6e-1c9a-5b63-9778-f27159f0d5e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rg4",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 66.0
+                    },
+                    "uuid": "233d3240-0ff5-58f5-bce2-abf62eae00a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rg5",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 66.0
+                    },
+                    "uuid": "0fad1596-1db1-5cdb-a8e6-452d7e4ade4e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rg6",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 66.0
+                    },
+                    "uuid": "90b8be8e-e327-5fe5-8043-facb7b564b47"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rg7",
+                    "pos": {
+                        "x": 182.0,
+                        "y": 66.0
+                    },
+                    "uuid": "a13529e6-ee38-544b-a2c6-6e47704c6318"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rg8",
+                    "pos": {
+                        "x": 208.0,
+                        "y": 66.0
+                    },
+                    "uuid": "5cc04dac-90da-5c82-a43e-b8c138cf3051"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-41_SOD81_P10.16mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint Dg1",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 80.0
+                    },
+                    "uuid": "b1b59eb1-ea7e-56c4-b03f-e069552d4cde"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-41_SOD81_P10.16mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint Dg2",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 80.0
+                    },
+                    "uuid": "0f4aa682-c88d-5930-9e06-66364eff0b60"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-41_SOD81_P10.16mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint Dg3",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 80.0
+                    },
+                    "uuid": "dfd810d4-40e3-5549-9d35-96e3eeb58ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-41_SOD81_P10.16mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint Dg4",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 80.0
+                    },
+                    "uuid": "8801dccf-c230-5be5-bfdb-25cb0a03ba3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-41_SOD81_P10.16mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint Dg5",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 80.0
+                    },
+                    "uuid": "a4d40bb9-83de-5c2b-8176-2cb184136dbb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-41_SOD81_P10.16mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint Dg6",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 80.0
+                    },
+                    "uuid": "d9b5493e-26f3-578d-b766-e43f26f365c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-41_SOD81_P10.16mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint Dg7",
+                    "pos": {
+                        "x": 182.0,
+                        "y": 80.0
+                    },
+                    "uuid": "8d4dea0e-39d6-5b81-ab0b-b5b1891a469a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-41_SOD81_P10.16mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint Dg8",
+                    "pos": {
+                        "x": 208.0,
+                        "y": 80.0
+                    },
+                    "uuid": "167f52c2-e8c1-5239-9ae2-2ccf5acacffe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rl1",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 94.0
+                    },
+                    "uuid": "84e098a8-fd77-53b0-92f0-fa49507036b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rl2",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 94.0
+                    },
+                    "uuid": "63c84e40-4c76-50c0-9112-1c3a52dff7bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rl3",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 94.0
+                    },
+                    "uuid": "189dfc6f-478c-5894-8e39-0c573ba27f16"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rl4",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 94.0
+                    },
+                    "uuid": "8880508c-d193-5f6e-a721-b101163e6a52"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rl5",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 94.0
+                    },
+                    "uuid": "94bbb68f-bf9f-51d1-b6df-a2df47e991d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rl6",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 94.0
+                    },
+                    "uuid": "ede9ef49-ced8-5d9a-9c25-c1ccd8dd8688"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rl7",
+                    "pos": {
+                        "x": 182.0,
+                        "y": 94.0
+                    },
+                    "uuid": "9790d2c2-5261-5065-81e4-ab082d7feb1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rl8",
+                    "pos": {
+                        "x": 208.0,
+                        "y": 94.0
+                    },
+                    "uuid": "af54bd50-0c8a-5f70-a840-bcb341ed07fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_Power_L25.0mm_W9.0mm_P30.48mm' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rs1",
+                    "pos": {
+                        "x": 32.0,
+                        "y": 114.0
+                    },
+                    "uuid": "6d9f0357-9864-5c64-980b-7967ba6ee627"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Rect_L18.0mm_W6.0mm_P15.00mm_FKS3_FKP3' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Cs1",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 132.0
+                    },
+                    "uuid": "bd1a7456-745b-58cc-bea1-32fc9b0f1804"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_Power_L25.0mm_W9.0mm_P30.48mm' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rs2",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 114.0
+                    },
+                    "uuid": "80aa67c8-9447-52ac-a971-2d9da04cc4e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Rect_L18.0mm_W6.0mm_P15.00mm_FKS3_FKP3' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Cs2",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 132.0
+                    },
+                    "uuid": "9e588dcb-d402-57a0-9271-df196f4b172f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_Power_L25.0mm_W9.0mm_P30.48mm' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rs3",
+                    "pos": {
+                        "x": 112.0,
+                        "y": 114.0
+                    },
+                    "uuid": "0b14cdf4-1250-553c-ba24-a213bf917767"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Rect_L18.0mm_W6.0mm_P15.00mm_FKS3_FKP3' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Cs3",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 132.0
+                    },
+                    "uuid": "847308a7-72d4-5b99-a6ad-c81c83f2eec8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_Power_L25.0mm_W9.0mm_P30.48mm' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rs4",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 114.0
+                    },
+                    "uuid": "b4915b63-f9fd-59db-930a-1a1dc65b8321"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Rect_L18.0mm_W6.0mm_P15.00mm_FKS3_FKP3' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Cs4",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 132.0
+                    },
+                    "uuid": "12125ec7-3a87-5819-8db7-cda2bc9e1754"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Fuseholder_Cylinder-6.3x32mm_Schurter_0031-8201_Horizontal_Open' not found in library 'Fuse'",
+            "items": [
+                {
+                    "description": "Footprint F1",
+                    "pos": {
+                        "x": 168.0,
+                        "y": 132.0
+                    },
+                    "uuid": "396855a0-ef0b-59ee-aa4f-658a191be926"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'RV_Disc_D21.5mm_W5.6mm_P10mm' does not match copy in library 'Varistor'",
+            "items": [
+                {
+                    "description": "Footprint MOV1",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 132.0
+                    },
+                    "uuid": "aa47676e-dc89-58b8-9010-ad85822b879d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'L_Toroid_Vertical_L33.0mm_W17.8mm_P12.70mm_Pulse_KM-5' does not match copy in library 'Inductor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Lf1",
+                    "pos": {
+                        "x": 48.0,
+                        "y": 150.0
+                    },
+                    "uuid": "6ad8d539-f316-5975-8700-6a2243fbaae8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Rect_L32.0mm_W13.0mm_P27.50mm_MKS4' not found in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Cf1",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 150.0
+                    },
+                    "uuid": "88a59c1d-6234-5b44-a1fe-adf4cb912723"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 195.0,
+                        "y": 114.0
+                    },
+                    "uuid": "15ad5e43-4c4a-5001-b68d-d2b14be33c6d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 222.0,
+                        "y": 114.0
+                    },
+                    "uuid": "af6d6733-d2a3-5110-901d-723ea1e4205e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_2x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 258.0,
+                        "y": 62.0
+                    },
+                    "uuid": "cec48a89-f449-536b-a4f8-0c7c114c6ce8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rpd1",
+                    "pos": {
+                        "x": 258.0,
+                        "y": 128.0
+                    },
+                    "uuid": "fc20af22-c1d1-517d-be42-1a30394ba262"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint Rpd2",
+                    "pos": {
+                        "x": 258.0,
+                        "y": 144.0
+                    },
+                    "uuid": "49b82bb3-4234-55ae-ae75-c1dabb87294f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.7mm_M3.5' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 8.0,
+                        "y": 8.0
+                    },
+                    "uuid": "8d6fbbbc-38ba-5e28-a773-c5445241a681"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.7mm_M3.5' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 272.0,
+                        "y": 8.0
+                    },
+                    "uuid": "041caecb-61c6-5cf2-b5d8-0fd06cfc41c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.7mm_M3.5' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 8.0,
+                        "y": 162.0
+                    },
+                    "uuid": "81670855-1de8-556c-86d8-aa40cccb0556"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.7mm_M3.5' not found in library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 272.0,
+                        "y": 162.0
+                    },
+                    "uuid": "cd7859e2-4100-55ed-a7fa-16abd86f2361"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        }
+    ]
+}

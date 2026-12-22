@@ -1,0 +1,36 @@
+* ccv_1p_v2 - Gate Drive Verification (MOC3052M + Rg 470 + 1N4007 + Rgk 1k)
+.options reltol=1e-3 abstol=1e-6 vntol=1e-3
+.model D1N4007 D(IS=7.02e-9 N=1.45 RS=0.034 BV=1000 IBV=5e-6)
+.model DGATE   D(IS=1e-12 N=1.8 RS=1.5 BV=6 IBV=1e-3)
+.model SW_OPTO SW(VT=0.5 VH=0.1 RON=1.0 ROFF=1e8)
+
+* Branch 1: Worst-case peak anode-cathode voltage (1.1 * sqrt(2) * 230 = 357.8 Vpk)
+V_ak1 n_ak1 0 DC 357.8
+V_trig n_trig 0 PULSE(0 1 1m 10u 10u 1m 5m)
+S_opto1 n_ak1 n_op1 n_trig 0 SW_OPTO
+V_s1 n_op1 n_rg1 0
+R_g1 n_rg1 n_dg1 470
+D_g1 n_dg1 n_g1 D1N4007
+R_gk1 n_g1 0 1k
+D_gk1 n_g1 0 DGATE
+
+* Branch 2: Low-angle trigger check at 20 V anode-cathode
+V_ak2 n_ak2 0 DC 20.0
+S_opto2 n_ak2 n_op2 n_trig 0 SW_OPTO
+V_s2 n_op2 n_rg2 0
+R_g2 n_rg2 n_dg2 470
+D_g2 n_dg2 n_g2 D1N4007
+R_gk2 n_g2 0 1k
+D_gk2 n_g2 0 DGATE
+
+.control
+tran 10u 4m
+meas tran i_max_358v MAX i(V_s1)
+meas tran i_min_358v MIN i(V_s1)
+meas tran v_gk_358v  MAX v(n_g1)
+meas tran i_max_20v  MAX i(V_s2)
+meas tran i_min_20v  MIN i(V_s2)
+print i_max_358v i_min_358v v_gk_358v i_max_20v i_min_20v
+quit 0
+.endc
+.end

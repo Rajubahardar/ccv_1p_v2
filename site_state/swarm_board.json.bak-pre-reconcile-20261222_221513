@@ -1,0 +1,4630 @@
+{
+  "schema_version": "site_supervisor_v1",
+  "project": "ccv_1p_v2",
+  "goal": "Adopted existing project ccv_1p_v2",
+  "track": "hardware",
+  "created_at": "2026-12-22 22:09:34",
+  "updated_at": "2026-12-22 22:09:35",
+  "lanes": {
+    "cpu_shell": 4,
+    "llm_io": 1,
+    "mutex_matlab": 1,
+    "mutex_kicad": 1,
+    "mutex_blender": 1,
+    "mutex_git": 1,
+    "human_gate": 1
+  },
+  "phases": {
+    "T1": {
+      "name": "Research, Literature & Engineering Spec",
+      "owner": "Researcher",
+      "wall": "00_spec & 01_research"
+    },
+    "T2a": {
+      "name": "Simulink Model Build & Static Checks",
+      "owner": "SimulinkEngineer",
+      "wall": "models & scripts"
+    },
+    "T2b": {
+      "name": "Simulink Execution, Corners & Unit Tests",
+      "owner": "SimulinkEngineer",
+      "wall": "results & plots"
+    },
+    "T2c": {
+      "name": "Simulink Truth Gate & Report Synthesis",
+      "owner": "SimulinkEngineer",
+      "wall": "REPORT.md & golden CSVs"
+    },
+    "T3": {
+      "name": "Hardware KiCad PCB, Fab, SPICE & Parity",
+      "owner": "HardwarePCB",
+      "wall": "hardware & spice"
+    },
+    "T4": {
+      "name": "Chip / HDL RTL, Sim & Yosys Synthesis",
+      "owner": "ChipHDL",
+      "wall": "chip"
+    },
+    "T5": {
+      "name": "Blender 3D Mechanical Assembly & Renders",
+      "owner": "Blender3D",
+      "wall": "blender"
+    },
+    "T6": {
+      "name": "LaTeX Engineering Report & Visual Audit",
+      "owner": "ReportWriter",
+      "wall": "report_kit"
+    },
+    "T7": {
+      "name": "GitHub Audited Launch Package",
+      "owner": "GitHubPublisher",
+      "wall": "README/RELEASE_NOTES/LAUNCH_KIT"
+    },
+    "T8": {
+      "name": "LinkedIn ToS-Safe Launch Kit",
+      "owner": "SocialMedia",
+      "wall": "linkedin_kit"
+    },
+    "T9": {
+      "name": "Human Safety & Fabrication Approval Gate",
+      "owner": "Human",
+      "wall": "APPROVAL_GATE"
+    },
+    "T10": {
+      "name": "Commander Final Ship & Archive Receipt",
+      "owner": "Commander",
+      "wall": "FINAL_HANDOFF"
+    }
+  },
+  "blueprint_files": {
+    "T1": "site_state/blueprints/T1_blueprint.md",
+    "T2a": "site_state/blueprints/T2a_blueprint.md",
+    "T2b": "site_state/blueprints/T2b_blueprint.md",
+    "T2c": "site_state/blueprints/T2c_blueprint.md",
+    "T3": "site_state/blueprints/T3_blueprint.md",
+    "T4": "site_state/blueprints/T4_blueprint.md",
+    "T5": "site_state/blueprints/T5_blueprint.md",
+    "T6": "site_state/blueprints/T6_blueprint.md",
+    "T7": "site_state/blueprints/T7_blueprint.md",
+    "T8": "site_state/blueprints/T8_blueprint.md",
+    "T9": "site_state/blueprints/T9_blueprint.md",
+    "T10": "site_state/blueprints/T10_blueprint.md"
+  },
+  "total_tasks": 121,
+  "total_waves": 72,
+  "topo_order": [
+    "T1.01",
+    "T1.02",
+    "T1.03",
+    "T1.04",
+    "T1.06",
+    "T1.05",
+    "T1.07",
+    "T1.08",
+    "T1.09",
+    "T1.10",
+    "T1.11",
+    "T1.12",
+    "T2a.01",
+    "T2a.02",
+    "T2a.03",
+    "T2a.04",
+    "T2a.05",
+    "T2a.06",
+    "T2a.10",
+    "T2a.07",
+    "T2a.08",
+    "T2a.09",
+    "T2a.11",
+    "T2b.01",
+    "T2b.02",
+    "T2b.03",
+    "T2b.04",
+    "T2b.05",
+    "T2b.06",
+    "T2b.07",
+    "T2b.08",
+    "T2b.09",
+    "T2c.01",
+    "T2c.02",
+    "T2c.03",
+    "T2c.06",
+    "T2c.04",
+    "T2c.05",
+    "T2c.07",
+    "T2c.08",
+    "T3.01",
+    "T3.24",
+    "T4.01",
+    "T3.04",
+    "T3.20",
+    "T3.21",
+    "T3.22",
+    "T4.02",
+    "T3.05",
+    "T3.06",
+    "T3.08",
+    "T3.09",
+    "T3.23",
+    "T4.03",
+    "T3.10",
+    "T3.02",
+    "T3.03",
+    "T3.07",
+    "T4.04",
+    "T3.11",
+    "T4.05",
+    "T3.12",
+    "T3.13",
+    "T3.14",
+    "T3.16",
+    "T3.17",
+    "T3.18",
+    "T3.19",
+    "T4.06",
+    "T3.15",
+    "T5.01",
+    "T4.07",
+    "T4.08",
+    "T3.25",
+    "T5.02",
+    "T4.09",
+    "T6.01",
+    "T5.03",
+    "T4.10",
+    "T6.03",
+    "T5.04",
+    "T4.11",
+    "T5.05",
+    "T5.06",
+    "T5.07",
+    "T5.08",
+    "T5.09",
+    "T5.10",
+    "T6.02",
+    "T6.04",
+    "T6.05",
+    "T6.06",
+    "T6.07",
+    "T6.08",
+    "T6.09",
+    "T6.10",
+    "T6.11",
+    "T6.12",
+    "T7.01",
+    "T7.02",
+    "T7.07",
+    "T7.03",
+    "T7.04",
+    "T7.05",
+    "T7.06",
+    "T7.08",
+    "T7.09",
+    "T8.01",
+    "T8.02",
+    "T8.03",
+    "T8.04",
+    "T8.06",
+    "T8.05",
+    "T8.07",
+    "T8.08",
+    "T9.01",
+    "T9.02",
+    "T9.03",
+    "T10.01",
+    "T10.02",
+    "T10.03"
+  ],
+  "tasks": [
+    {
+      "id": "T1.01",
+      "phase": "T1",
+      "title": "Create project directory scaffold",
+      "owner": "SiteScaffold",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [],
+      "inputs": [],
+      "outputs": [
+        ".commander",
+        "00_spec",
+        "01_research",
+        "models",
+        "scripts",
+        "tests",
+        "results",
+        "plots",
+        "hardware/audit",
+        "hardware/fab/gerbers",
+        "hardware/_scratch_archive",
+        "spice/plots",
+        "chip/audit",
+        "blender",
+        "report_kit",
+        "linkedin_kit",
+        "site_state"
+      ],
+      "repair_scope": [
+        ".commander",
+        "00_spec",
+        "01_research"
+      ],
+      "validator": {
+        "type": "dir_exists",
+        "paths": [
+          "00_spec",
+          "01_research",
+          "hardware/audit",
+          "spice",
+          "chip",
+          "report_kit"
+        ]
+      },
+      "command": [
+        "python",
+        "-c",
+        "import pathlib; [pathlib.Path(d).mkdir(parents=True, exist_ok=True) for d in ['.commander','00_spec','01_research','models','scripts','tests','results','plots','hardware/audit','hardware/fab/gerbers','hardware/_scratch_archive','spice/plots','chip/audit','blender','report_kit','linkedin_kit','site_state']]"
+      ],
+      "timeout_sec": 30,
+      "max_retries": 2,
+      "instructions": "Ensure all canonical workspace subdirectories exist without touching existing files.",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing directory(ies): ['01_research']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T1.02",
+      "phase": "T1",
+      "title": "Write topic query & keyword plan",
+      "owner": "Researcher",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T1.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "01_research/search_plan.md"
+      ],
+      "repair_scope": [
+        "01_research/search_plan.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "01_research/search_plan.md",
+        "min_bytes": 120
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Write 5 IEEE/arXiv search queries, exclusion keywords, and target standards for: Adopted existing project ccv_1p_v2",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['01_research/search_plan.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T1.03",
+      "phase": "T1",
+      "title": "Fetch or collect candidate papers metadata",
+      "owner": "Researcher",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T1.02"
+      ],
+      "inputs": [],
+      "outputs": [
+        "01_research/topic_digest.csv"
+      ],
+      "repair_scope": [
+        "01_research/topic_digest.csv"
+      ],
+      "validator": {
+        "type": "csv_rows",
+        "path": "01_research/topic_digest.csv",
+        "min_rows": 6
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Populate 01_research/topic_digest.csv with verified paper metadata (title, year, authors, venue, key metric). Zero fabricated DOIs.",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing CSV: 01_research/topic_digest.csv",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T1.04",
+      "phase": "T1",
+      "title": "Compile references.bib entries",
+      "owner": "Researcher",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T1.03"
+      ],
+      "inputs": [],
+      "outputs": [
+        "01_research/references.bib"
+      ],
+      "repair_scope": [
+        "01_research/references.bib"
+      ],
+      "validator": {
+        "type": "bib_quality",
+        "path": "01_research/references.bib",
+        "min_entries": 8
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Create clean BibTeX entries with unique keys and 4-digit publication years matching topic_digest.csv.",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing references.bib",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T1.05",
+      "phase": "T1",
+      "title": "Audit BibTeX uniqueness & 4-digit years",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T1.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "01_research/references.bib"
+      ],
+      "repair_scope": [
+        "01_research/references.bib"
+      ],
+      "validator": {
+        "type": "bib_quality",
+        "path": "01_research/references.bib",
+        "min_entries": 8
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Verify no duplicate citation keys and all entries contain 4-digit years.",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing references.bib",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T1.06",
+      "phase": "T1",
+      "title": "Extract governing physics & equations",
+      "owner": "Researcher",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T1.03"
+      ],
+      "inputs": [],
+      "outputs": [
+        "00_spec/equations.md"
+      ],
+      "repair_scope": [
+        "00_spec/equations.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "00_spec/equations.md",
+        "min_bytes": 300
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Derive steady-state & transient equations, harmonic/ripple bounds, and thermal loss formulas with SI units.",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['00_spec/equations.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T1.07",
+      "phase": "T1",
+      "title": "Build component stress & derating table",
+      "owner": "Researcher",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T1.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "00_spec/derating.csv"
+      ],
+      "repair_scope": [
+        "00_spec/derating.csv"
+      ],
+      "validator": {
+        "type": "csv_rows",
+        "path": "00_spec/derating.csv",
+        "min_rows": 6
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Tabulate voltage/current/thermal ratings, operating peaks, and derating margins (no placeholder TBD values).",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing CSV: 00_spec/derating.csv",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T1.08",
+      "phase": "T1",
+      "title": "Compile IEC 61010/62368 safety & creepage budget",
+      "owner": "Researcher",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T1.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "00_spec/safety_budget.md"
+      ],
+      "repair_scope": [
+        "00_spec/safety_budget.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "00_spec/safety_budget.md",
+        "min_bytes": 200
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "State voltage class, pollution degree, overvoltage category, creepage/clearance targets, and isolation barrier specs.",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['00_spec/safety_budget.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T1.09",
+      "phase": "T1",
+      "title": "Draft acceptance thresholds JSON (spec_targets.json)",
+      "owner": "Researcher",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T1.06",
+        "T1.07"
+      ],
+      "inputs": [],
+      "outputs": [
+        "00_spec/spec_targets.json"
+      ],
+      "repair_scope": [
+        "00_spec/spec_targets.json"
+      ],
+      "validator": {
+        "type": "json_fields",
+        "path": "00_spec/spec_targets.json"
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Write machine-readable numeric pass/fail thresholds (efficiency, THD, ripple, overshoot, settling, creepage).",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing JSON: 00_spec/spec_targets.json",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T1.10",
+      "phase": "T1",
+      "title": "Synthesize canonical 00_spec/SPEC.md",
+      "owner": "Researcher",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T1.05",
+        "T1.07",
+        "T1.08",
+        "T1.09"
+      ],
+      "inputs": [],
+      "outputs": [
+        "00_spec/SPEC.md"
+      ],
+      "repair_scope": [
+        "00_spec/SPEC.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "00_spec/SPEC.md",
+        "min_bytes": 800
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Assemble complete SPEC.md combining goals, equations, derating, safety budget, test matrix, and verification gates.",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 800B)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {
+        "00_spec/SPEC.md": "b02fc00c38c605199a391aede21a274d274695d5d11d9f5b4d5f74b37760664e"
+      }
+    },
+    {
+      "id": "T1.11",
+      "phase": "T1",
+      "title": "Verify SPEC.md has no forbidden TBDs/placeholders",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T1.10"
+      ],
+      "inputs": [],
+      "outputs": [
+        "00_spec/SPEC.md"
+      ],
+      "repair_scope": [
+        "00_spec/SPEC.md"
+      ],
+      "validator": {
+        "type": "regex",
+        "path": "00_spec/SPEC.md",
+        "must_not_match": [
+          "\\bLOREM IPSUM\\b",
+          "\\bINSERT_HERE\\b"
+        ]
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Regex rules passed on 00_spec/SPEC.md",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {
+        "00_spec/SPEC.md": "b02fc00c38c605199a391aede21a274d274695d5d11d9f5b4d5f74b37760664e"
+      }
+    },
+    {
+      "id": "T1.12",
+      "phase": "T1",
+      "title": "T1 Sign-off & freeze spec snapshot",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T1.11"
+      ],
+      "inputs": [],
+      "outputs": [
+        "00_spec/SPEC.md"
+      ],
+      "repair_scope": [
+        "00_spec/SPEC.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "paths": [
+          "00_spec/SPEC.md",
+          "01_research/references.bib"
+        ],
+        "min_bytes": 100
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['01_research/references.bib']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2a.01",
+      "phase": "T2a",
+      "title": "Confirm MATLAB/Simulink scripts directory",
+      "owner": "SiteScaffold",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T1.12"
+      ],
+      "inputs": [],
+      "outputs": [
+        "scripts"
+      ],
+      "repair_scope": [
+        "scripts"
+      ],
+      "validator": {
+        "type": "dir_exists",
+        "paths": [
+          "models",
+          "scripts",
+          "tests",
+          "results",
+          "plots"
+        ]
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 5 directory(ies) exist",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2a.02",
+      "phase": "T2a",
+      "title": "Create plant parameter initializer (init_params.m)",
+      "owner": "SimulinkEngineer",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2a.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "scripts/init_params.m"
+      ],
+      "repair_scope": [
+        "scripts/init_params.m"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "scripts/init_params.m",
+        "min_bytes": 150
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Define all SI electrical/control constants matching 00_spec/SPEC.md; zero magic numbers inside model builder.",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['scripts/init_params.m']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2a.03",
+      "phase": "T2a",
+      "title": "Create control/firing logic script",
+      "owner": "SimulinkEngineer",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2a.02"
+      ],
+      "inputs": [],
+      "outputs": [
+        "scripts/design_controller.m"
+      ],
+      "repair_scope": [
+        "scripts/design_controller.m"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "scripts/design_controller.m",
+        "min_bytes": 150
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['scripts/design_controller.m']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2a.04",
+      "phase": "T2a",
+      "title": "Author real sps_lib model builder script",
+      "owner": "SimulinkEngineer",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2a.02",
+        "T2a.03"
+      ],
+      "inputs": [],
+      "outputs": [
+        "scripts/build_model.m"
+      ],
+      "repair_scope": [
+        "scripts/build*.m"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "scripts/build*.m",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Wire real sps_lib/Simscape Electrical blocks via PortHandles ONLY. Never substitute behavioral MATLAB Function plant bypass.",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'scripts/build*.m' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2a.05",
+      "phase": "T2a",
+      "title": "Static check: zero behavioral plant bypass",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2a.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "scripts"
+      ],
+      "repair_scope": [
+        "scripts"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "scripts/build*.m",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Scan scripts/build*.m to ensure real sps_lib blocks are wired and no behavioral bypass flags exist.",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'scripts/build*.m' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2a.06",
+      "phase": "T2a",
+      "title": "Write corner sweep script (run_corners.m)",
+      "owner": "SimulinkEngineer",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2a.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "scripts/run_corners.m"
+      ],
+      "repair_scope": [
+        "scripts/*corner*.m"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "scripts/*corner*.m",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'scripts/*corner*.m' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {
+        "scripts/run_corners.m": "b6ad7079a1be58b6eb7731aa7c2c49b53ee1a7c0d62aee8b060647f8c0904121"
+      }
+    },
+    {
+      "id": "T2a.07",
+      "phase": "T2a",
+      "title": "Write sweep verification script (verify_sweep.m)",
+      "owner": "SimulinkEngineer",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2a.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "scripts/verify_sweep.m"
+      ],
+      "repair_scope": [
+        "scripts/verify*.m"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "scripts/verify*.m",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'scripts/verify*.m' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {
+        "scripts/verify_sweep.m": "ead19ca8b43074dc2a9e3b4f1bcf3489e88a5053e50d1029c210a4301648e5ac"
+      }
+    },
+    {
+      "id": "T2a.08",
+      "phase": "T2a",
+      "title": "Write MATLAB unit test suite (tests/test_*.m)",
+      "owner": "SimulinkEngineer",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2a.04",
+        "T2a.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "tests"
+      ],
+      "repair_scope": [
+        "tests"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "tests/test*.m",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'tests/test*.m' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2a.09",
+      "phase": "T2a",
+      "title": "Run MATLAB checkcode static lint (notes=0)",
+      "owner": "SimulinkEngineer",
+      "lane": "mutex_matlab",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2a.05",
+        "T2a.07",
+        "T2a.08"
+      ],
+      "inputs": [],
+      "outputs": [
+        ".commander/checkcode.log"
+      ],
+      "repair_scope": [
+        "scripts",
+        "tests"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": ".commander/checkcode.log",
+        "min_bytes": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Run checkcode on scripts/*.m and tests/*.m; fix only flagged lines until checkcode notes=0.",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['.commander/checkcode.log']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2a.10",
+      "phase": "T2a",
+      "title": "Verify solver type, sample time & stiffness settings",
+      "owner": "SimulinkEngineer",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2a.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "scripts"
+      ],
+      "repair_scope": [
+        "scripts/build*.m"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "scripts/build*.m",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'scripts/build*.m' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2a.11",
+      "phase": "T2a",
+      "title": "T2a Sign-off (model scripts ready)",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2a.09",
+        "T2a.10"
+      ],
+      "inputs": [],
+      "outputs": [
+        "scripts"
+      ],
+      "repair_scope": [
+        "scripts"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "scripts/*.m",
+        "min_count": 3
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'scripts/*.m' matched 4 file(s) (>= 3)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2b.01",
+      "phase": "T2b",
+      "title": "Build & save Simulink .slx model",
+      "owner": "SimulinkEngineer",
+      "lane": "mutex_matlab",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2a.11"
+      ],
+      "inputs": [],
+      "outputs": [
+        "models"
+      ],
+      "repair_scope": [
+        "models",
+        "scripts/build*.m"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "**/*.slx",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 420,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob '**/*.slx' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2b.02",
+      "phase": "T2b",
+      "title": "Verify model compiles with zero algebraic-loop errors",
+      "owner": "SimulinkEngineer",
+      "lane": "mutex_matlab",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2b.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        ".commander/matlab_pipeline.log"
+      ],
+      "repair_scope": [
+        "models",
+        "scripts"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": ".commander/matlab_pipeline.log",
+        "min_bytes": 10
+      },
+      "command": null,
+      "timeout_sec": 360,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 10B)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {
+        ".commander/matlab_pipeline.log": "7b3624a28d69ae9c12e83ef2c8c62b7281fc1f4b6ad12b9f807c2ea51b17960f"
+      }
+    },
+    {
+      "id": "T2b.03",
+      "phase": "T2b",
+      "title": "Run nominal operating point simulation",
+      "owner": "SimulinkEngineer",
+      "lane": "mutex_matlab",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2b.02"
+      ],
+      "inputs": [],
+      "outputs": [
+        "results/nominal_metrics.csv"
+      ],
+      "repair_scope": [
+        "results/nominal_metrics.csv"
+      ],
+      "validator": {
+        "type": "csv_rows",
+        "path": "results/nominal_metrics.csv",
+        "min_rows": 2
+      },
+      "command": null,
+      "timeout_sec": 360,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "CSV OK (11 data rows, 5 cols)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {
+        "results/nominal_metrics.csv": "25fa432847b632698463f7405a68d5b5afd5b3c46492d0f3408a9dcc3c99f938"
+      }
+    },
+    {
+      "id": "T2b.04",
+      "phase": "T2b",
+      "title": "Run multi-corner sweep (>= 6 corners)",
+      "owner": "SimulinkEngineer",
+      "lane": "mutex_matlab",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2b.03"
+      ],
+      "inputs": [],
+      "outputs": [
+        "results/corner_sweep.csv"
+      ],
+      "repair_scope": [
+        "results/corner_sweep.csv"
+      ],
+      "validator": {
+        "type": "csv_rows",
+        "path": "results/corner_sweep.csv",
+        "min_rows": 6
+      },
+      "command": null,
+      "timeout_sec": 480,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "CSV OK (6 data rows, 19 cols)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {
+        "results/corner_sweep.csv": "e3826b2005e0bd417d70c266133d8b684f1e7a5cae485e5c8927b6df4115dad8"
+      }
+    },
+    {
+      "id": "T2b.05",
+      "phase": "T2b",
+      "title": "Generate high-DPI Simulink waveform plots",
+      "owner": "SimulinkEngineer",
+      "lane": "mutex_matlab",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2b.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "plots"
+      ],
+      "repair_scope": [
+        "plots"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "plots/*.png",
+        "min_count": 2
+      },
+      "command": null,
+      "timeout_sec": 300,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'plots/*.png' matched 7 file(s) (>= 2)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2b.06",
+      "phase": "T2b",
+      "title": "Run MATLAB unit test suite",
+      "owner": "SimulinkEngineer",
+      "lane": "mutex_matlab",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2b.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        ".commander/matlab_pipeline.log"
+      ],
+      "repair_scope": [
+        "tests",
+        "scripts"
+      ],
+      "validator": {
+        "type": "regex",
+        "path": ".commander/matlab_pipeline.log",
+        "must_match": [
+          "failed\\s*=\\s*0"
+        ]
+      },
+      "command": null,
+      "timeout_sec": 360,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Required pattern not found in .commander/matlab_pipeline.log: failed\\s*=\\s*0",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2b.07",
+      "phase": "T2b",
+      "title": "Check numerical bounds (no NaN/Inf/efficiency>100%)",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2b.03",
+        "T2b.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "results/corner_sweep.csv"
+      ],
+      "repair_scope": [
+        "results/corner_sweep.csv"
+      ],
+      "validator": {
+        "type": "regex",
+        "path": "results/corner_sweep.csv",
+        "must_not_match": [
+          "\\bNaN\\b",
+          "\\bInf\\b"
+        ]
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Regex rules passed on results/corner_sweep.csv",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {
+        "results/corner_sweep.csv": "e3826b2005e0bd417d70c266133d8b684f1e7a5cae485e5c8927b6df4115dad8"
+      }
+    },
+    {
+      "id": "T2b.08",
+      "phase": "T2b",
+      "title": "Confirm plot files non-empty & fresh",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2b.05"
+      ],
+      "inputs": [],
+      "outputs": [
+        "plots"
+      ],
+      "repair_scope": [
+        "plots"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "plots/*.png",
+        "min_count": 2
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'plots/*.png' matched 7 file(s) (>= 2)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2b.09",
+      "phase": "T2b",
+      "title": "T2b Sign-off (Simulink execution verified)",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2b.06",
+        "T2b.07",
+        "T2b.08"
+      ],
+      "inputs": [],
+      "outputs": [
+        "results/corner_sweep.csv"
+      ],
+      "repair_scope": [
+        "results"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "paths": [
+          "results/nominal_metrics.csv",
+          "results/corner_sweep.csv"
+        ],
+        "min_bytes": 40
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 2 file(s) exist (>= 40B)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {
+        "results/corner_sweep.csv": "e3826b2005e0bd417d70c266133d8b684f1e7a5cae485e5c8927b6df4115dad8"
+      }
+    },
+    {
+      "id": "T2c.01",
+      "phase": "T2c",
+      "title": "Verify verified_summary.json exists & parses",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2b.09"
+      ],
+      "inputs": [],
+      "outputs": [
+        "results/verified_summary.json"
+      ],
+      "repair_scope": [
+        "results/verified_summary.json"
+      ],
+      "validator": {
+        "type": "json_fields",
+        "path": "results/verified_summary.json"
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing JSON: results/verified_summary.json",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {}
+    },
+    {
+      "id": "T2c.02",
+      "phase": "T2c",
+      "title": "Cross-check nominal_metrics vs corner_sweep headers",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2b.09"
+      ],
+      "inputs": [],
+      "outputs": [
+        "results/nominal_metrics.csv"
+      ],
+      "repair_scope": [
+        "results/nominal_metrics.csv"
+      ],
+      "validator": {
+        "type": "csv_rows",
+        "path": "results/nominal_metrics.csv",
+        "min_rows": 2
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "CSV OK (11 data rows, 5 cols)",
+      "updated_at": "2026-12-22 22:09:34",
+      "sha256": {
+        "results/nominal_metrics.csv": "25fa432847b632698463f7405a68d5b5afd5b3c46492d0f3408a9dcc3c99f938"
+      }
+    },
+    {
+      "id": "T2c.03",
+      "phase": "T2c",
+      "title": "Verify plots count & non-corrupt PNG headers",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2b.09"
+      ],
+      "inputs": [],
+      "outputs": [
+        "plots"
+      ],
+      "repair_scope": [
+        "plots"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "plots/*.png",
+        "min_count": 2
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'plots/*.png' matched 7 file(s) (>= 2)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T2c.04",
+      "phase": "T2c",
+      "title": "Generate SPEC target compliance matrix",
+      "owner": "SimulinkEngineer",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2c.01",
+        "T2c.02"
+      ],
+      "inputs": [],
+      "outputs": [
+        "results/spec_compliance.md"
+      ],
+      "repair_scope": [
+        "results/spec_compliance.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "results/spec_compliance.md",
+        "min_bytes": 120
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['results/spec_compliance.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T2c.05",
+      "phase": "T2c",
+      "title": "Write standalone REPORT.md from verified CSV/JSON",
+      "owner": "SimulinkEngineer",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T2c.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "REPORT.md"
+      ],
+      "repair_scope": [
+        "REPORT.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "REPORT.md",
+        "min_bytes": 400
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Write REPORT.md quoting ONLY numbers verbatim from results/nominal_metrics.csv, results/corner_sweep.csv, and verified_summary.json.",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 400B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "REPORT.md": "d8b599465bf300291cd549c5697d8b7e62755f4a4a250a3d173bd267dc52f19f"
+      }
+    },
+    {
+      "id": "T2c.06",
+      "phase": "T2c",
+      "title": "Verify TRUTH_GATE_REPORT.md exists",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2c.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "TRUTH_GATE_REPORT.md"
+      ],
+      "repair_scope": [
+        "TRUTH_GATE_REPORT.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "TRUTH_GATE_REPORT.md",
+        "min_bytes": 100
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['TRUTH_GATE_REPORT.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T2c.07",
+      "phase": "T2c",
+      "title": "Snapshot golden Simulink CSV SHA-256 baseline",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2c.05",
+        "T2c.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "results/nominal_metrics.csv",
+        "results/corner_sweep.csv"
+      ],
+      "repair_scope": [
+        "results"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "paths": [
+          "results/nominal_metrics.csv",
+          "results/corner_sweep.csv"
+        ],
+        "min_bytes": 40
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 2 file(s) exist (>= 40B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "results/nominal_metrics.csv": "25fa432847b632698463f7405a68d5b5afd5b3c46492d0f3408a9dcc3c99f938",
+        "results/corner_sweep.csv": "e3826b2005e0bd417d70c266133d8b684f1e7a5cae485e5c8927b6df4115dad8"
+      }
+    },
+    {
+      "id": "T2c.08",
+      "phase": "T2c",
+      "title": "T2c Sign-off (Simulink truth gate locked)",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2c.07"
+      ],
+      "inputs": [],
+      "outputs": [
+        "REPORT.md"
+      ],
+      "repair_scope": [
+        "REPORT.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "REPORT.md",
+        "min_bytes": 200
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 200B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "REPORT.md": "d8b599465bf300291cd549c5697d8b7e62755f4a4a250a3d173bd267dc52f19f"
+      }
+    },
+    {
+      "id": "T3.01",
+      "phase": "T3",
+      "title": "Hygiene sweep: archive stray .lck & test_*.cir",
+      "owner": "HygieneGuard",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2c.08"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/_scratch_archive"
+      ],
+      "repair_scope": [
+        "hardware/_scratch_archive"
+      ],
+      "validator": {
+        "type": "no_scratch",
+        "patterns": [
+          "test_*.cir",
+          "~*.lck"
+        ]
+      },
+      "command": [
+        "python",
+        "-c",
+        "import pathlib, shutil, time; r=pathlib.Path('.').resolve(); arch=r/'hardware'/'_scratch_archive'; arch.mkdir(parents=True, exist_ok=True); [shutil.move(str(p), str(arch/(p.stem+'_'+str(int(time.time()))+p.suffix))) for pat in ('test_*.cir','~*.lck') for p in r.rglob(pat) if p.is_file() and '_scratch_archive' not in p.parts and '_archive_stale' not in p.parts]"
+      ],
+      "timeout_sec": 30,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Hygiene clean (no stray scratch/lock files)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T3.02",
+      "phase": "T3",
+      "title": "Audit schematic symbol library references",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/erc.json"
+      ],
+      "repair_scope": [
+        "hardware"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "hardware/audit/erc.json",
+        "min_bytes": 50,
+        "repair_hint": "run_kicad_erc"
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 50B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/audit/erc.json": "00c90dcaafc33a1834faf3ef5da9b4748565a34b15f2756fdda429da84381256"
+      }
+    },
+    {
+      "id": "T3.03",
+      "phase": "T3",
+      "title": "Audit footprint library strings (F1/Cf1/H1-H4 class)",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/erc.json"
+      ],
+      "repair_scope": [
+        "hardware"
+      ],
+      "validator": {
+        "type": "kicad_erc",
+        "path": "hardware/audit/erc.json",
+        "max_errors": 0,
+        "strict_footprint_links": false
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Flag mismatched library footprint strings (e.g. Fuseholder 5x20 vs 6.3x32, MKS4 L32 vs L31.5/33, MountingHole_3.7mm_M3.5) for T9 physical check.",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "ERC PASS (errors=0, warnings=59, fp_link_warn=2)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/audit/erc.json": "00c90dcaafc33a1834faf3ef5da9b4748565a34b15f2756fdda429da84381256"
+      }
+    },
+    {
+      "id": "T3.04",
+      "phase": "T3",
+      "title": "Generate KiCad schematic, routed PCB & BOM",
+      "owner": "HardwarePCB",
+      "lane": "mutex_kicad",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/ccv_1p_v2.kicad_sch",
+        "hardware/ccv_1p_v2.kicad_pcb",
+        "hardware/bom.csv"
+      ],
+      "repair_scope": [
+        "hardware"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "paths": [
+          "hardware/ccv_1p_v2.kicad_sch",
+          "hardware/ccv_1p_v2.kicad_pcb",
+          "hardware/bom.csv"
+        ],
+        "min_bytes": 200
+      },
+      "command": null,
+      "timeout_sec": 300,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 3 file(s) exist (>= 200B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/ccv_1p_v2.kicad_sch": "3e5f9b1733fe4f09f3748776673f31a76a54bf70c7d2cd8c76321ce0aaf077fd",
+        "hardware/ccv_1p_v2.kicad_pcb": "a3ea40a56bdc52b5c0fd8088c7a953155f6f1807039f7b8e277afec0e82e9d1c",
+        "hardware/bom.csv": "ea2d5505874738b1b30954e8f5b4ce0607b568a1ad76a07bd7ccf29ea8f23632"
+      }
+    },
+    {
+      "id": "T3.05",
+      "phase": "T3",
+      "title": "Verify router self-test (routed=N/N, failed=0, dup_vias=0)",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/ccv_1p_v2.kicad_pcb"
+      ],
+      "repair_scope": [
+        "hardware"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "hardware/ccv_1p_v2.kicad_pcb",
+        "min_bytes": 500
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 500B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/ccv_1p_v2.kicad_pcb": "a3ea40a56bdc52b5c0fd8088c7a953155f6f1807039f7b8e277afec0e82e9d1c"
+      }
+    },
+    {
+      "id": "T3.06",
+      "phase": "T3",
+      "title": "Run kicad-cli schematic ERC JSON export",
+      "owner": "HardwarePCB",
+      "lane": "mutex_kicad",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/erc.json"
+      ],
+      "repair_scope": [
+        "hardware/audit/erc.json"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "hardware/audit/erc.json",
+        "min_bytes": 50,
+        "repair_hint": "run_kicad_erc"
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 50B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/audit/erc.json": "00c90dcaafc33a1834faf3ef5da9b4748565a34b15f2756fdda429da84381256"
+      }
+    },
+    {
+      "id": "T3.07",
+      "phase": "T3",
+      "title": "Enforce ERC severity gate (errors == 0)",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/erc.json"
+      ],
+      "repair_scope": [
+        "hardware"
+      ],
+      "validator": {
+        "type": "kicad_erc",
+        "path": "hardware/audit/erc.json",
+        "max_errors": 0
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "ERC PASS (errors=0, warnings=59, fp_link_warn=2)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/audit/erc.json": "00c90dcaafc33a1834faf3ef5da9b4748565a34b15f2756fdda429da84381256"
+      }
+    },
+    {
+      "id": "T3.08",
+      "phase": "T3",
+      "title": "Export KiCad netlist",
+      "owner": "HardwarePCB",
+      "lane": "mutex_kicad",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/ccv_1p_v2.net"
+      ],
+      "repair_scope": [
+        "hardware/audit/ccv_1p_v2.net"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "hardware/audit/ccv_1p_v2.net",
+        "min_bytes": 200
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 200B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/audit/ccv_1p_v2.net": "533bd092025ad663892ac162fac6bef38638e369a3799c2682be8bafcf9a4022"
+      }
+    },
+    {
+      "id": "T3.09",
+      "phase": "T3",
+      "title": "Export schematic PDF",
+      "owner": "HardwarePCB",
+      "lane": "mutex_kicad",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/ccv_1p_v2_schematic.pdf"
+      ],
+      "repair_scope": [
+        "hardware/audit/ccv_1p_v2_schematic.pdf"
+      ],
+      "validator": {
+        "type": "pdf_basic",
+        "path": "hardware/audit/ccv_1p_v2_schematic.pdf",
+        "min_pages": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "PDF PASS (1 pages, 185296 bytes)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/audit/ccv_1p_v2_schematic.pdf": "0b9b76ed1720c4088264074c0dcd22d2f637ea4f4232fc6812faac8696a86ca8"
+      }
+    },
+    {
+      "id": "T3.10",
+      "phase": "T3",
+      "title": "Run kicad-cli PCB DRC JSON export",
+      "owner": "HardwarePCB",
+      "lane": "mutex_kicad",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.05"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/drc.json"
+      ],
+      "repair_scope": [
+        "hardware/audit/drc.json"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "hardware/audit/drc.json",
+        "min_bytes": 50,
+        "repair_hint": "run_kicad_drc"
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 50B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/audit/drc.json": "3f11b191314630c6f239261f1294f684dc5bdae0c62ca57a8ea03a7814ae69ad"
+      }
+    },
+    {
+      "id": "T3.11",
+      "phase": "T3",
+      "title": "Enforce DRC gate (errors=0, unconn=0, parity=0)",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.10"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/drc.json"
+      ],
+      "repair_scope": [
+        "hardware"
+      ],
+      "validator": {
+        "type": "kicad_drc",
+        "path": "hardware/audit/drc.json",
+        "max_errors": 0
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "DRC PASS (errors=0, warnings=61, unconn=0, parity=0)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/audit/drc.json": "3f11b191314630c6f239261f1294f684dc5bdae0c62ca57a8ea03a7814ae69ad"
+      }
+    },
+    {
+      "id": "T3.12",
+      "phase": "T3",
+      "title": "Generate HV trace-width & creepage safety note",
+      "owner": "HardwarePCB",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.11"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/T3_HARDWARE_AUDIT.md"
+      ],
+      "repair_scope": [
+        "hardware/audit/T3_HARDWARE_AUDIT.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "hardware/audit/T3_HARDWARE_AUDIT.md",
+        "min_bytes": 100
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 100B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/audit/T3_HARDWARE_AUDIT.md": "f95be27383ce4a470120b4205812059d6d5453e001438b2d83586f98f09b9eb0"
+      }
+    },
+    {
+      "id": "T3.13",
+      "phase": "T3",
+      "title": "Export Gerber layers",
+      "owner": "HardwarePCB",
+      "lane": "mutex_kicad",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.11"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/fab/gerbers"
+      ],
+      "repair_scope": [
+        "hardware/fab/gerbers"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "hardware/fab/gerbers/*",
+        "min_count": 8
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'hardware/fab/gerbers/*' matched 22 file(s) (>= 8)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T3.14",
+      "phase": "T3",
+      "title": "Export Excellon drill file",
+      "owner": "HardwarePCB",
+      "lane": "mutex_kicad",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.11"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/fab/gerbers"
+      ],
+      "repair_scope": [
+        "hardware/fab/gerbers"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "hardware/fab/gerbers/*.drl",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'hardware/fab/gerbers/*.drl' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T3.15",
+      "phase": "T3",
+      "title": "Zip Gerbers & verify package integrity",
+      "owner": "HardwarePCB",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.13",
+        "T3.14"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/fab/ccv_1p_v2_gerbers.zip"
+      ],
+      "repair_scope": [
+        "hardware/fab/ccv_1p_v2_gerbers.zip"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "hardware/fab/ccv_1p_v2_gerbers.zip",
+        "min_bytes": 1024
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 1024B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/fab/ccv_1p_v2_gerbers.zip": "97e3db116dc764bcd2fb4920f01acb9a6171aabe4a0b1ee0104b6bfd49af27a7"
+      }
+    },
+    {
+      "id": "T3.16",
+      "phase": "T3",
+      "title": "Export 3D STEP model",
+      "owner": "HardwarePCB",
+      "lane": "mutex_kicad",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.11"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/fab/ccv_1p_v2.step"
+      ],
+      "repair_scope": [
+        "hardware/fab/ccv_1p_v2.step"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "hardware/fab/ccv_1p_v2.step",
+        "min_bytes": 1024
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 1024B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/fab/ccv_1p_v2.step": "2a3e137d91e3c946367df455a9589cb3abc51fe0f05cbc84b3557f2e9d9adb26"
+      }
+    },
+    {
+      "id": "T3.17",
+      "phase": "T3",
+      "title": "Export CPL pick-and-place CSV",
+      "owner": "HardwarePCB",
+      "lane": "mutex_kicad",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.11"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/cpl.csv"
+      ],
+      "repair_scope": [
+        "hardware/cpl.csv"
+      ],
+      "validator": {
+        "type": "csv_rows",
+        "path": "hardware/cpl.csv",
+        "min_rows": 5
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "CSV OK (61 data rows, 7 cols)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/cpl.csv": "addc8a904cdac984bf1e69ad1d0ce29f6e5a268cc234a759ba0089c1b8c65bb4"
+      }
+    },
+    {
+      "id": "T3.18",
+      "phase": "T3",
+      "title": "Export PCB layers PDF",
+      "owner": "HardwarePCB",
+      "lane": "mutex_kicad",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.11"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/ccv_1p_v2_pcb_layers.pdf"
+      ],
+      "repair_scope": [
+        "hardware/audit/ccv_1p_v2_pcb_layers.pdf"
+      ],
+      "validator": {
+        "type": "pdf_basic",
+        "path": "hardware/audit/ccv_1p_v2_pcb_layers.pdf",
+        "min_pages": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "PDF PASS (1 pages, 93710 bytes)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/audit/ccv_1p_v2_pcb_layers.pdf": "2c1276787b2a7c714b8cc90094790ad2665bcdfa34af4ce1adb70816a5beffc6"
+      }
+    },
+    {
+      "id": "T3.19",
+      "phase": "T3",
+      "title": "Render PCB 3D top & bottom PNGs",
+      "owner": "HardwarePCB",
+      "lane": "mutex_kicad",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.11"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/pcb_3d_top.png",
+        "hardware/audit/pcb_3d_bottom.png"
+      ],
+      "repair_scope": [
+        "hardware/audit/pcb_3d_top.png",
+        "hardware/audit/pcb_3d_bottom.png"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "paths": [
+          "hardware/audit/pcb_3d_top.png",
+          "hardware/audit/pcb_3d_bottom.png"
+        ],
+        "min_bytes": 2048
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 2 file(s) exist (>= 2048B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/audit/pcb_3d_top.png": "6ad4bdd2dfdc5956bc217aa7379cb569a0a7fd1a92d9d18a006212ffc2074e5a",
+        "hardware/audit/pcb_3d_bottom.png": "ada0cfb1bd1e1636b9cf6288a952f9806bffd83c1786b256c9dcfbb92c6619ea"
+      }
+    },
+    {
+      "id": "T3.20",
+      "phase": "T3",
+      "title": "SPICE deck #1 (blocking/interlock) run + plot [PARALLEL]",
+      "owner": "SpiceWorker1",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "spice/ccv_blocking_interlock.cir"
+      ],
+      "repair_scope": [
+        "spice/ccv_blocking_interlock.cir",
+        "spice/plots"
+      ],
+      "validator": {
+        "type": "spice_deck",
+        "deck": "spice/ccv_blocking_interlock.cir"
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "SPICE deck OK: spice/ccv_blocking_interlock.cir",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "spice/ccv_blocking_interlock.cir": "b1d5a6ba27489aee5ffdbacfdf06813e3af11c0270cb4f9dee65c4760f7531a7"
+      }
+    },
+    {
+      "id": "T3.21",
+      "phase": "T3",
+      "title": "SPICE deck #2 (gate drive) run + plot [PARALLEL]",
+      "owner": "SpiceWorker2",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "spice/ccv_gate_drive.cir"
+      ],
+      "repair_scope": [
+        "spice/ccv_gate_drive.cir",
+        "spice/plots"
+      ],
+      "validator": {
+        "type": "spice_deck",
+        "deck": "spice/ccv_gate_drive.cir"
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "SPICE deck OK: spice/ccv_gate_drive.cir",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "spice/ccv_gate_drive.cir": "0be8db0390a6163e2372ffe0920d4e0fdc765c7f483de1aee7d50dba997c30a4"
+      }
+    },
+    {
+      "id": "T3.22",
+      "phase": "T3",
+      "title": "SPICE deck #3 (snubber dv/dt) run + plot [PARALLEL]",
+      "owner": "SpiceWorker3",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "spice/ccv_snubber_dvdt.cir"
+      ],
+      "repair_scope": [
+        "spice/ccv_snubber_dvdt.cir",
+        "spice/plots"
+      ],
+      "validator": {
+        "type": "spice_deck",
+        "deck": "spice/ccv_snubber_dvdt.cir"
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "SPICE deck OK: spice/ccv_snubber_dvdt.cir",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "spice/ccv_snubber_dvdt.cir": "d2172badda45f1802b60d8e6891886ea46be7f02312085373f1a647310c58cbe"
+      }
+    },
+    {
+      "id": "T3.23",
+      "phase": "T3",
+      "title": "Compile SPICE_AUDIT.md across all 3 decks",
+      "owner": "SpiceSupervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.20",
+        "T3.21",
+        "T3.22"
+      ],
+      "inputs": [],
+      "outputs": [
+        "spice/SPICE_AUDIT.md"
+      ],
+      "repair_scope": [
+        "spice/SPICE_AUDIT.md"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "spice/plots/*.png",
+        "min_count": 3
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'spice/plots/*.png' matched 3 file(s) (>= 3)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "spice/SPICE_AUDIT.md": "722d257d233b7199f9d2257c9b888dbabe2e17a170644b75393aea28fcc50bc1"
+      }
+    },
+    {
+      "id": "T3.24",
+      "phase": "T3",
+      "title": "Sync CSV parity (results -> report_kit, SHA-256)",
+      "owner": "ParityGuard",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2c.08"
+      ],
+      "inputs": [],
+      "outputs": [
+        "report_kit/corner_sweep.csv",
+        "report_kit/nominal_metrics.csv"
+      ],
+      "repair_scope": [
+        "report_kit/corner_sweep.csv",
+        "report_kit/nominal_metrics.csv"
+      ],
+      "validator": {
+        "type": "csv_parity",
+        "pairs": [
+          [
+            "results/corner_sweep.csv",
+            "report_kit/corner_sweep.csv"
+          ],
+          [
+            "results/nominal_metrics.csv",
+            "report_kit/nominal_metrics.csv"
+          ]
+        ]
+      },
+      "command": [
+        "python",
+        "D:\\OpenClaw\\eda_guard_kit\\scripts\\fix_csv_parity.py",
+        "."
+      ],
+      "timeout_sec": 60,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "CSV parity OK (2 pair(s))",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "report_kit/corner_sweep.csv": "e3826b2005e0bd417d70c266133d8b684f1e7a5cae485e5c8927b6df4115dad8",
+        "report_kit/nominal_metrics.csv": "25fa432847b632698463f7405a68d5b5afd5b3c46492d0f3408a9dcc3c99f938"
+      }
+    },
+    {
+      "id": "T3.25",
+      "phase": "T3",
+      "title": "T3 Permanent Gate Sign-off (t3_gate.json)",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.02",
+        "T3.03",
+        "T3.07",
+        "T3.08",
+        "T3.09",
+        "T3.12",
+        "T3.15",
+        "T3.16",
+        "T3.17",
+        "T3.18",
+        "T3.19",
+        "T3.23",
+        "T3.24"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/t3_gate.json"
+      ],
+      "repair_scope": [
+        "hardware/audit/t3_gate.json"
+      ],
+      "validator": {
+        "type": "json_fields",
+        "path": "hardware/audit/t3_gate.json",
+        "equals": {
+          "t3_gate_pass": true
+        }
+      },
+      "command": [
+        "python",
+        "D:\\OpenClaw\\eda_guard_kit\\scripts\\t3_permanent_gate.py",
+        ".",
+        "--min-spice",
+        "3",
+        "--out-json",
+        "hardware/audit/t3_gate.json"
+      ],
+      "timeout_sec": 90,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "JSON contract passed: hardware/audit/t3_gate.json",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/audit/t3_gate.json": "341493aedd5284f7f88cf978a53020d4cba3eaf1f6ed4b4863496fd27471de02"
+      }
+    },
+    {
+      "id": "T4.01",
+      "phase": "T4",
+      "title": "Create chip/ scaffold & pinout interface spec",
+      "owner": "SiteScaffold",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T2c.08"
+      ],
+      "inputs": [],
+      "outputs": [
+        "chip/audit"
+      ],
+      "repair_scope": [
+        "chip"
+      ],
+      "validator": {
+        "type": "dir_exists",
+        "paths": [
+          "chip",
+          "chip/audit"
+        ]
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 2 directory(ies) exist",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T4.02",
+      "phase": "T4",
+      "title": "Author Verilog RTL modules",
+      "owner": "ChipHDL",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T4.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "chip"
+      ],
+      "repair_scope": [
+        "chip"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "chip/**/*.v",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'chip/**/*.v' matched 4 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T4.03",
+      "phase": "T4",
+      "title": "Author self-checking Verilog testbench",
+      "owner": "ChipHDL",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T4.02"
+      ],
+      "inputs": [],
+      "outputs": [
+        "chip"
+      ],
+      "repair_scope": [
+        "chip"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "chip/**/*tb*.v",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'chip/**/*tb*.v' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T4.04",
+      "phase": "T4",
+      "title": "Run iverilog -Wall syntax lint",
+      "owner": "ChipHDL",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T4.02",
+        "T4.03"
+      ],
+      "inputs": [],
+      "outputs": [
+        "chip/audit"
+      ],
+      "repair_scope": [
+        "chip"
+      ],
+      "validator": {
+        "type": "dir_exists",
+        "paths": [
+          "chip/audit"
+        ]
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 directory(ies) exist",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T4.05",
+      "phase": "T4",
+      "title": "Compile simulation binary with iverilog",
+      "owner": "ChipHDL",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T4.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "chip/audit"
+      ],
+      "repair_scope": [
+        "chip"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "chip/**/*.v",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'chip/**/*.v' matched 4 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T4.06",
+      "phase": "T4",
+      "title": "Execute vvp simulation",
+      "owner": "ChipHDL",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T4.05"
+      ],
+      "inputs": [],
+      "outputs": [
+        "chip/audit/T4_HDL_AUDIT.md"
+      ],
+      "repair_scope": [
+        "chip/audit"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "chip/audit/T4_HDL_AUDIT.md",
+        "min_bytes": 50
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 50B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "chip/audit/T4_HDL_AUDIT.md": "b8689e385345086c0bb9d42ddb848142b63e08922bf2f8971fec546e1b616d1a"
+      }
+    },
+    {
+      "id": "T4.07",
+      "phase": "T4",
+      "title": "Check testbench PASS assertions (0 failures)",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T4.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "chip/audit/T4_HDL_AUDIT.md"
+      ],
+      "repair_scope": [
+        "chip"
+      ],
+      "validator": {
+        "type": "regex",
+        "path": "chip/audit/T4_HDL_AUDIT.md",
+        "must_match": [
+          "PASS|verified|yosys"
+        ],
+        "ignore_case": true
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Regex rules passed on chip/audit/T4_HDL_AUDIT.md",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "chip/audit/T4_HDL_AUDIT.md": "b8689e385345086c0bb9d42ddb848142b63e08922bf2f8971fec546e1b616d1a"
+      }
+    },
+    {
+      "id": "T4.08",
+      "phase": "T4",
+      "title": "Verify VCD/waveform artifact exists",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T4.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "chip"
+      ],
+      "repair_scope": [
+        "chip"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "chip/**/*.vcd",
+        "min_count": 0
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'chip/**/*.vcd' matched 2 file(s) (>= 0)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T4.09",
+      "phase": "T4",
+      "title": "Run Yosys synthesis & cell stats",
+      "owner": "ChipHDL",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T4.07"
+      ],
+      "inputs": [],
+      "outputs": [
+        "chip/audit/T4_HDL_AUDIT.md"
+      ],
+      "repair_scope": [
+        "chip/audit"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "chip/audit/T4_HDL_AUDIT.md",
+        "min_bytes": 50
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 50B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "chip/audit/T4_HDL_AUDIT.md": "b8689e385345086c0bb9d42ddb848142b63e08922bf2f8971fec546e1b616d1a"
+      }
+    },
+    {
+      "id": "T4.10",
+      "phase": "T4",
+      "title": "Audit timing/resource summary in T4_HDL_AUDIT.md",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T4.09"
+      ],
+      "inputs": [],
+      "outputs": [
+        "chip/audit/T4_HDL_AUDIT.md"
+      ],
+      "repair_scope": [
+        "chip/audit/T4_HDL_AUDIT.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "chip/audit/T4_HDL_AUDIT.md",
+        "min_bytes": 50
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 50B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "chip/audit/T4_HDL_AUDIT.md": "b8689e385345086c0bb9d42ddb848142b63e08922bf2f8971fec546e1b616d1a"
+      }
+    },
+    {
+      "id": "T4.11",
+      "phase": "T4",
+      "title": "T4 Sign-off (HDL RTL + Yosys verified)",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T4.08",
+        "T4.10"
+      ],
+      "inputs": [],
+      "outputs": [
+        "chip/audit/T4_HDL_AUDIT.md"
+      ],
+      "repair_scope": [
+        "chip/audit"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "chip/audit/T4_HDL_AUDIT.md",
+        "min_bytes": 50
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 50B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "chip/audit/T4_HDL_AUDIT.md": "b8689e385345086c0bb9d42ddb848142b63e08922bf2f8971fec546e1b616d1a"
+      }
+    },
+    {
+      "id": "T5.01",
+      "phase": "T5",
+      "title": "Check fresh STEP file availability",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.16"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/fab/ccv_1p_v2.step"
+      ],
+      "repair_scope": [
+        "blender"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "hardware/fab/ccv_1p_v2.step",
+        "min_bytes": 1024
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 1024B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/fab/ccv_1p_v2.step": "2a3e137d91e3c946367df455a9589cb3abc51fe0f05cbc84b3557f2e9d9adb26"
+      }
+    },
+    {
+      "id": "T5.02",
+      "phase": "T5",
+      "title": "Verify/prepare Blender build script",
+      "owner": "Blender3D",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T5.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "blender"
+      ],
+      "repair_scope": [
+        "blender"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "**/*.blend",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob '**/*.blend' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T5.03",
+      "phase": "T5",
+      "title": "Import board/STEP geometry into .blend scene",
+      "owner": "Blender3D",
+      "lane": "mutex_blender",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T5.02"
+      ],
+      "inputs": [],
+      "outputs": [
+        "blender"
+      ],
+      "repair_scope": [
+        "blender"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "**/*.blend",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 360,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob '**/*.blend' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T5.04",
+      "phase": "T5",
+      "title": "Position heatsink, terminals & enclosure clearance",
+      "owner": "Blender3D",
+      "lane": "mutex_blender",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T5.03"
+      ],
+      "inputs": [],
+      "outputs": [
+        "blender"
+      ],
+      "repair_scope": [
+        "blender"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "**/*.blend",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob '**/*.blend' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T5.05",
+      "phase": "T5",
+      "title": "Configure studio lighting, labels & camera rig",
+      "owner": "Blender3D",
+      "lane": "mutex_blender",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T5.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "blender"
+      ],
+      "repair_scope": [
+        "blender"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "**/*.blend",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob '**/*.blend' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T5.06",
+      "phase": "T5",
+      "title": "Render hero still PNG",
+      "owner": "Blender3D",
+      "lane": "mutex_blender",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T5.05"
+      ],
+      "inputs": [],
+      "outputs": [
+        "blender"
+      ],
+      "repair_scope": [
+        "blender"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "**/*hero*.png",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 420,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob '**/*hero*.png' matched 2 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T5.07",
+      "phase": "T5",
+      "title": "Render ortho/exploded verification PNG",
+      "owner": "Blender3D",
+      "lane": "mutex_blender",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T5.05"
+      ],
+      "inputs": [],
+      "outputs": [
+        "blender"
+      ],
+      "repair_scope": [
+        "blender"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "**/*.png",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 360,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob '**/*.png' matched 40 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T5.08",
+      "phase": "T5",
+      "title": "Render turntable MP4 animation",
+      "owner": "Blender3D",
+      "lane": "mutex_blender",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T5.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "blender"
+      ],
+      "repair_scope": [
+        "blender"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "**/*.mp4",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 600,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob '**/*.mp4' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T5.09",
+      "phase": "T5",
+      "title": "Verify hero/MP4 freshness vs regenerated STEP",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T5.06",
+        "T5.08"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/fab/ccv_1p_v2.step"
+      ],
+      "repair_scope": [
+        "blender"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "hardware/fab/ccv_1p_v2.step",
+        "min_bytes": 1024
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Flag stale Blender renders if .blend/hero PNG mtime predates hardware/fab/*.step.",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 1024B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "hardware/fab/ccv_1p_v2.step": "2a3e137d91e3c946367df455a9589cb3abc51fe0f05cbc84b3557f2e9d9adb26"
+      }
+    },
+    {
+      "id": "T5.10",
+      "phase": "T5",
+      "title": "T5 Sign-off (3D mechanical assets verified)",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T5.07",
+        "T5.09"
+      ],
+      "inputs": [],
+      "outputs": [
+        "blender"
+      ],
+      "repair_scope": [
+        "blender"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "**/*.mp4",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob '**/*.mp4' matched 1 file(s) (>= 1)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T6.01",
+      "phase": "T6",
+      "title": "Re-verify CSV SHA-256 parity before report assembly",
+      "owner": "ParityGuard",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.25"
+      ],
+      "inputs": [],
+      "outputs": [
+        "report_kit/corner_sweep.csv",
+        "report_kit/nominal_metrics.csv"
+      ],
+      "repair_scope": [
+        "report_kit/corner_sweep.csv",
+        "report_kit/nominal_metrics.csv"
+      ],
+      "validator": {
+        "type": "csv_parity",
+        "pairs": [
+          [
+            "results/corner_sweep.csv",
+            "report_kit/corner_sweep.csv"
+          ],
+          [
+            "results/nominal_metrics.csv",
+            "report_kit/nominal_metrics.csv"
+          ]
+        ]
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "CSV parity OK (2 pair(s))",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "report_kit/corner_sweep.csv": "e3826b2005e0bd417d70c266133d8b684f1e7a5cae485e5c8927b6df4115dad8",
+        "report_kit/nominal_metrics.csv": "25fa432847b632698463f7405a68d5b5afd5b3c46492d0f3408a9dcc3c99f938"
+      }
+    },
+    {
+      "id": "T6.02",
+      "phase": "T6",
+      "title": "Verify visual evidence audit (0 missing domains)",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T3.25",
+        "T4.11",
+        "T5.10"
+      ],
+      "inputs": [],
+      "outputs": [
+        "audit_visuals/VISUAL_AUDIT.md"
+      ],
+      "repair_scope": [
+        "audit_visuals/VISUAL_AUDIT.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "audit_visuals/VISUAL_AUDIT.md",
+        "min_bytes": 50
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 50B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "audit_visuals/VISUAL_AUDIT.md": "7fe123604535bbff28e456e0556ad0f29a6c790639bb22b31bf5eec06c8303a4"
+      }
+    },
+    {
+      "id": "T6.03",
+      "phase": "T6",
+      "title": "Sync references.bib into report_kit/",
+      "owner": "ReportWriter",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T6.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "report_kit/references.bib"
+      ],
+      "repair_scope": [
+        "report_kit/references.bib"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "report_kit/references.bib",
+        "min_bytes": 100
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 100B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        "report_kit/references.bib": "a6b26008e3985bd973af80fdd0fa3c242599603b3034eca54c79f702daea40d9"
+      }
+    },
+    {
+      "id": "T6.04",
+      "phase": "T6",
+      "title": "Stage figures (Simulink + SPICE + KiCad 3D + Blender)",
+      "owner": "ReportWriter",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T6.02"
+      ],
+      "inputs": [],
+      "outputs": [
+        "report_kit"
+      ],
+      "repair_scope": [
+        "report_kit/figures"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "report_kit/**/*.png",
+        "min_count": 3
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Glob 'report_kit/**/*.png' matched 20 file(s) (>= 3)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T6.05",
+      "phase": "T6",
+      "title": "Check pure-B&W block/flowchart style compliance",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T6.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "report_kit"
+      ],
+      "repair_scope": [
+        "report_kit"
+      ],
+      "validator": {
+        "type": "dir_exists",
+        "paths": [
+          "report_kit"
+        ]
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 directory(ies) exist",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T6.06",
+      "phase": "T6",
+      "title": "Generate/update report_kit/main.tex",
+      "owner": "ReportWriter",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T6.01",
+        "T6.03",
+        "T6.04",
+        "T6.05"
+      ],
+      "inputs": [],
+      "outputs": [
+        "report_kit/main.tex"
+      ],
+      "repair_scope": [
+        "report_kit/main.tex"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "report_kit/main.tex",
+        "min_bytes": 800
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Assemble main.tex quoting ONLY verified numbers from report_kit/*.csv, spice/SPICE_AUDIT.md, hardware/audit/t3_gate.json, and chip/audit/T4_HDL_AUDIT.md.",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['report_kit/main.tex']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T6.07",
+      "phase": "T6",
+      "title": "Compile LaTeX pass 1 with Tectonic",
+      "owner": "ReportWriter",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T6.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "report_kit/main.pdf"
+      ],
+      "repair_scope": [
+        "report_kit/main.tex",
+        "report_kit/main.pdf"
+      ],
+      "validator": {
+        "type": "pdf_basic",
+        "path": "report_kit/main.pdf",
+        "min_pages": 4
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing PDF: report_kit/main.pdf",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T6.08",
+      "phase": "T6",
+      "title": "Check LaTeX warnings/undefined citations in main.log",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T6.07"
+      ],
+      "inputs": [],
+      "outputs": [
+        "report_kit/main.log"
+      ],
+      "repair_scope": [
+        "report_kit/main.tex"
+      ],
+      "validator": {
+        "type": "regex",
+        "path": "report_kit/main.log",
+        "must_not_match": [
+          "^!\\s+Emergency stop",
+          "Fatal error occurred"
+        ]
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing file for regex check: report_kit/main.log",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T6.09",
+      "phase": "T6",
+      "title": "Verify PDF page count & non-empty rendering",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T6.08"
+      ],
+      "inputs": [],
+      "outputs": [
+        "report_kit/main.pdf"
+      ],
+      "repair_scope": [
+        "report_kit/main.tex"
+      ],
+      "validator": {
+        "type": "pdf_basic",
+        "path": "report_kit/main.pdf",
+        "min_pages": 6
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing PDF: report_kit/main.pdf",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T6.10",
+      "phase": "T6",
+      "title": "Package clean Overleaf ZIP",
+      "owner": "ReportWriter",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T6.09"
+      ],
+      "inputs": [],
+      "outputs": [
+        "report_kit"
+      ],
+      "repair_scope": [
+        "report_kit"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "report_kit/*.zip",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Glob 'report_kit/*.zip' matched 0 file(s), need >= 1",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T6.11",
+      "phase": "T6",
+      "title": "Audit HV fabrication notes included in report",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T6.09"
+      ],
+      "inputs": [],
+      "outputs": [
+        "report_kit/main.tex"
+      ],
+      "repair_scope": [
+        "report_kit/main.tex"
+      ],
+      "validator": {
+        "type": "regex",
+        "path": "report_kit/main.tex",
+        "must_match": [
+          "creepage|61010|62368"
+        ],
+        "ignore_case": true
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing file for regex check: report_kit/main.tex",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T6.12",
+      "phase": "T6",
+      "title": "T6 Sign-off (PDF report + Overleaf ZIP ready)",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T6.10",
+        "T6.11"
+      ],
+      "inputs": [],
+      "outputs": [
+        "report_kit/main.pdf"
+      ],
+      "repair_scope": [
+        "report_kit"
+      ],
+      "validator": {
+        "type": "pdf_basic",
+        "path": "report_kit/main.pdf",
+        "min_pages": 4
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing PDF: report_kit/main.pdf",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T7.01",
+      "phase": "T7",
+      "title": "Verify .gitignore blocks locks/secrets/temp files",
+      "owner": "GitHubPublisher",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T6.12"
+      ],
+      "inputs": [],
+      "outputs": [
+        ".gitignore"
+      ],
+      "repair_scope": [
+        ".gitignore"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": ".gitignore",
+        "min_bytes": 20
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "All 1 file(s) exist (>= 20B)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {
+        ".gitignore": "39de35c493cc22599256faa91c9a20c60c3aa7933d7d72e95397d393d8765829"
+      }
+    },
+    {
+      "id": "T7.02",
+      "phase": "T7",
+      "title": "Draft README.md with verified metrics table",
+      "owner": "GitHubPublisher",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T7.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "README.md"
+      ],
+      "repair_scope": [
+        "README.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "README.md",
+        "min_bytes": 300
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Write README.md from verified outputs ONLY. Never run git push or gh release create.",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['README.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T7.03",
+      "phase": "T7",
+      "title": "Draft RELEASE_NOTES.md for v1.0.0",
+      "owner": "GitHubPublisher",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T7.02"
+      ],
+      "inputs": [],
+      "outputs": [
+        "RELEASE_NOTES.md"
+      ],
+      "repair_scope": [
+        "RELEASE_NOTES.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "RELEASE_NOTES.md",
+        "min_bytes": 150
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['RELEASE_NOTES.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T7.04",
+      "phase": "T7",
+      "title": "Draft LAUNCH_KIT.md (topics, license, metadata)",
+      "owner": "GitHubPublisher",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T7.02"
+      ],
+      "inputs": [],
+      "outputs": [
+        "LAUNCH_KIT.md"
+      ],
+      "repair_scope": [
+        "LAUNCH_KIT.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "LAUNCH_KIT.md",
+        "min_bytes": 200
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['LAUNCH_KIT.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T7.05",
+      "phase": "T7",
+      "title": "Secret scan across README/RELEASE_NOTES/LAUNCH_KIT",
+      "owner": "SecurityGuard",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T7.02",
+        "T7.03",
+        "T7.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "README.md",
+        "RELEASE_NOTES.md",
+        "LAUNCH_KIT.md"
+      ],
+      "repair_scope": [
+        "README.md",
+        "RELEASE_NOTES.md",
+        "LAUNCH_KIT.md"
+      ],
+      "validator": {
+        "type": "secret_scrub",
+        "paths": [
+          "README.md",
+          "RELEASE_NOTES.md",
+          "LAUNCH_KIT.md"
+        ]
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pass",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "Secret scrub clean across 3 file(s)",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T7.06",
+      "phase": "T7",
+      "title": "Check no raw local user paths leaked in README",
+      "owner": "SecurityGuard",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T7.05"
+      ],
+      "inputs": [],
+      "outputs": [
+        "README.md"
+      ],
+      "repair_scope": [
+        "README.md"
+      ],
+      "validator": {
+        "type": "regex",
+        "path": "README.md",
+        "must_not_match": [
+          "C:\\\\Users\\\\Raju"
+        ]
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing file for regex check: README.md",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T7.07",
+      "phase": "T7",
+      "title": "Verify LICENSE file exists",
+      "owner": "GitHubPublisher",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T7.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "LICENSE"
+      ],
+      "repair_scope": [
+        "LICENSE"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "LICENSE",
+        "min_bytes": 50
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['LICENSE']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T7.08",
+      "phase": "T7",
+      "title": "Stage CAN_APPROVE marker (NO git push)",
+      "owner": "GitHubPublisher",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T7.05",
+        "T7.06",
+        "T7.07"
+      ],
+      "inputs": [],
+      "outputs": [
+        "LAUNCH_KIT.md"
+      ],
+      "repair_scope": [
+        "LAUNCH_KIT.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "LAUNCH_KIT.md",
+        "min_bytes": 100
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['LAUNCH_KIT.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T7.09",
+      "phase": "T7",
+      "title": "T7 Sign-off (GitHub kit audited)",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T7.08"
+      ],
+      "inputs": [],
+      "outputs": [
+        "README.md"
+      ],
+      "repair_scope": [
+        "README.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "README.md",
+        "min_bytes": 200
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['README.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T8.01",
+      "phase": "T8",
+      "title": "Extract verified metrics block for social posts",
+      "owner": "SocialMedia",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T7.09"
+      ],
+      "inputs": [],
+      "outputs": [
+        "linkedin_kit"
+      ],
+      "repair_scope": [
+        "linkedin_kit"
+      ],
+      "validator": {
+        "type": "dir_exists",
+        "paths": [
+          "linkedin_kit"
+        ]
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing directory(ies): ['linkedin_kit']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T8.02",
+      "phase": "T8",
+      "title": "Draft Post A (technical engineering breakdown)",
+      "owner": "SocialMedia",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T8.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "linkedin_kit/post_a.md"
+      ],
+      "repair_scope": [
+        "linkedin_kit/post_a.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "linkedin_kit/post_a.md",
+        "min_bytes": 150
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['linkedin_kit/post_a.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T8.03",
+      "phase": "T8",
+      "title": "Draft Post B (bug/fix engineering story)",
+      "owner": "SocialMedia",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T8.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "linkedin_kit/post_b.md"
+      ],
+      "repair_scope": [
+        "linkedin_kit/post_b.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "linkedin_kit/post_b.md",
+        "min_bytes": 150
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['linkedin_kit/post_b.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T8.04",
+      "phase": "T8",
+      "title": "Build 4:5 carousel PDF",
+      "owner": "SocialMedia",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T8.02"
+      ],
+      "inputs": [],
+      "outputs": [
+        "linkedin_kit"
+      ],
+      "repair_scope": [
+        "linkedin_kit"
+      ],
+      "validator": {
+        "type": "glob_count",
+        "pattern": "linkedin_kit/*.pdf",
+        "min_count": 1
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Glob 'linkedin_kit/*.pdf' matched 0 file(s), need >= 1",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T8.05",
+      "phase": "T8",
+      "title": "Generate alt text for visual attachments",
+      "owner": "SocialMedia",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T8.04"
+      ],
+      "inputs": [],
+      "outputs": [
+        "linkedin_kit/alt_text.md"
+      ],
+      "repair_scope": [
+        "linkedin_kit/alt_text.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "linkedin_kit/alt_text.md",
+        "min_bytes": 60
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['linkedin_kit/alt_text.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T8.06",
+      "phase": "T8",
+      "title": "Draft first-comment link block",
+      "owner": "SocialMedia",
+      "lane": "llm_io",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T8.02"
+      ],
+      "inputs": [],
+      "outputs": [
+        "linkedin_kit/first_comment.txt"
+      ],
+      "repair_scope": [
+        "linkedin_kit/first_comment.txt"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "linkedin_kit/first_comment.txt",
+        "min_bytes": 30
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['linkedin_kit/first_comment.txt']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T8.07",
+      "phase": "T8",
+      "title": "Validate linkedin_kit/content.json schema",
+      "owner": "Inspector",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T8.02",
+        "T8.03",
+        "T8.05",
+        "T8.06"
+      ],
+      "inputs": [],
+      "outputs": [
+        "linkedin_kit/content.json"
+      ],
+      "repair_scope": [
+        "linkedin_kit/content.json"
+      ],
+      "validator": {
+        "type": "json_fields",
+        "path": "linkedin_kit/content.json"
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing JSON: linkedin_kit/content.json",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T8.08",
+      "phase": "T8",
+      "title": "T8 Sign-off (Social kit ready)",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T8.07"
+      ],
+      "inputs": [],
+      "outputs": [
+        "linkedin_kit/content.json"
+      ],
+      "repair_scope": [
+        "linkedin_kit"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "linkedin_kit/content.json",
+        "min_bytes": 50
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['linkedin_kit/content.json']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T9.01",
+      "phase": "T9",
+      "title": "Compile HV PCB fabrication safety checklist",
+      "owner": "SafetyOfficer",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T8.08"
+      ],
+      "inputs": [],
+      "outputs": [
+        "hardware/audit/T9_SAFETY_CHECKLIST.md"
+      ],
+      "repair_scope": [
+        "hardware/audit/T9_SAFETY_CHECKLIST.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "hardware/audit/T9_SAFETY_CHECKLIST.md",
+        "min_bytes": 100
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "Remind human reviewer: widen HV traces (2 oz Cu / busbars), verify >=8.0 mm IEC 61010/62368 creepage slots, confirm datasheet pad pitch/drills for F1, Cf1, and H1-H4.",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['hardware/audit/T9_SAFETY_CHECKLIST.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T9.02",
+      "phase": "T9",
+      "title": "Assemble Mission Control Card summary",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T9.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "site_state/MISSION_CARD.md"
+      ],
+      "repair_scope": [
+        "site_state/MISSION_CARD.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "site_state/MISSION_CARD.md",
+        "min_bytes": 100
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['site_state/MISSION_CARD.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T9.03",
+      "phase": "T9",
+      "title": "HUMAN APPROVAL GATE (PAUSE — never auto-ship)",
+      "owner": "Human",
+      "lane": "human_gate",
+      "mode": "gate_human",
+      "depends_on": [
+        "T9.02"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "repair_scope": [],
+      "validator": {
+        "type": "always_pass",
+        "reason": "Waits for explicit human approval"
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "",
+      "updated_at": "",
+      "sha256": {}
+    },
+    {
+      "id": "T10.01",
+      "phase": "T10",
+      "title": "Verify explicit approval token recorded",
+      "owner": "Commander",
+      "lane": "human_gate",
+      "mode": "gate_human",
+      "depends_on": [
+        "T9.03"
+      ],
+      "inputs": [],
+      "outputs": [],
+      "repair_scope": [],
+      "validator": {
+        "type": "always_pass",
+        "reason": "Approval token verified"
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "",
+      "last_summary": "",
+      "updated_at": "",
+      "sha256": {}
+    },
+    {
+      "id": "T10.02",
+      "phase": "T10",
+      "title": "Execute approved approve_commander.ps1 mode",
+      "owner": "Commander",
+      "lane": "mutex_git",
+      "mode": "llm_micro",
+      "depends_on": [
+        "T10.01"
+      ],
+      "inputs": [],
+      "outputs": [
+        "site_state/SHIP_RECEIPT.md"
+      ],
+      "repair_scope": [
+        "site_state/SHIP_RECEIPT.md"
+      ],
+      "validator": {
+        "type": "file_exists",
+        "path": "site_state/SHIP_RECEIPT.md",
+        "min_bytes": 50
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "File check failed: missing=['site_state/SHIP_RECEIPT.md']",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    },
+    {
+      "id": "T10.03",
+      "phase": "T10",
+      "title": "Write final delivery manifest & close site",
+      "owner": "Supervisor",
+      "lane": "cpu_shell",
+      "mode": "deterministic",
+      "depends_on": [
+        "T10.02"
+      ],
+      "inputs": [],
+      "outputs": [
+        "site_state/FINAL_MANIFEST.json"
+      ],
+      "repair_scope": [
+        "site_state/FINAL_MANIFEST.json"
+      ],
+      "validator": {
+        "type": "json_fields",
+        "path": "site_state/FINAL_MANIFEST.json"
+      },
+      "command": null,
+      "timeout_sec": 240,
+      "max_retries": 2,
+      "instructions": "",
+      "status": "pending",
+      "attempts": 0,
+      "repair_attempts": 0,
+      "last_error": "Missing JSON: site_state/FINAL_MANIFEST.json",
+      "last_summary": "",
+      "updated_at": "2026-12-22 22:09:35",
+      "sha256": {}
+    }
+  ],
+  "locked_hashes": {
+    "00_spec/SPEC.md": "b02fc00c38c605199a391aede21a274d274695d5d11d9f5b4d5f74b37760664e",
+    "scripts/run_corners.m": "b6ad7079a1be58b6eb7731aa7c2c49b53ee1a7c0d62aee8b060647f8c0904121",
+    "scripts/verify_sweep.m": "ead19ca8b43074dc2a9e3b4f1bcf3489e88a5053e50d1029c210a4301648e5ac",
+    ".commander/matlab_pipeline.log": "7b3624a28d69ae9c12e83ef2c8c62b7281fc1f4b6ad12b9f807c2ea51b17960f",
+    "results/nominal_metrics.csv": "25fa432847b632698463f7405a68d5b5afd5b3c46492d0f3408a9dcc3c99f938",
+    "results/corner_sweep.csv": "e3826b2005e0bd417d70c266133d8b684f1e7a5cae485e5c8927b6df4115dad8",
+    "REPORT.md": "d8b599465bf300291cd549c5697d8b7e62755f4a4a250a3d173bd267dc52f19f",
+    "hardware/audit/erc.json": "00c90dcaafc33a1834faf3ef5da9b4748565a34b15f2756fdda429da84381256",
+    "hardware/ccv_1p_v2.kicad_sch": "3e5f9b1733fe4f09f3748776673f31a76a54bf70c7d2cd8c76321ce0aaf077fd",
+    "hardware/ccv_1p_v2.kicad_pcb": "a3ea40a56bdc52b5c0fd8088c7a953155f6f1807039f7b8e277afec0e82e9d1c",
+    "hardware/bom.csv": "ea2d5505874738b1b30954e8f5b4ce0607b568a1ad76a07bd7ccf29ea8f23632",
+    "hardware/audit/ccv_1p_v2.net": "533bd092025ad663892ac162fac6bef38638e369a3799c2682be8bafcf9a4022",
+    "hardware/audit/ccv_1p_v2_schematic.pdf": "0b9b76ed1720c4088264074c0dcd22d2f637ea4f4232fc6812faac8696a86ca8",
+    "hardware/audit/drc.json": "3f11b191314630c6f239261f1294f684dc5bdae0c62ca57a8ea03a7814ae69ad",
+    "hardware/audit/T3_HARDWARE_AUDIT.md": "f95be27383ce4a470120b4205812059d6d5453e001438b2d83586f98f09b9eb0",
+    "hardware/fab/ccv_1p_v2_gerbers.zip": "97e3db116dc764bcd2fb4920f01acb9a6171aabe4a0b1ee0104b6bfd49af27a7",
+    "hardware/fab/ccv_1p_v2.step": "2a3e137d91e3c946367df455a9589cb3abc51fe0f05cbc84b3557f2e9d9adb26",
+    "hardware/cpl.csv": "addc8a904cdac984bf1e69ad1d0ce29f6e5a268cc234a759ba0089c1b8c65bb4",
+    "hardware/audit/ccv_1p_v2_pcb_layers.pdf": "2c1276787b2a7c714b8cc90094790ad2665bcdfa34af4ce1adb70816a5beffc6",
+    "hardware/audit/pcb_3d_top.png": "6ad4bdd2dfdc5956bc217aa7379cb569a0a7fd1a92d9d18a006212ffc2074e5a",
+    "hardware/audit/pcb_3d_bottom.png": "ada0cfb1bd1e1636b9cf6288a952f9806bffd83c1786b256c9dcfbb92c6619ea",
+    "spice/ccv_blocking_interlock.cir": "b1d5a6ba27489aee5ffdbacfdf06813e3af11c0270cb4f9dee65c4760f7531a7",
+    "spice/ccv_gate_drive.cir": "0be8db0390a6163e2372ffe0920d4e0fdc765c7f483de1aee7d50dba997c30a4",
+    "spice/ccv_snubber_dvdt.cir": "d2172badda45f1802b60d8e6891886ea46be7f02312085373f1a647310c58cbe",
+    "spice/SPICE_AUDIT.md": "722d257d233b7199f9d2257c9b888dbabe2e17a170644b75393aea28fcc50bc1",
+    "report_kit/corner_sweep.csv": "e3826b2005e0bd417d70c266133d8b684f1e7a5cae485e5c8927b6df4115dad8",
+    "report_kit/nominal_metrics.csv": "25fa432847b632698463f7405a68d5b5afd5b3c46492d0f3408a9dcc3c99f938",
+    "hardware/audit/t3_gate.json": "341493aedd5284f7f88cf978a53020d4cba3eaf1f6ed4b4863496fd27471de02",
+    "chip/audit/T4_HDL_AUDIT.md": "b8689e385345086c0bb9d42ddb848142b63e08922bf2f8971fec546e1b616d1a",
+    "audit_visuals/VISUAL_AUDIT.md": "7fe123604535bbff28e456e0556ad0f29a6c790639bb22b31bf5eec06c8303a4",
+    "report_kit/references.bib": "a6b26008e3985bd973af80fdd0fa3c242599603b3034eca54c79f702daea40d9",
+    ".gitignore": "39de35c493cc22599256faa91c9a20c60c3aa7933d7d72e95397d393d8765829"
+  }
+}

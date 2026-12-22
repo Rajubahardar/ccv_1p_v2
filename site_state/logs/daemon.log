@@ -1,0 +1,259 @@
+{
+  "project": "ccv_1p_v2",
+  "track": "hardware",
+  "progress_pct": 80.2,
+  "passed": 97,
+  "total": 121,
+  "counts": {
+    "pass": 97,
+    "pending": 24
+  },
+  "phases": {
+    "T1": {
+      "total": 12,
+      "pass": 12,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T2a": {
+      "total": 11,
+      "pass": 11,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T2b": {
+      "total": 9,
+      "pass": 9,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T2c": {
+      "total": 8,
+      "pass": 8,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T3": {
+      "total": 25,
+      "pass": 25,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T4": {
+      "total": 11,
+      "pass": 11,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T5": {
+      "total": 10,
+      "pass": 10,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T6": {
+      "total": 12,
+      "pass": 6,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 6,
+      "waiting_human": 0
+    },
+    "T7": {
+      "total": 9,
+      "pass": 5,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 4,
+      "waiting_human": 0
+    },
+    "T8": {
+      "total": 8,
+      "pass": 0,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 8,
+      "waiting_human": 0
+    },
+    "T9": {
+      "total": 3,
+      "pass": 0,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 3,
+      "waiting_human": 0
+    },
+    "T10": {
+      "total": 3,
+      "pass": 0,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 3,
+      "waiting_human": 0
+    }
+  },
+  "broken_windows": [],
+  "updated_at": "2026-12-22 22:21:25",
+  "collateral_restores": [
+    "report_kit/main.tex"
+  ]
+}
+{
+  "project": "ccv_1p_v2",
+  "track": "hardware",
+  "progress_pct": 96.7,
+  "passed": 117,
+  "total": 121,
+  "counts": {
+    "pass": 117,
+    "waiting_human": 1,
+    "pending": 3
+  },
+  "phases": {
+    "T1": {
+      "total": 12,
+      "pass": 12,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T2a": {
+      "total": 11,
+      "pass": 11,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T2b": {
+      "total": 9,
+      "pass": 9,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T2c": {
+      "total": 8,
+      "pass": 8,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T3": {
+      "total": 25,
+      "pass": 25,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T4": {
+      "total": 11,
+      "pass": 11,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T5": {
+      "total": 10,
+      "pass": 10,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T6": {
+      "total": 12,
+      "pass": 12,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T7": {
+      "total": 9,
+      "pass": 9,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T8": {
+      "total": 8,
+      "pass": 8,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 0
+    },
+    "T9": {
+      "total": 3,
+      "pass": 2,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 0,
+      "waiting_human": 1
+    },
+    "T10": {
+      "total": 3,
+      "pass": 0,
+      "failed": 0,
+      "paused_branch": 0,
+      "running": 0,
+      "pending": 3,
+      "waiting_human": 0
+    }
+  },
+  "broken_windows": [
+    {
+      "id": "T9.03",
+      "phase": "T9",
+      "status": "waiting_human",
+      "title": "HUMAN APPROVAL GATE (PAUSE — never auto-ship)",
+      "error": ""
+    }
+  ],
+  "updated_at": "2026-12-22 22:45:38",
+  "collateral_restores": []
+}

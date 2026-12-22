@@ -1,0 +1,17 @@
+{
+  "project": "ccv_1p_v2",
+  "generated_at": "2026-12-22T23:43:13",
+  "image_count": 28,
+  "table_count": 4,
+  "video_entries": [
+    {
+      "name": "ccv_1p_v2_demo.mp4",
+      "mp4_rel": "docs/media/videos/ccv_1p_v2_demo.mp4",
+      "mb": 4.84,
+      "gif_rel": "docs/media/videos/ccv_1p_v2_demo_preview.gif",
+      "poster_rel": "docs/media/videos/ccv_1p_v2_demo_poster.png"
+    }
+  ],
+  "release_only_videos": [],
+  "secret_or_path_hits": []
+}

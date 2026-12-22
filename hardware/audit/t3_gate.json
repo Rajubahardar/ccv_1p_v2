@@ -1,0 +1,38 @@
+{
+  "project": "ccv_1p_v2",
+  "t3_gate_pass": true,
+  "checks": {
+    "erc_zero_errors": true,
+    "drc_zero_errors": true,
+    "drc_zero_unconnected": true,
+    "drc_zero_parity": true,
+    "fab_gerbers_ok": true,
+    "fab_step_ok": true,
+    "bom_ok": true,
+    "cpl_ok": true,
+    "sch_pdf_ok": true,
+    "spice_decks_and_plots_ok": true,
+    "csv_parity_ok": true,
+    "hygiene_clean": true
+  },
+  "erc": {
+    "present": true,
+    "errors": 0,
+    "warnings": 59,
+    "total": 59
+  },
+  "drc": {
+    "present": true,
+    "errors": 0,
+    "warnings": 61,
+    "unconnected": 0,
+    "parity": 0
+  },
+  "gerbers_count": 22,
+  "gerber_zips": 1,
+  "steps_count": 1,
+  "spice_decks": 3,
+  "spice_plots": 3,
+  "csv_mismatches": [],
+  "leftover_scratch": []
+}

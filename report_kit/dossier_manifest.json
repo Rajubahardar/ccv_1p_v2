@@ -1,0 +1,559 @@
+{
+  "project": "ccv_1p_v2",
+  "generated_at": "2026-12-22T23:43:11",
+  "main_tex": "\\report_kit\\main.tex",
+  "main_pdf": "\\report_kit\\main.pdf",
+  "pdf_compiled": true,
+  "pdf_pages": 34,
+  "pdf_bytes": 6086256,
+  "overleaf_zip": "\\report_kit\\ccv_1p_v2_overleaf.zip",
+  "overleaf_bytes": 5925605,
+  "embedded_figure_count": 28,
+  "embedded_figures": [
+    "flow_system_flowchart.png",
+    "sim01_ccv_model_top.png",
+    "sim02_ac_source.png",
+    "sim03_imeas_bridge.png",
+    "sim04_q1.png",
+    "sim05_vmeas_bridge.png",
+    "plot_ccv_corner_comparison.png",
+    "plot_ccv_interlock_zoom.png",
+    "plot_ccv_nominal_waveforms.png",
+    "spice_sch_ccv_blocking_interlock.png",
+    "spice_sch_ccv_gate_drive.png",
+    "spice_sch_ccv_snubber_dvdt.png",
+    "spice_spice_blocking_interlock.png",
+    "spice_spice_gate_drive.png",
+    "spice_spice_snubber_dvdt.png",
+    "kicad_schematic_full.png",
+    "kicad_sch_zoom_hv_upper_left.png",
+    "kicad_sch_zoom_hv_upper_right.png",
+    "kicad_sch_zoom_lv_lower_right.png",
+    "kicad_pcb_layers.png",
+    "kicad_pcb_3d_bottom_hq.png",
+    "kicad_pcb_3d_iso.png",
+    "kicad_pcb_3d_top_hq.png",
+    "rtl_block_ccv_gate_ctrl.png",
+    "hdl_chip_cell_breakdown.png",
+    "hdl_chip_waveform.png",
+    "blender_3d_top.png",
+    "video_storyboard_ccv_1p_v2_demo.png"
+  ],
+  "category_counts": {
+    "mermaid": 1,
+    "simulink_model": 5,
+    "simulink_results": 3,
+    "spice_schematics": 3,
+    "spice_results": 3,
+    "kicad_schematic": 1,
+    "kicad_schematic_zooms": 3,
+    "kicad_pcb_layers": 1,
+    "kicad_pcb_3d": 3,
+    "hdl_rtl_diagram": 1,
+    "hdl_results": 2,
+    "blender_3d": 1,
+    "video_storyboard": 1
+  },
+  "categories": {
+    "mermaid": [
+      {
+        "file": "flow_system_flowchart.png",
+        "path": "\\report_kit\\figures\\flow_system_flowchart.png",
+        "source_rel": "report_kit/figures/flow_system_flowchart.png",
+        "category": "mermaid",
+        "tool": "Mermaid",
+        "caption": "System-level block and control architecture flowchart (Mermaid).",
+        "width": 1917,
+        "height": 2778,
+        "bytes": 163666,
+        "sha256_short": "d3aa13b5ba3d",
+        "label": "fig:flow_system_flowchart",
+        "is_landscape": false
+      }
+    ],
+    "simulink_model": [
+      {
+        "file": "sim01_ccv_model_top.png",
+        "path": "\\report_kit\\figures\\sim01_ccv_model_top.png",
+        "source_rel": "report_kit/figures/sim01_ccv_model_top.png",
+        "category": "simulink_model",
+        "tool": "MATLAB/Simulink",
+        "caption": "MATLAB/Simulink model block diagram (ccv model top).",
+        "width": 4222,
+        "height": 3471,
+        "bytes": 396770,
+        "sha256_short": "79b2f96ed3b6",
+        "label": "fig:sim01_ccv_model_top",
+        "is_landscape": true
+      },
+      {
+        "file": "sim02_ac_source.png",
+        "path": "\\report_kit\\figures\\sim02_ac_source.png",
+        "source_rel": "report_kit/figures/sim02_ac_source.png",
+        "category": "simulink_model",
+        "tool": "MATLAB/Simulink",
+        "caption": "MATLAB/Simulink model block diagram (ac source).",
+        "width": 914,
+        "height": 639,
+        "bytes": 28900,
+        "sha256_short": "33d3839334c0",
+        "label": "fig:sim02_ac_source",
+        "is_landscape": true
+      },
+      {
+        "file": "sim03_imeas_bridge.png",
+        "path": "\\report_kit\\figures\\sim03_imeas_bridge.png",
+        "source_rel": "report_kit/figures/sim03_imeas_bridge.png",
+        "category": "simulink_model",
+        "tool": "MATLAB/Simulink",
+        "caption": "MATLAB/Simulink model block diagram (imeas bridge).",
+        "width": 1148,
+        "height": 802,
+        "bytes": 49456,
+        "sha256_short": "685ea2dff352",
+        "label": "fig:sim03_imeas_bridge",
+        "is_landscape": true
+      },
+      {
+        "file": "sim04_q1.png",
+        "path": "\\report_kit\\figures\\sim04_q1.png",
+        "source_rel": "report_kit/figures/sim04_q1.png",
+        "category": "simulink_model",
+        "tool": "MATLAB/Simulink",
+        "caption": "MATLAB/Simulink model block diagram (q1).",
+        "width": 1296,
+        "height": 1166,
+        "bytes": 83030,
+        "sha256_short": "c6a74669f994",
+        "label": "fig:sim04_q1",
+        "is_landscape": false
+      },
+      {
+        "file": "sim05_vmeas_bridge.png",
+        "path": "\\report_kit\\figures\\sim05_vmeas_bridge.png",
+        "source_rel": "report_kit/figures/sim05_vmeas_bridge.png",
+        "category": "simulink_model",
+        "tool": "MATLAB/Simulink",
+        "caption": "MATLAB/Simulink model block diagram (vmeas bridge).",
+        "width": 1076,
+        "height": 748,
+        "bytes": 47626,
+        "sha256_short": "4a3ae19cc056",
+        "label": "fig:sim05_vmeas_bridge",
+        "is_landscape": true
+      }
+    ],
+    "simulink_results": [
+      {
+        "file": "plot_ccv_corner_comparison.png",
+        "path": "\\report_kit\\figures\\plot_ccv_corner_comparison.png",
+        "source_rel": "plots/ccv_corner_comparison.png",
+        "category": "simulink_results",
+        "tool": "MATLAB/Simulink",
+        "caption": "Simulation result plot: Ccv Corner Comparison.",
+        "width": 3138,
+        "height": 2186,
+        "bytes": 202449,
+        "sha256_short": "098afa729842",
+        "label": "fig:plot_ccv_corner_comparison",
+        "is_landscape": true
+      },
+      {
+        "file": "plot_ccv_interlock_zoom.png",
+        "path": "\\report_kit\\figures\\plot_ccv_interlock_zoom.png",
+        "source_rel": "plots/ccv_interlock_zoom.png",
+        "category": "simulink_results",
+        "tool": "MATLAB/Simulink",
+        "caption": "Simulation result plot: Ccv Interlock Zoom.",
+        "width": 3031,
+        "height": 1886,
+        "bytes": 99865,
+        "sha256_short": "67f49587ed9b",
+        "label": "fig:plot_ccv_interlock_zoom",
+        "is_landscape": true
+      },
+      {
+        "file": "plot_ccv_nominal_waveforms.png",
+        "path": "\\report_kit\\figures\\plot_ccv_nominal_waveforms.png",
+        "source_rel": "plots/ccv_nominal_waveforms.png",
+        "category": "simulink_results",
+        "tool": "MATLAB/Simulink",
+        "caption": "Simulation result plot: Ccv Nominal Waveforms.",
+        "width": 3090,
+        "height": 2325,
+        "bytes": 212592,
+        "sha256_short": "19718638981e",
+        "label": "fig:plot_ccv_nominal_waveforms",
+        "is_landscape": true
+      }
+    ],
+    "spice_schematics": [
+      {
+        "file": "spice_sch_ccv_blocking_interlock.png",
+        "path": "\\report_kit\\figures\\spice_sch_ccv_blocking_interlock.png",
+        "source_rel": "report_kit/_generated_assets/spice_sch_ccv_blocking_interlock.png",
+        "category": "spice_schematics",
+        "tool": "ngspice",
+        "caption": "Generated ngspice circuit topology schematic for ccv_blocking_interlock.cir.",
+        "width": 2332,
+        "height": 1617,
+        "bytes": 181425,
+        "sha256_short": "23419cda7302",
+        "label": "fig:spice_sch_ccv_blocking_interlock",
+        "is_landscape": true
+      },
+      {
+        "file": "spice_sch_ccv_gate_drive.png",
+        "path": "\\report_kit\\figures\\spice_sch_ccv_gate_drive.png",
+        "source_rel": "report_kit/_generated_assets/spice_sch_ccv_gate_drive.png",
+        "category": "spice_schematics",
+        "tool": "ngspice",
+        "caption": "Generated ngspice circuit topology schematic for ccv_gate_drive.cir.",
+        "width": 2332,
+        "height": 1617,
+        "bytes": 188927,
+        "sha256_short": "3d64081024ce",
+        "label": "fig:spice_sch_ccv_gate_drive",
+        "is_landscape": true
+      },
+      {
+        "file": "spice_sch_ccv_snubber_dvdt.png",
+        "path": "\\report_kit\\figures\\spice_sch_ccv_snubber_dvdt.png",
+        "source_rel": "report_kit/_generated_assets/spice_sch_ccv_snubber_dvdt.png",
+        "category": "spice_schematics",
+        "tool": "ngspice",
+        "caption": "Generated ngspice circuit topology schematic for ccv_snubber_dvdt.cir.",
+        "width": 2332,
+        "height": 2024,
+        "bytes": 198907,
+        "sha256_short": "65ba88ae31e2",
+        "label": "fig:spice_sch_ccv_snubber_dvdt",
+        "is_landscape": true
+      }
+    ],
+    "spice_results": [
+      {
+        "file": "spice_spice_blocking_interlock.png",
+        "path": "\\report_kit\\figures\\spice_spice_blocking_interlock.png",
+        "source_rel": "plots/spice_blocking_interlock.png",
+        "category": "spice_results",
+        "tool": "ngspice",
+        "caption": "ngspice simulation waveform: Blocking Interlock.",
+        "width": 2760,
+        "height": 2040,
+        "bytes": 377984,
+        "sha256_short": "5a92086fcf72",
+        "label": "fig:spice_spice_blocking_interlock",
+        "is_landscape": true
+      },
+      {
+        "file": "spice_spice_gate_drive.png",
+        "path": "\\report_kit\\figures\\spice_spice_gate_drive.png",
+        "source_rel": "plots/spice_gate_drive.png",
+        "category": "spice_results",
+        "tool": "ngspice",
+        "caption": "ngspice simulation waveform: Gate Drive.",
+        "width": 2760,
+        "height": 1620,
+        "bytes": 156857,
+        "sha256_short": "3a15f6892ce9",
+        "label": "fig:spice_spice_gate_drive",
+        "is_landscape": true
+      },
+      {
+        "file": "spice_spice_snubber_dvdt.png",
+        "path": "\\report_kit\\figures\\spice_spice_snubber_dvdt.png",
+        "source_rel": "plots/spice_snubber_dvdt.png",
+        "category": "spice_results",
+        "tool": "ngspice",
+        "caption": "ngspice simulation waveform: Snubber Dvdt.",
+        "width": 2760,
+        "height": 2040,
+        "bytes": 320712,
+        "sha256_short": "8f8803e614cf",
+        "label": "fig:spice_spice_snubber_dvdt",
+        "is_landscape": true
+      }
+    ],
+    "kicad_schematic": [
+      {
+        "file": "kicad_schematic_full.png",
+        "path": "\\report_kit\\figures\\kicad_schematic_full.png",
+        "source_rel": "report_kit/_generated_assets/kicad_schematic_hq.png",
+        "category": "kicad_schematic",
+        "tool": "KiCad",
+        "caption": "Full KiCad electrical schematic (landscape view; net-label connectivity verified by ERC and netlist).",
+        "width": 3705,
+        "height": 2620,
+        "bytes": 384284,
+        "sha256_short": "6a3e0b58d1d8",
+        "label": "fig:kicad_schematic_full",
+        "is_landscape": true
+      }
+    ],
+    "kicad_schematic_zooms": [
+      {
+        "file": "kicad_sch_zoom_hv_upper_left.png",
+        "path": "\\report_kit\\figures\\kicad_sch_zoom_hv_upper_left.png",
+        "source_rel": "report_kit/_generated_assets/kicad_sch_zoom_hv_upper_left.png",
+        "category": "kicad_schematic_zooms",
+        "tool": "KiCad",
+        "caption": "KiCad Schematic Zoom \u2014 Upper-Left Region (Power Stage)",
+        "width": 1889,
+        "height": 1336,
+        "bytes": 189800,
+        "sha256_short": "3f765e0ceb75",
+        "label": "fig:kicad_sch_zoom_hv_upper_left",
+        "is_landscape": true
+      },
+      {
+        "file": "kicad_sch_zoom_hv_upper_right.png",
+        "path": "\\report_kit\\figures\\kicad_sch_zoom_hv_upper_right.png",
+        "source_rel": "report_kit/_generated_assets/kicad_sch_zoom_hv_upper_right.png",
+        "category": "kicad_schematic_zooms",
+        "tool": "KiCad",
+        "caption": "KiCad Schematic Zoom \u2014 Upper-Right Region (Drivers / Snubbers)",
+        "width": 1890,
+        "height": 1336,
+        "bytes": 101314,
+        "sha256_short": "83e19c28dd9a",
+        "label": "fig:kicad_sch_zoom_hv_upper_right",
+        "is_landscape": true
+      },
+      {
+        "file": "kicad_sch_zoom_lv_lower_right.png",
+        "path": "\\report_kit\\figures\\kicad_sch_zoom_lv_lower_right.png",
+        "source_rel": "report_kit/_generated_assets/kicad_sch_zoom_lv_lower_right.png",
+        "category": "kicad_schematic_zooms",
+        "tool": "KiCad",
+        "caption": "KiCad Schematic Zoom \u2014 Lower-Right Region (Control Header / Title Block)",
+        "width": 1890,
+        "height": 1336,
+        "bytes": 93378,
+        "sha256_short": "3d5d34ea8e18",
+        "label": "fig:kicad_sch_zoom_lv_lower_right",
+        "is_landscape": true
+      }
+    ],
+    "kicad_pcb_layers": [
+      {
+        "file": "kicad_pcb_layers.png",
+        "path": "\\report_kit\\figures\\kicad_pcb_layers.png",
+        "source_rel": "report_kit/_generated_assets/kicad_pcb_layers_hq.png",
+        "category": "kicad_pcb_layers",
+        "tool": "KiCad",
+        "caption": "KiCad PCB fabrication copper/silkscreen layers preview.",
+        "width": 2382,
+        "height": 1684,
+        "bytes": 137774,
+        "sha256_short": "5835a6b4b00c",
+        "label": "fig:kicad_pcb_layers",
+        "is_landscape": true
+      }
+    ],
+    "kicad_pcb_3d": [
+      {
+        "file": "kicad_pcb_3d_bottom_hq.png",
+        "path": "\\report_kit\\figures\\kicad_pcb_3d_bottom_hq.png",
+        "source_rel": "hardware/audit/pcb_3d_bottom_hq.png",
+        "category": "kicad_pcb_3d",
+        "tool": "KiCad",
+        "caption": "KiCad Pcb 3D Bottom (High Quality) CAD render.",
+        "width": 1568,
+        "height": 984,
+        "bytes": 70235,
+        "sha256_short": "dad16752ae3f",
+        "label": "fig:kicad_pcb_3d_bottom_hq",
+        "is_landscape": true
+      },
+      {
+        "file": "kicad_pcb_3d_iso.png",
+        "path": "\\report_kit\\figures\\kicad_pcb_3d_iso.png",
+        "source_rel": "hardware/audit/pcb_3d_iso.png",
+        "category": "kicad_pcb_3d",
+        "tool": "KiCad",
+        "caption": "KiCad Pcb 3D Iso CAD render.",
+        "width": 1568,
+        "height": 984,
+        "bytes": 397807,
+        "sha256_short": "99a386abdf42",
+        "label": "fig:kicad_pcb_3d_iso",
+        "is_landscape": true
+      },
+      {
+        "file": "kicad_pcb_3d_top_hq.png",
+        "path": "\\report_kit\\figures\\kicad_pcb_3d_top_hq.png",
+        "source_rel": "hardware/audit/pcb_3d_top_hq.png",
+        "category": "kicad_pcb_3d",
+        "tool": "KiCad",
+        "caption": "KiCad Pcb 3D Top (High Quality) CAD render.",
+        "width": 1568,
+        "height": 984,
+        "bytes": 92485,
+        "sha256_short": "ba051aaaadf5",
+        "label": "fig:kicad_pcb_3d_top_hq",
+        "is_landscape": true
+      }
+    ],
+    "hdl_rtl_diagram": [
+      {
+        "file": "rtl_block_ccv_gate_ctrl.png",
+        "path": "\\report_kit\\figures\\rtl_block_ccv_gate_ctrl.png",
+        "source_rel": "report_kit/_generated_assets/rtl_block_ccv_gate_ctrl.png",
+        "category": "hdl_rtl_diagram",
+        "tool": "Verilog / Yosys",
+        "caption": "Digital controller RTL top-level block diagram (ccv_gate_ctrl, auto-parsed from ccv_gate_ctrl.v).",
+        "width": 2156,
+        "height": 932,
+        "bytes": 95081,
+        "sha256_short": "dac8cf7cf8ca",
+        "label": "fig:rtl_block_ccv_gate_ctrl",
+        "is_landscape": true
+      }
+    ],
+    "hdl_results": [
+      {
+        "file": "hdl_chip_cell_breakdown.png",
+        "path": "\\report_kit\\figures\\hdl_chip_cell_breakdown.png",
+        "source_rel": "chip/audit/chip_cell_breakdown.png",
+        "category": "hdl_results",
+        "tool": "iverilog / Yosys",
+        "caption": "Digital controller HDL verification figure: Cell Breakdown.",
+        "width": 792,
+        "height": 426,
+        "bytes": 13189,
+        "sha256_short": "4f7807be750a",
+        "label": "fig:hdl_chip_cell_breakdown",
+        "is_landscape": true
+      },
+      {
+        "file": "hdl_chip_waveform.png",
+        "path": "\\report_kit\\figures\\hdl_chip_waveform.png",
+        "source_rel": "chip/audit/chip_waveform.png",
+        "category": "hdl_results",
+        "tool": "iverilog / Yosys",
+        "caption": "Digital controller HDL verification figure: Waveform.",
+        "width": 1290,
+        "height": 622,
+        "bytes": 25867,
+        "sha256_short": "245a8036b194",
+        "label": "fig:hdl_chip_waveform",
+        "is_landscape": true
+      }
+    ],
+    "blender_3d": [
+      {
+        "file": "blender_3d_top.png",
+        "path": "\\report_kit\\figures\\blender_3d_top.png",
+        "source_rel": "3d/3d_top.png",
+        "category": "blender_3d",
+        "tool": "Blender 3D",
+        "caption": "Blender 3D mechanical/PCB assembly render (3d_top.png).",
+        "width": 1280,
+        "height": 720,
+        "bytes": 1099560,
+        "sha256_short": "b877c5da916a",
+        "label": "fig:blender_3d_top",
+        "is_landscape": true
+      }
+    ],
+    "video_storyboard": [
+      {
+        "file": "video_storyboard_ccv_1p_v2_demo.png",
+        "path": "\\report_kit\\figures\\video_storyboard_ccv_1p_v2_demo.png",
+        "source_rel": "report_kit/_generated_assets/video_storyboard_ccv_1p_v2_demo.png",
+        "category": "video_storyboard",
+        "tool": "Blender Video",
+        "caption": "Demo video keyframe storyboard (ccv_1p_v2_demo.mp4; full MP4 published with GitHub media).",
+        "width": 1280,
+        "height": 720,
+        "bytes": 873713,
+        "sha256_short": "5f9da315a820",
+        "label": "fig:video_storyboard_ccv_1p_v2_demo",
+        "is_landscape": true
+      }
+    ],
+    "other": []
+  },
+  "skipped_count": 8,
+  "skipped": [
+    {
+      "path": "\\plots\\3d_hero.png",
+      "reason": "AI concept hero excluded (use real 3D CAD)"
+    },
+    {
+      "path": "\\spice\\plots\\spice_blocking_interlock.png",
+      "reason": "duplicate SHA-256 of spice_spice_blocking_interlock.png"
+    },
+    {
+      "path": "\\spice\\plots\\spice_gate_drive.png",
+      "reason": "duplicate SHA-256 of spice_spice_gate_drive.png"
+    },
+    {
+      "path": "\\spice\\plots\\spice_snubber_dvdt.png",
+      "reason": "duplicate SHA-256 of spice_spice_snubber_dvdt.png"
+    },
+    {
+      "path": "\\hardware\\audit\\pcb_3d_bottom.png",
+      "reason": "superseded by higher-quality KiCad 3D render"
+    },
+    {
+      "path": "\\hardware\\audit\\pcb_3d_bottom_hq.png",
+      "reason": "duplicate SHA-256 of kicad_pcb_3d_bottom_hq.png"
+    },
+    {
+      "path": "\\hardware\\audit\\pcb_3d_top.png",
+      "reason": "superseded by higher-quality KiCad 3D render"
+    },
+    {
+      "path": "\\hardware\\audit\\pcb_3d_top_hq.png",
+      "reason": "duplicate SHA-256 of kicad_pcb_3d_top_hq.png"
+    }
+  ],
+  "videos": [
+    "3d/ccv_1p_v2_demo.mp4"
+  ],
+  "bib_count": 12,
+  "hv_warning_count": 7,
+  "hv_critical_count": 2,
+  "hv_warnings": [
+    {
+      "severity": "CRITICAL",
+      "area": "SPICE (ccv_blocking_interlock.cir)",
+      "detail": "Measured v_cf_min = -545.5 V exceeds the 504 V derated ceiling reported in nominal metrics (check snubber/clamp/component rating before HV build)."
+    },
+    {
+      "severity": "CRITICAL",
+      "area": "SPICE (ccv_blocking_interlock.cir)",
+      "detail": "Measured v_sw_max = 641.6 V exceeds the 504 V derated ceiling reported in nominal metrics (check snubber/clamp/component rating before HV build)."
+    },
+    {
+      "severity": "CHECK",
+      "area": "SPICE Gate Drive (ccv_gate_drive.cir)",
+      "detail": "Peak gate pulse current i_max_358v = 0.753 A at 358 Vpk \u2014 verify optotriac/SCR repetitive peak pulse & resistor surge-energy rating against datasheets."
+    },
+    {
+      "severity": "NOTICE",
+      "area": "Power Quality (Simulink)",
+      "detail": "Nominal output THD is 103.09% (heavy-load corners can be higher). Add/tune output filtering or harmonic mitigation if driving sensitive AC loads."
+    },
+    {
+      "severity": "CHECK",
+      "area": "KiCad ERC",
+      "detail": "59 ERC warning(s) reported alongside 0 errors; review each warning (unconnected pins, power flags, net-label connectivity) before fabrication."
+    },
+    {
+      "severity": "CHECK",
+      "area": "KiCad DRC",
+      "detail": "61 DRC warning(s) reported alongside 0 errors; inspect copper clearance, creepage slots, and silkscreen overlap in KiCad PCB Editor."
+    },
+    {
+      "severity": "AUDIT",
+      "area": "Nominal Metrics CSV",
+      "detail": "Metrics (Vout_rms_V, Iout_rms_A, Pout_W, THD_pct, P_scr_W) used non-numeric limits ('responsive'/'finite') in CSV; relabeled as Info (measured) instead of PASS."
+    }
+  ],
+  "log_issues": [],
+  "backed_up_to": "\\site_state\\backups\\report_20261222_234256",
+  "compile_tail": " main.tex:809: Overfull \\hbox (2.85313pt too wide) in paragraph at lines 808--809\nwarning: main.tex:828: Underfull \\hbox (badness 1127) in paragraph at lines 827--828\nwarning: main.tex:828: Underfull \\hbox (badness 1189) in paragraph at lines 827--828\nwarning: main.tex:844: Underfull \\hbox (badness 1097) in paragraph at lines 843--844\nwarning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.\nwarning: Object @page.1 already defined.\nwarning: ICC profile format spec. version 4.2.0 not supported in current PDF version setting.\nwarning: ICC profile not embedded.\n"
+}
